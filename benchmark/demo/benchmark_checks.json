@@ -1,0 +1,98 @@
+{
+  "verify": {
+    "planted_quotes_checked": 104,
+    "failures": [],
+    "ok": true
+  },
+  "chunk_simulation": {
+    "method": "non-overlapping sequential chunks over chronological archive; tokens estimated chars/4; co-occurrence = both quotes in same chunk",
+    "archive_token_estimate": 415795,
+    "contradictions": 30,
+    "pair_token_distance_est": {
+      "min": 60497,
+      "median": 140757,
+      "max": 297882
+    },
+    "chunk_sizes": {
+      "8000": {
+        "chunks": 52,
+        "pairs_co_occurring": 0,
+        "co_occurrence_rate": 0.0,
+        "structural_miss_rate": 1.0
+      },
+      "32000": {
+        "chunks": 13,
+        "pairs_co_occurring": 0,
+        "co_occurrence_rate": 0.0,
+        "structural_miss_rate": 1.0
+      },
+      "128000": {
+        "chunks": 4,
+        "pairs_co_occurring": 10,
+        "co_occurrence_rate": 0.3333,
+        "structural_miss_rate": 0.6667
+      }
+    }
+  },
+  "oracle_sanity_check_NOT_A_MODEL_RESULT": {
+    "contradictions": {
+      "ground_truth": 30,
+      "predicted": 30,
+      "matched": 30,
+      "one_sided_predictions": 0,
+      "recall": 1.0,
+      "precision_lower_bound": 1.0,
+      "f1_lower_bound": 1.0,
+      "matched_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28",
+        "C29",
+        "C30"
+      ],
+      "missed_ids": []
+    },
+    "citation_correctness": {
+      "quotes_predicted": 60,
+      "quotes_verified_verbatim": 60,
+      "rate": 1.0
+    },
+    "timeline_events": {
+      "ground_truth": 24,
+      "predicted": 24,
+      "matched": 24,
+      "recall": 1.0
+    },
+    "relationships": {
+      "ground_truth": 10,
+      "predicted": 10,
+      "matched": 10,
+      "recall": 1.0
+    }
+  }
+}

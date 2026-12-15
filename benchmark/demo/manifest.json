@@ -1,0 +1,34 @@
+{
+  "fictional": true,
+  "company": "Kestrel Vale Industries, Inc.",
+  "seed": 125,
+  "doc_count": 406,
+  "doc_types": {
+    "contract summary": 69,
+    "meeting notes": 71,
+    "memo": 74,
+    "press release": 17,
+    "report": 98,
+    "email": 76,
+    "annual report excerpt": 1
+  },
+  "date_range": [
+    "2019-01-02",
+    "2025-12-15"
+  ],
+  "total_chars": 1663598,
+  "total_words": 256065,
+  "token_estimate_chars_div4": 415900,
+  "planted": {
+    "contradictions": 30,
+    "timeline_events": 24,
+    "relationships": 10
+  },
+  "archive_sha256": "68ade4633e511ead19a8bd3c17e9a78e3c6174daeb318f05861283671ffcb582",
+  "files": [
+    "documents.jsonl",
+    "archive.txt",
+    "ground_truth.json",
+    "manifest.json"
+  ]
+}
