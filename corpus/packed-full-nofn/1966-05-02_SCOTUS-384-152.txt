@@ -1,0 +1,40 @@
+[SCOTUS-384-152] Riggan v. Virginia, 384 U.S. 152 (decided 1966-05-02)
+Source: https://www.law.cornell.edu/supremecourt/text/384/152 (opinion text, public domain)
+---
+384 U.S. 152
+
+86 S.Ct. 1378
+
+16 L.Ed.2d 431
+
+Walter Francis RIGGAN
+v.
+VIRGINIA.
+
+No. 887.
+
+Supreme Court of the United States
+
+May 2, 1966
+
+PER CURIAM.
+
+1 
+The petition for a writ of certiorari is granted. The judgment is reversed. Aguilar v. State of Texas, 378 U.S. 108 , 84 S.Ct. 1509, 12 L.Ed.2d 723.
+
+2 
+Mr. Justice CLARK, with whom Mr. Justice BLACK, Mr. Justice HARLAN, and Mr. Justice STEWART join, dissenting.
+
+3 
+Probable cause for the issuance of the warrant in this case authorizing the search of apartment 604C, 3000 Spout Run Parkway, Arlington, Virginia, was based upon the recital in the affidavit of 'personal observation of the premises' by Officer Stover, the affiant, and 'information from sources believed by the police department to be reliable.'
+
+4 
+The Supreme Court of Appeals of Virginia found that Officer Stover had the apartment building at 3000 Spout Run Parkway under his personal surveillance in December 1962 and January 1963. During those months he saw the petitioner Riggan 'come and go' from the building. Riggan was known to the police, having been arrested in November 1962 on a charge of assault. That arrest was made at apartment 604C by Officer Hartel, who noticed telephones cut from their wires and placed in a closet, along with other suspicious circumstances. After he reported this to the police department, the vice squad, of which Officer Stover was a member, began to investigate activities on the premises. In addition to receiving this report, Officer Stover learned from two fellow police officers and two other informants, whom he believed to be reliable, that a lottery was being conducted from apartment 604C.
+
+5 
+In view of these facts I do not see how this case can be controlled by Aguilar v. State of Texas, 378 U.S. 108 , 84 S.Ct. 1509, 12 L.Ed.2d 723 (1964). There the affidavit was based purely on hearsay. It was found inadequate under the rule applied in Giordenello v. United States, 357 U.S. 480 , 78 S.Ct. 1245, 2 L.Ed.2d 1503 (1958), where a majority of the Court found that the complaint 'does not indicate any sources for the complainant's belief; and it does not set forth any other sufficient basis upon which a finding of probable cause could be made.' At 486, 78 S.Ct. at 1250. The affidavit here not only alleged 'personal observation' but recited that the affiant had information from other reliable 'sources,' who were subsequently identified as police officers and private informants.
+
+6 
+I therefore dissent.
+
+CC∅ |

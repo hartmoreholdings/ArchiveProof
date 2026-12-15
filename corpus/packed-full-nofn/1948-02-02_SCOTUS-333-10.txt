@@ -1,0 +1,74 @@
+[SCOTUS-333-10] Johnson v. United States, 333 U.S. 10 (decided 1948-02-02)
+Source: https://www.law.cornell.edu/supremecourt/text/333/10 (opinion text, public domain)
+---
+333 U.S. 10
+
+68 S.Ct. 367
+
+92 L.Ed. 436
+
+JOHNSON
+v.
+UNITED STATES.
+
+No. 329.
+
+Argued Dec. 18, 1947.
+
+Feb. 2, 1948.
+
+Mr. Justice JACKSON delivered the opinion of the Court.
+
+1 
+Petitioner was convicted on four counts charging violation of federal narcotic laws. The only question which brings the case here is whether it was lawful, without a warrant of any kind, to arrest petitioner and to search her living quarters.
+
+2 
+Taking the Government's version of disputed events, decision would rest on these facts:
+
+3 
+At about 7:30 p.m. Detective Lieutenant Belland, an officer of the Seattle police force narcotic detail, received information from a confidential informer, who was also a known narcotic user, that unknown persons were smoking opium in the Europe Hotel. The informer was taken back to the hotel to interview the manager, but he returned at once saying he could smell burning opium in the hallway. Belland communicated with federal narcotic agents and between 8:30 and 9 o'clock went back to the hotel with four such agents. All were experienced in narcotic work and recognized at once a strong odor of burning opium which to them was distinctive and unmistakable. The odor led to Room 1. The officers did not know who was occupying that room. They knocked and a voice inside asked who was there. 'Lieutenant Belland,' was the reply. There was a slight delay, some 'shuffling or noise' in the room and then the defendant opened the door. The officer said, 'I want to talk to you a little bit.' She then, as he describes it, 'stepped back acquiescently and admitted us.' He said, 'I want to talk to you about the opium smell in the room here.' She denied that there was such a smell. Then he said, 'I want you to consider yourself under arrest because we are going to search the room.' The search turned up incriminating opium and smoking apparatus, the latter being warm, apparently from recent use. This evidence the District Court refused to suppress before trial and admitted over defendant's objection at the trial. Conviction resulted and the Circuit Court of Appeals affirmed.
+
+4 
+The defendant challenged the search of her home as a violation of the rights secured to her in common with others, by the Fourth Amendment to the Constitution. The Government defends the search as legally justifiable, more particularly as incident to what it urges was a lawful arrest of the person.
+
+I.
+
+5 
+The Fourth Amendment to the Constitution of the United States provides:
+
+6 
+'The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized.'
+
+7 
+Entry to defendant's living quarters, which was the beginning of the search, was demanded under color of office. It was granted in submission to authority rather than as an understanding and intentional waiver of a constitutional right. Cf. Amos v. United States, 255 U.S. 313 , 41 S.Ct. 266, 65 L.Ed. 654.
+
+8 
+At the time entry was demanded the officers were possessed of evidence which a magistrate might have found to be probable cause for issuing a search warrant. We cannot sustain defendant's contention, erroneously made, on the strength of Taylor v. United States, 286 U.S. 1 , 52 S.Ct. 466, 76 L.Ed. 951, that odors cannot be evidence sufficient to constitute probable grounds for any search. That decision held only that odors alone do not authorize a search without warrant. If h e presence of odors is testified to before a magistrate and he finds the affiant qualified to know the odor, and it is one sufficiently distinctive to identify a forbidden substance, this Court has never held such a basis insufficient to justify issuance of a search warrant. Indeed it might very well be found to be evidence of most persuasive character.
+
+9 
+The point of the Fourth Amendment , which often is not grasped by zealous officers, is not that it denies law enforcement the support of the usual inferences which reasonable men draw from evidence. Its protection consists in requiring that those inferences be drawn by a neutral and detached magistrate instead of being judged by the officer engaged in the often competitive enterprise of ferreting out crime. Any assumption that evidence sufficient to support a magistrate's disinterested determination to issue a search warrant will justify the officers in making a search without a warrant would reduce the Amendment to a nullity and leave the people's homes secure only in the discretion of police officers. Crime, even in the privacy of one's own quarters, is, of course, of grave concern to society, and the law allows such crime to be reached on proper showing. The right of officers to thrust themselves into a home is also a grave concern, not only to the individual but to a society which chooses to dwell in reasonable security and freedom from surveillance. When the right of privacy must reasonably yield to the right of search is, as a rule, to be decided by a judicial officer, not by a policeman or Government enforcement agent.
+
+10 
+There are exceptional circumstances in which, on balancing the need for effective law enforcement against the right of privacy, it may be contended that a magistrate's warrant for search may be dispensed with. But this is not such a case. No reason is offered for not obtaining a search warrant except the inconvenience to the officers and some slight delay necessary to prepare papers and present the evidence to a magistrate. These are never very convincing reasons and, in these circumstances, certainly are not enough to bypass the constitutional requirement. No suspect was fleeing or likely to take flight. The search was of permanent premises, not of a movable vehicle. No evidence or contraband was threatened with removal or destruction, except perhaps the fumes which we suppose in time will disappear. But they were not capable at any time of being reduced to possession for presentation to court. The evidence of their existence before the search was adequate and the testimony of the officers to that effect would not perish from the delay of getting a warrant.
+
+11 
+If the officers in this case were excused from the constitutional duty of presenting their evidence to a magistrate, it is difficult to think of a case in which it should be required.
+
+II.
+
+12 
+The Government contends, however, that this search without warrant must be held valid because incident to an arrest. This alleged ground of vai dity requires examination of the facts to determine whether the arrest itself was lawful. Since it was without warrant, it could be valid only if for a crime committed in the presence of the arresting officer or for a felony of which he had reasonable cause to believe defendant guilty.
+
+13 
+The Government, in effect, concedes that the arresting officer did not have probable cause to arrest petitioner until he had entered her room and found her to be the sole occupant. It points out specifically, referring to the time just before entry, 'For at that time the agents did not know whether there was one or several persons in the room. It was reasonable to believe that the room might have been an opium smoking den.' And it says, '* * * that when the agents were admitted to the room and found only the petitioner present they had a reasonable basis for believing that she had been smoking opium and thus illicitly possessed the narcotic.' Thus the Government quite properly stakes the right to arrest, not on the informer's tip and the smell the officers recognized before entry, but on the knowledge that she was alone in the room, gained only after, and wholly by reason of, their entry of her home. It was therefore their observations inside of her quarters, after they had obtained admission under color of their police authority, on which they made the arrest.
+
+14 
+Thus the Government is obliged to justify the arrest by the search and at the same time to justify the search by the arrest. This will not do. An officer gaining access to private living quarters under color of his office and of the law which he personifies must then have some valid basis in law for the intrusion. Any other rule would undermine 'the right of the people to be secure in their persons, houses, papers and effects,' and would obliterate one of the most fundamental distinctions between our form of government, where officers are under the law, and the police-state where they are the law.
+
+15 
+Reversed.
+
+16 
+The CHIEF JUSTICE, Mr. Justice BLACK, Mr. Justice REED and Mr. Justice BURTON dissent.
+
+CC∅ |

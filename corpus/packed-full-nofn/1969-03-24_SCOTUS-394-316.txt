@@ -1,0 +1,32 @@
+[SCOTUS-394-316] Taglianetti v. United States, 394 U.S. 316 (decided 1969-03-24)
+Source: https://www.law.cornell.edu/supremecourt/text/394/316 (opinion text, public domain)
+---
+394 U.S. 316
+
+89 S.Ct. 1099
+
+22 L.Ed.2d 302
+
+Louis J. TAGLIANETTI
+v.
+UNITED STATES.
+
+No. 446.
+
+March 24, 1969.
+
+PER CURIAM.
+
+1 
+The petition for certiorari is granted and the judgment of the Court of Appeals is affirmed. Following a jury trial in the District Court, petitioner was convicted on three counts of wilfully attempting to evade his income tax for the years 1956, 1957, and 1958. Following a remand to the District Court, the Court of Appeals affirmed the convictions. In the District Court on remand, the Government purported to turn over to petitioner all of his own conversations which had been overheard by means of unlawful electronic surveillance. Petitioner argues that he was entitled to examine additional surveillance records because neither the Government nor the District Court was able to determine with certainty which conversations petitioner had been a party to. In fact, the District Court examined all the records in camera to ascertain if the Government had correctly identified petitioner's voice and had turned over to petitioner each conversation in which he had participated.
+
+2 
+Nothing in Alderman v. United States, Ivanov v. United States, or Butenko v. United States, 394 U.S. 165 , 89 S.Ct. 961, 22 L.Ed.2d 176, requires an adversary proceeding and full disclosure for resolution of every issue raised by an electronic surveillance. On the contrary, an adversary proceeding and disclosure were required in those cases, not for lack of confidence in the integrity of government counsel or the trial judge, but only because the in camera procedures at issue there would have been an inadequate means to safeguard a defendant's Fourth Amendment rights. Here the defendant was entitled to see a transcript of his own conversations and nothing else. He had no right to rummage in government files. The trial court was asked to identify only those instances of surveillance which petitioner had standing to challenge under the Fourth Amendment exclusionary rule and to doublecheck the accuracy of the Government's voice identifications. Under the circumstances presented here, we cannot hold that 'the task is too complex, and the margin for error too great, to rely wholly on the in camera judgment of the trial court.' Alderman v. United States, supra, 394 U.S., at 182 , 89 S.Ct., at 971.
+
+3 
+Mr. Justice BLACK concurs in the result.
+
+4 
+Mr. Justice MARSHALL took no part in the consideration or disposition of this case.
+
+CC∅ |

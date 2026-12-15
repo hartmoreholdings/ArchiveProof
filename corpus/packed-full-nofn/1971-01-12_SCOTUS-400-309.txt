@@ -1,0 +1,259 @@
+[SCOTUS-400-309] Wyman, Commissioner Of New York Department Of Social Services, et al. v. James, 400 U.S. 309 (decided 1971-01-12)
+Source: https://www.law.cornell.edu/supremecourt/text/400/309 (opinion text, public domain)
+---
+400 U.S. 309
+
+91 S.Ct. 381
+
+27 L.Ed.2d 408
+
+George K. WYMAN, Commissioner of New York Department of Social Services, et al.
+v.
+Barbara JAMES.
+
+No. 69.
+
+Argued Oct. 20, 1970.
+
+Decided Jan. 12, 1971.
+
+Mr. Justice BLACKMUN delivered the opinion of the Court.
+
+1 
+This appeal presents the issue whether a beneficiary of the program for Aid to Families with Dependent Children (AFDC) 1 may refuse a home visit by the caseworker without risking the termination of benefits.
+
+2 
+The New York State and City social services commissioners appeal from a judgment and decree of a divided three-judge District Court holding invalid and unconstitutional in application § 134 of the New York Social Services Law, McKinney's Consol.Laws, c. 55, 2 § 175 of the New York Policies Governing the Administration of Public Assistance, 3 and §§ 351.10 and 351.21 of Title 18 of the New York Code of Rules and Regulations, 4 and granting injunctive relief. James v. Goldberg, 303 F.Supp. 935 (S.D.N.Y.1969). This Court noted probable jurisdiction but, by a divided vote, denied a requested stay. 397 U.S. 904 , 90 S.Ct. 921, 25 L.Ed.2d 85.
+
+3 
+The District Court majority held that a mother receiving AFDC relief may refuse, without forfeiting her right to that relief, the periodic home visit which the cited New York statutes and regulations prescribe as a condition for the continuance of assistance under the program. The beneficiary's thesis, and that of the District Court majority, is that home visitation is a search and, when not consented to or when not supported by a warrant based on probable cause, violates the beneficiary's Fourth and Fourteenth Amendment rights.
+
+4 
+Judge MaLean, in dissent, thought it unrealistic to regard the home visit as a search; felt that the requirement of a search wearrant to issue only upon a showing of probable cause would make the AFDC program 'in effect another criminal statute' and would 'introduce a hostile arm's length element into the relationship' between worker and mother, 'a relationship which can be effective only when it is based upon mutual confidence and trust'; and concluded that the majority's holding struck 'a damaging below' to an important social welfare program. 303 F.Supp., at 946.
+
+5 
+* The case comes to us on the pleadings and supporting affidavits and without the benefit of testimony which an extended hearing would have provided. The pertinent facts, however, are not in dispute.
+
+6 
+Plaintiff Barbara James is the mother of a son, Maurice, who was born in May 1967. They reside in New York City. Mrs. James first applied for AFDC assistance shortly before Maurice's birth. A caseworker made a visit to her apartment at that time without objection. The assistance was authorized.
+
+7 
+Two years later, on May 8, 1969, a caseworker wrote Mrs. James that she would visit her home on May 14. Upon receipt of this advice, Mrs. James telephoned the worker that, although she was willing to supply information 'reasonable and relevant' to her need for public assistance, any discussion was not to take place at her home. The worker told Mrs. James that she was required by law to visit in her home and that refusal to permit the visit would result in the termination of assistance. Permission was still denied.
+
+8 
+On May 13 the City Department of Social Services sent Mrs. James a notice of intent to discontinue assistance because of the visitation refusal. The notice advised the beneficiary of her right to a hearing before a review officer. The hearing was requested and was held on May 27. Mrs. James appeared with an attorney at that hearing. They continued to refuse permission for a worker to visit the James home, but again expressed willingness to cooperate and to permit visits elsewhere. The review officer ruled that the refusal was a proper ground for the termination of assistance. His written decision stated:
+
+9 
+'The home visit which Mrs. James refuses to permit is for the purpose of determining if there are any changes in her situation that might affect her eligibility to continue to receive Public Assistance, or that might affect the amount of such assistance, and to see if there are any social services which the Department of Social Services can provide to the family.'
+
+10 
+A notice of termination issued on June 2.
+
+11 
+Thereupon, without seeking a hearing at the state level, Mrs. James, individually and on behalf of Maurice, and purporting to act on behalf of all other persons similarly situated, instituted the present civil rights suit under 42 U.S.C. § 1983 . She alleged the under the First, guaranteed to her under the First, Third, Fourth, Fifth, Sixth, Ninth, Tenth, and Fourteenth Amendment s, and under Subchapters IV and XVI of the Social Security Act and regulations issued thereunder. She further alleged that she and her son have no income, resources, or support other than the benefits received under the AFDC program. She asked for declaratory and injunctive relief. A temporary restraining order was issued on June 13, James v. Goldberg, 302 F.Supp. 478 (S.D.N.Y.1969), and the three-judge District Court was convened.
+
+II
+
+12 
+The federal aspects of the AFDC program deserve mention. They are provided for in Subchapter IV, Part A, of the Social Security Act of 1935, 49 Stat. 627 , as amended, 42 U.S.C. §§ 601 — 610 (1964 ed. and Supp. V). Section 401 of the Act, 42 U.S.C. § 601 (1964 ed., Supp. V), specifies its purpose, namely, 'encouraging the care of dependent children in their own homes or in the homes of relatives by enabling each State to furnish financial assistance and rehabilitation and other services * * * to needy dependent children and the parents or relatives with whom they are living to help maintain and strengthen family life * * *.' The same section authorizes the federal appropriation for payments to States that qualify. Section 402, 42 U.S.C. § 602 (1964 ed., Supp. V), provides that a state plan, among other things, must 'provide for granting an opportunity for a fair hearing before the State agency to any individual whose claim for aid to families with dependent children is denied or is not acted upon with reasonable promptness'; must 'provide that the State agency will make such reports * * * as the Secretary (of Health, Education, and Welfare) may from time to time require': must 'provide that the State agency shall, in determining need, take into consideration any other income and resources of any child or relative claiming aid'; and must 'provide that where the State agency has reason to believe that the home in which a relative and child receiving aid reside is unsuitable for the child because of the neglect, abuse, or exploitation of such child it shall bring such condition to the attention of the appropriate court or law enforcement agencies in the State * * *.' Section 405, 42 U.S.C. § 605 , provides that
+
+13 
+'Whenever the State agency has reason to believe that any payments of aid * * * made with respect to a child are not being or may not be used in the best interests of the child, the State agency may provide for such counseling and guidance services with respect to the use of such payments and the management of other funds by the relative * * * in order to assure use of such payments in the best interests of such child, and may provide for advising such relative that continued failure to so use such payments will result in substitution therefor of protective payments * * * or in seeking the appointment of a guardian * * * or in the imposition of criminal or civil penalties * * *.'
+
+III
+
+14 
+When a case involves a home and some type of official intrusion into that home, as this case appears to do, an immediate and natural reaction is one of concern about Fourth Amendment rights and the protection which that Amendment is intended to afford. Its emphasis indeed is upon one of the most precious aspects of personal security in the home: 'The right of the people to be secure in their persons, houses, papers, and effects * * *.' This Court has characterized that right as 'basic to a free society.' Wolf v. Colorado, 338 U.S. 25 , 27 , 69 S.Ct. 1359, 1361, 93 L.Ed. 1782 (1949); Camara v. Municipal Court, 387 U.S. 523 , 528 , 87 S.Ct. 1727, 1730, 18 L.Ed.2d 930 (1967). And over the years the Court consistently has been most protective of the privacy of the dwelling. See, for example, Boyd v. United States, 116 U.S. 616 , 626 —630, 6 S.Ct. 524, 530—532, 29 L.Ed. 746 (1886); Mapp v. Ohio, 367 U.S. 643 , 81 S.Ct. 1684, 6 L.Ed.2d 1081 (1961); Chimel v. California, 395 U.S. 752 , 89 S.Ct. 2034, 23 L.Ed.2d 685 (1969); Vale v. Louisiana, 399 U.S. 30 , 90 S.Ct. 1969, 26 L.Ed.2d 409 (1970). In Camara Mr. Justice White, after noting that the 'translation of the abstract prohibition against 'unreasonable searches and seizures' into workable guidelines for the decision of particular cases is a difficult task,' went on to observe,
+
+15 
+'Nevertheless, one governing principle, justified by history and by current experience, has consistently been followed: except in certain carefully defined classes of cases, a search of private property without proper consent is 'unreasonable' unless it has been authorized by a valid search warrant.' 387 U.S., at 528 — 529 , 87 S.Ct., at 1730 1731.
+
+16 
+He pointed out, too, that one's Fourth Amendment protection subsists apart from his being suspected of criminal behavior. 387 U.S., at 530 , 87 S.Ct., at 1731.
+
+IV
+
+17 
+This natural and quite proper protective attitude, however, is not a factor in this case, for the seemingly obvious and simple reason that we are not concerned here with any search by the New York social service agency in the Fourth Amendment meaning of that term. It is true that the governing statute and regulations appear to make mandatory the initial home visit and the subsequent periodic 'contacts' (which may include home visits) for the inception and continuance of aid. It is also true that the caseworker's posture in the home visit is perhaps, in a sense, both rehabilitative and investigative. But this latter aspect, we think, is given too broad a character and far more emphasis than it deserves if it is equated with a search in the traditional criminal law context. We note, too, that the visitation in itself is not forced or compelled, and that the beneficiary's denial of permission is not a criminal act. If consent to the visitation is withheld, no visitation takes place. The aid then never begins or merely ceases, as the case may be. There is no entry of the home and there is no search.
+
+V
+
+18 
+If however, we were to assume that a caseworker's home visit, before or subsequent to the beneficiary's initial qualification for benefits, somehow (perhaps because the average beneficiary might feel she is in no position to refuse consent to the visit), and despite its interview nature, does possess some of the characteristics of a search in the traditional sense, we nevertheless conclude that the visit does not fall within the Fourth Amendment 's proscription This is because it does not descend to the level of unreasonableness. It is unreasonableness which is the Fourth Amendment 's standard. Terry v. Ohio, 392 U.S. 1 , 9 , 88 S.Ct. 1868, 1873, 20 L.Ed.2d 889 (1968); Elkins v. United States, 364 U.S. 206 , 222 , 80 S.Ct. 1437, 1446, 4 L.Ed.2d 1669 (1960). And Mr. Chief Justice Warren observed in Terry that 'the specific content and incidents of this right must be shaped by the context in which it is asserted.' 392 U.S., at 9 , 88 S.Ct., at 1873.
+
+19 
+There are a number of factors that compel us to conclude that the home visit proposed for Mrs. James is not unreasonable:
+
+20 
+1. The public's interest in this particular segment of the area of assistance to the unfortunate is protection and aid for the dependent child whose family requires such aid for that child. The focus is on the child and, further, it is on the child who is dependent. There is no more worthy object of the public's concern. The dependent child's needs are paramount, and only with hesitancy would we relegate those needs, in the scale of comparative values, to a position secondary to what the mother claims as her rights.
+
+21 
+2. The agency, with tax funds provided from federal as well as from state sources, is fulfilling a public trust. The State, working through its qualified welfare agency, has appropriate and paramount interest and concern in seeing and assuring that the intended and proper objects of that tax-produced assistance are the ones who benefit from the aid it dispenses. Surely it is not unreasonable, in the Fourth Amendment sense or in any other sense of that term, that the Stae have at its command a gentle means, of limited extent and of practical and considerate application, of achieving that assurance.
+
+22 
+3. One who dispenses purely private charity naturally has an interest in and expects to know how his charitable funds are utilized and put to work. The public, when it is the provider, rightly expects the same. It might well expect more, because of the trust aspect of public funds, and the recipient, as well as the caseworker, has not only an interest but an obligation.
+
+23 
+4. The emphasis of the New York statutes and regulations is upon the home, upon 'close contact' with the beneficiary, upon restoring the aid recipient 'to a condition of self-support,' and upon the relief of his distress. The federal emphasis is no different. It is upon 'assistance and rehabilitation,' upon maintaining and strengthening family life, and upon 'maximum self-support and personal independence consistent with the maintenance of continuing parental care and protection, * * *' 42 U.S.C. § 601 (1964 ed., Supp. V); Dandridge v. Williams, 397 U.S. 471 , 479 , 90 S.Ct. 1153, 1158, 25 L.Ed.2d 491 (1970), and id., at 510, 90 S.Ct., at 1174 (Marshall, J., dissenting). It requires cooperation from the state agency upon specified standards and in specified ways. And it is concerned about any possible exploitation of the child.
+
+24 
+5. The home visit, it is true, is not required by federal statute or regulation. 6 But it has been noted that the visit is 'the heart of welfare administration'; that it affords 'a personal, rehabilitative orientation, unlike that of most federal programs'; and that the 'more pronounced service orientation' effected by Congress with the 1956 amendments to the Social Security Act 'gave redoubled importance to the practice of home visiting.' Note, Rehabilitation, Investigation and the Welfare Home Visit, 79 Yale L.J. 746, 748 (1970). The home visit is an established routine in States besides New York. 7 
+
+25 
+6. The means employed by the New York agency are significant. Mrs. James received written notice several days in advance of the intended home visit. 8 The date was specified. Section 134—a of the New York Social Services Law, effective April 1, 1967, and set forth in n. 2, supra, sets the tone. Privacy is emphasized. The applicant-recipient is made the primary source of information as to eligibility. Outside informational sources, other than public records, are to be consulted only with the beneficiary's consent. Forcible entry or entry under false pretenses or visitation outside working hours or snooping in the home are forbidden. HEW Handbook of Public Assistance Administration, pt. IV, §§ 2200(a) and 2300; 18 NYCRR §§ 351.1, 351.6, and 351.7. All this minimizes any 'burden' upon the homeowner's right against unreasonable intrusion.
+
+26 
+7. Mrs. James, in fact, on this record presents no specific complaint of any unreasonable intrusion of her home and nothing that supports an inference that the desired home visit had as its purpose the obtaining of information as to criminal activity. She complains of no proposed visitation at an awkward or retirement hour. She suggests no forcible entry. She refers to no snooping. She describes no impolite or reprehensible conduct of any kind. She alleges only, in general and nonspecific terms, that on previous visits and, on information and belief, on visitation at the home of other aid recipients, 'questions concerning personal relationships, beliefs and behavior are raised and pressed which are unnecessary for a determination of continuing eligibility.' Paradoxically, this same complaint could be made of a conference held elsewhere than in the home, and yet this is what is sought by Mrs. James. The same complaint could be made of the census taker's questions. See Mr. Justice Marshall's opinion, as United States Circuit Judge, in United States v. Rickenbacker, 309 F.2d 462 (C.A.2 1962), cert. Denied, 371 U.S. 962 , 83 S.Ct. 542, 9 L.Ed.2d 509. What Mrs. James appears to want from the agency that provides her and her infant son with the necessities for life is the right to receive those necessities upon her own informational terms, to utilize the Fourth Amendment as a wedge for imposing those terms, and to avoid questions of any kind. 9 
+
+27 
+8. We are not persuaded, as Mrs. James would have us be, that all information pertinent to the issue of eligibility can be obtained by the agency through an interview at a place other than the home, or, as the District Court majority suggested, by examining a lease or a birth certificate, or by periodic medical examinations, or by interviews with school personnel. 303 F.Supp. at 943. Although these secondary sources might be helpful, they would not always assure verification of actual residence or of actual physical presence in the home, which are requisites for AFDC benefits, 10 or of impending medical needs. And, of course, little children, such as Maurice James, are not yet registered in school.
+
+28 
+9. The visit is not one by police or uniformed authority. It is made by a caseworker of some training 11 whose primary objective is, or should be, the welfare, not the prosecution, of the aid recipient for whom the worker has profound responsibility. As has already been stressed, the program concerns dependent children and the needy families of those children. It does not deal with crime or with the actual or suspected perpetrators of crime. The caseworker is not a sleuth but rather, we trust, is a friend to one in need.
+
+29 
+10. The home visit is not a criminal investigation, does not equate with a criminal investigation, and despite the announced fears of Mrs. James and those who would join her, is not in aid of any criminal proceeding. If the visitation serves to discourage misrepresentation or fraud, such a byproduct of that visit does not impress upon the visit itself a dominant criminal investigative aspect. And if the visit should, by chance, lead to the discovery of fraud and a criminal prosecution should follow, 12 then, even assuming that the evidence discovered upon the home visitation is admissible, an issue upon which we express no opinion, that is a routine and expected fact of life and a consequence no greater than that which necessarily ensues upon any other discovery by a citizen of criminal conduct.
+
+30 
+11. The warrant procedure, which the plaintiff appears to claim to be so precious to her, even if civil in nature, is not without its seriously objectionable features in the welfare context. If a warrant could be obtained (the plaintiff affords us little help as to how it would be obtained), it presumably could be applied for ex parte, its execution would require no notice, it would justify entry by force, and its hours for execution 13 would not be so limited as those prescribed for home visitation. The warrant necessarily would imply conduct either criminal or out of compliance with an asserted governing standard. Of course, the force behind the warrant argument, welcome to the one asserting it, is the fact that it would have to rest upon probable cause, and probable cause in the welfare context, as Mrs. James concedes, requires more than the mere need of the caseworker to see the child in the home and to have assurance that the child is there and is receiving the benefit of the aid that has been authorized for it. In this setting the warrant argument is out of place.
+
+31 
+It seems to us that the situation is akin to that where an Internal Revenue Service agent, in making a routine civil audit of a taxpayer's income tax return, asks that the taxpayer produce for the agent's review some proof of a deduction the taxpayer has asserted to his benefit in the computation of his tax. If the taxpayer refuses, there is, absent fraud, only a disallowance of the claimed deduction and a consequent additional tax. The taxpayer is fully within his 'rights' in refusing to produce the proof, but in maintaining and asserting those rights a tax detriment results and it is a detriment of the taxpayer's own making. So here Mrs. James has the 'right' to refuse the home visit, but a consequence in the form of cessation of aid, similar to the taxpayer's resultant additional tax, flows from that refusal. The choice is entirely hers, and nothing of constitutional magnitude is involved.
+
+VI
+
+32 
+Camara v. Municipal Court, 387 U.S. 523 , 87 S.Ct. 1727, 18 L.Ed.2d 930 (1967), and its companion case, See v. City of Seattle, 387 U.S. 541 , 87 S.Ct. 1737, 18 L.Ed.2d 943 (1967), both by a divided Court, are not inconsistent with our result here. Those cases concerned, respectively, a refusal of entry to city housing inspectors checking for a violation of a building's occupancy permit, and a refusal of entry to a fire department representative interested in compliance with a city's fire code. In each case a majority of this Court held that the Fourth Amendment barred prosecution for refusal to permit the desired warrantless inspection. Frank v. Maryland, 359 U.S. 360 , 79 S.Ct. 804, 3 L.Ed.2d 877 (1959), a case that reached an opposing result and that concerned a request by a health officer for entry in order to check the source of a rat infestation, was pro tanto overruled. Both Frank and Camara involved dwelling quarters. See had to do with a commercial warehouse.
+
+33 
+But the facts of the three cases are significantly different from those before us. Each concerned a true search for violations. Frank was a criminal prosecution for the owner's refusal to permit entry. So, too, was See, Camara had to do with a writ of prohibition sought to prevent an already pending criminal prosecution. The community welfare aspects, of course, were highly important, but each case arose in a criminal context where a genuine search was denied and prosecution followed.
+
+34 
+In contrast, Mrs. James is not being prosecuted for her refusal to permit the home visit and is not about to be so prosecuted. Her wishes in that respect are fully honored. We have not been told, and have not found, that her refusal is made a criminal act by any applicable New York or federal statute. The only consequence of her refusal is that the payment of benefits ceases. Important and serious as this is, the situation is no different than if she had exercised a similar negative choice initially and refrained from applying for AFDC benefits. If a statute made her refusal a criminal offense, and if this case were one concerning her prosecution under that statute, Camara and See would have conceivable pertinency.
+
+VII
+
+35 
+Our holding today does not mean, of course, that a termination of benefits upon refusal of a home visit is to be upheld against constitutional challenge under all conceivable circumstances. The early morning mass raid upon homes of welfare recipients is not unknown. See Parrish v. Civil Service Comm., 66 Cal.2d 260, 57 Cal.Rptr. 623, 425 P.2d 223 (1967); Reich, Midnight Welfare Searches and the Social Security Act, 72 Yale L.J. 1347 (1963). But that is not this case. Facts of that kind present another case for another day.
+
+36 
+We therefore conclude that the home visitation as structured by the New York statutes and regulations is a reasonable administrative tool; that it serves a valid and proper administrative purpose for the dispensation of the AFDC program; that it is not an unwarranted invasion of personal privacy; and that it violates no right guaranteed by the Fourth Amendment .
+
+37 
+Reversed and remanded with directions to enter a judgment of dismissal.
+
+38 
+It is so ordered.
+
+39 
+Reversed and remanded with directions.
+
+40 
+Mr. Justice WHITE concurs in the judgment and joins the opinion of the Court with the exception of Part IV thereof.
+
+41 
+Mr. Justice DOUGLAS, dissenting.
+
+42 
+We are living in a society where one of the most important forms of property is government largesse which some call the 'new property.' 1 The payrolls of government are but one aspect of that 'new property.' Defense contracts, highway contracts, and the other multifarious forms of contracts are another part. So are subsidies to air, rail, and other carriers. So are disbursements by government for scientific research. 2 So are TV and radio licenses to use the air space which of course is part of the public domain. Our concern here is not with those subsidies but with grants that directly or indirectly implicate the home life of the recipients.
+
+43 
+In 1969 roughly 127 billion dollars were spent by the federal, state, and local governments on 'social welfare.' 3 To farmers alone almost four billion dollars were paid, in part, for not growing certain crops. Almost 129,000 farmers received $5,000 or more, their total benefits exceeding $1,450,000,000. 4 Those payments were in some instances very large, a few running a million or more a year. But the majority were payments under $5,000 each.
+
+44 
+Yet almost every beneficiary whether rich or poor, rural or urban, has a 'house'—one of the places protected by the Fourth Amendment against 'unreasonable searches and seizures.' 5 The question in this case is whether receipt of largesse from the government makes the home of the beneficiary subject to access by an inspector of the agency of oversight, even though the beneficiary objects to the intrusion and even though the Fourth Amendment 's procedure for access to one's house or home is not followed. The penalty here is not, of course, invasion of the privacy of Barbara James, only her loss of federal or state largesse. That, however, is merely rephrasing the problem. Whatever the semantics, the central question is whether the government by force of its largesse has the power to 'buy up' rights guaranteed by the Constitution. 6 But for the assertion of her constitutional right, Barbara James in this case would have received the welfare benefit.
+
+45 
+We spoke in Speiser v. Randall, 357 U.S. 513 , 78 S.Ct. 1332, 2 L.Ed.2d 1460, of the denial of tax exemptions by a State because of exercise of First Amendment rights.
+
+46 
+'It cannot be gainsaid that a discriminatory denial of a tax exemption for engaging in speech is a limitation on free speech. * * * To deny an exemption to claimants who engage in certain forms of speech is in effect to penalize them for such speech. Its deterrent effect is the same as if the State were to fine them for this speech.' Id., at 518, 78 S.Ct., at 1338.
+
+47 
+Likewise, while second-class mail rates may be granted or withheld by the Government, we would not allow them to be granted 'on condition that certain economic or political ideas not be disseminated.' Hannegan v. Esquire, Inc., 327 U.S. 146 , 156 , 66 S.Ct. 456, 461, 90 L.Ed. 586.
+
+48 
+In Sherbert v. Verner, 374 U.S. 398 , 83 S.Ct. 1790, 10 L.Ed.2d 965, a State providing unemployment insurance required recipients to accept suitable employment when it became available or lost the benefits. An unemployed lady was offered a job requiring her to work Saturdays but she refused because she was a Seventh Day Adventist to whom Saturday was the Sabbath. The State canceled her unemployment benefits and we reversed, saying:
+
+49 
+'The ruling forces her to choose between following the precepts of her religion and forfeiting benefits, on the one hand, and abandoning one of the precepts of her religion in order to accept work, on the other hand. Governmental imposition of such a choice puts the same kind of burden upon the free exercise of religion as would a fine imposed against appellant for her Saturday worship.
+
+50 
+'Nor may the South Carolina court's construction of the statute be saved from constitutional infirmity on the ground that unemployment compensation benefits are not appellant's 'right' but merely a 'privilege.' It is too late in the day to doubt that the liberties of religion and expression may be infringed by the denial of or placing of conditions upon a benefit or privilege * * *. (T)o condition the availability of benefits upon this appellant's willingness to violate a cardinal principle of her religious faith effectively penalizes the free exercise of her constitutional liberties.' Id., at 404, 406, 83 S.Ct., at 1794, 1795.
+
+51 
+These cases are in the tradition of United States v. Chicago, M. St. P. & P. R. Co., 282 U.S. 311 , 328 —329, 51 S.Ct. 159, 163 164, 75 L.Ed. 359 7 where Mr. Justice Sutherland, writing for the Court, said:
+
+52 
+'(T)he rule is that the right to continue the exercise of a privilege granted by the state cannot be made to depend upon the grantee's submission to a condition prescribed by the state which is hostile to the provisions of the federal Constitution.' 8 
+
+53 
+What we said in those cases is as applicable to Fourth Amendment rights as to those of the First. The Fourth, of course, speaks of 'unreasonable' searches and seizures, while the First is written in absolute terms. But the right of privacy which the Fourth protects is perhaps as vivid in our lives as the right of expression sponsored by the First. Griswold v. Connecticut, 381 U.S. 479 , 484 , 85 S.Ct. 1678, 1681, 14 L.Ed.2d 510. If the regime under which Barbara James lives were enterprise capitalism as, for example, if she ran a small factory geared into the Pentagon's procurement program, she certainly would have a right to deny inspectors access to her home unless they came with a warrant.
+
+54 
+That is the teaching of Camara v. Municipal Court, 387 U.S. 523 , 87 S.Ct. 1727, 18 L.Ed.2d 930, and See v. City of Seattle, 387 U.S. 541 , 87 S.Ct. 1737, 18 L.Ed.2d 943. In those cases we overruled Frank v. Maryland, 359 U.S. 360 , 79 S.Ct. 804, 3 L.Ed.2d 877, and held the Fourth Amendment applicable to administrative searches of both the home and a business. The applicable principle, as stated in Camara as 'justified by history and by current experience' is that 'except in certain carefully defined classes of cases, a search of private property without proper consent is 'unreasonable' unless it has been authorized by a valid search warrant.' 387 U.S., at 528 — 529 , 87 S.Ct., at 1731. In See, we added that the 'businessman, like the occupant of a residence, has a constitutional right to go about his business free from unreasonable official entries upon his private commercial property.' Id., 387 U.S., at 543 , 87 S.Ct., at 1739. Thee is not the slightest hint in See that the Government could condition a business license on the 'consent' of the licensee to the administrative searches we held violated the Fourth Amendment . It is a strange jurisprudence indeed which safeguards the businessman at his place of work from warrantless searches but will not do the same for a mother in her home.
+
+55 
+Is a search of her home without a warrant made 'reasonable' merely because she is dependent on government largesse?
+
+56 
+Judge Skelly Wright has stated the problem succinctly:
+
+57 
+'Welfare has long been considered the equivalent of charity and its recipients have been subjected to all kinds of dehumanizing experiences in the government's effort to police its welfare payments. In fact, over half a billion dollars are expended annually for administration and policing in connection with the Aid to Families with Dependent Children program. Why such large sums are necessary for administration and policing has never been adequately explained. No such sums are spent policing the government subsidies granted to farmers, airlines, steamship companies, and junk mail dealers, to name but a few. The truth is that in this subsidy area society has simply adopted a double standard, one for aid to business and the farmer and a different one for welfare.' Poverty, Minorities, and Respect For Law, 1970 Duke L.J. 425, 437—438.
+
+58 
+If the welfare recipient was not Barbara James but a prominent, affluent cotton or wheat farmer receiving benefit payments for not growing crops, would not the approach be different? Welfare in aid of dependent children, like social security and unemployment benefits, has an aura of suspicion. 9 There doubtless are frauds in every sector of public welfare whether the recipient be a Barbara James or someone who is prominent or influential. But constitutional rights—here the privacy of the home—are obviously not dependent on the proverty or on the affluence of the beneficiary. It is the precincts of the home that the Fourth Amendment protects; and their privacy is as important to the lowly as to the mighty. 10 
+
+59 
+'(S)tudies tell us that the typical middle income American reaches retirement age with a whole bundle of interests and expectations: as homeowner, as small investor, and as social security 'beneficiary.' Of these, his social security retirement benefits are probably his most important resource. Should this, the most significant of his rights, be entitled to a quality of protection inferior to that afforded his other interests? It becomes the task of the rule of law to surround this new 'right' to retirement benefits with protections against arbitrary government action, with substantive and procedural safeguards that are as effective in context as the safeguards enjoyed by traditional rights of property in the best tradition of the older law.' 11 
+
+60 
+It may be that in some tenements one baby will do service to several women and call each one 'mom.' It may be that other frauds, less obvious, will be perpetrated. But if inspectors want to enter the precincts of the home against the wishes of the lady of the house, they must get a warrant. The need for exigent action as in cases of 'hot pursuit' is not present, for the lady will not disappear; nor will the baby.
+
+61 
+I would place the same restrictions on inspectors entering the homes of welfare beneficiaries as are on inspectors entering the homes of those on the payroll of government, or the homes of those who contract with the government, or the homes of those who work for those having government contracts. The values of the home protected by the Fourth Amendment are not peculiar to capitalism as we have known it; they are equally relevant to the new form of socialism which we are entering. Moreover, as the numbers of functionaries and inspectors multiply, the need for protection of the individual becomes indeed more essential if the values of a free society are to remain.
+
+62 
+What Lord Action wrote Bishop Creighton 12 about the corruption of power is increasingly pertinent today:
+
+63 
+'I cannot accept your canon that we are to judge Pope and King unlike other men, with a favourable presumption that they did no wrong. If there is any presumption it is the other way against holders of power, increasing as the power increases. Historic responsibility has to make up for the want of legal responsibility. Power tends to corrupt and absolute power corrupts absolutely. Great men are almost always bad men, even when they exercise influence and not authority: still more when you superadd the tendency or the certainty of corruption by authority.'
+
+64 
+The bureaucracy of modern government is not only slow, lumbering, and oppressive; it is omnipresent. It touches everyone's life at numerous points. It pries more and more into private affairs, breaking down the barriers that individuals erect to give them some insulation from the intrigues and harassments of modern life. 13 Isolation is not a constitutional guarantee; but the sanctity of the sanctuary of the home is such—as marked and defined by the Fourth Amendment , McDonald v. United States, 335 U.S. 451 , 453 , 69 S.Ct. 191, 192, 93 L.Ed. 153. What we do today is to depreciate it.
+
+65 
+I would sustain the judgment of the three-judge court in the present case.
+
+APPENDIX I OF DOUGLAS, J.,
+
+DISSENTING
+
+66 
+STATISTICAL ABSTRACT OF THE UNITED STATES, 1970, p. 277.
+
+67 
+Social Welfare Expenditures, by Source of Funds and Public Program:
+
+1967 to 1969
+
+68 
+(In millions of dollars)
+
+1967 1968
+
+1969 (prel.)
+
+Program
+
+69 
+................ Federal. State Federal State Federal State
+
+70 
+......................... and. and and
+
+71 
+......................... local local local
+
+CC∅ |

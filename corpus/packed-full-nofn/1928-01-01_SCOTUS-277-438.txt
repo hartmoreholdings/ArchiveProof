@@ -1,0 +1,329 @@
+[SCOTUS-277-438] Olmstead v. United States, 277 U.S. 438 (decided 1928-01-01)
+Source: https://www.law.cornell.edu/supremecourt/text/277/438 (opinion text, public domain)
+---
+277 U.S. 438
+
+48 S.Ct. 564
+
+72 L.Ed. 944
+
+OLMSTEAD et al.
+v.
+UNITED STATES. GREEN et al. v. SAME McINNIS v. SAME.
+
+No. 493.
+
+No. 532.
+
+No. 533.
+
+Argued Feb. 20 and 21, 1928.
+
+Decided June 4, 1928.
+
+Mr. Chief Justice TAFT delivered the opinion of the Court.
+
+1 
+These cases are here by certiorari from the Circuit Court of Appeals for the Ninth Circuit. 19 F.(2d) 842, 53 A. L. R. 1472, and 19 F.(2d) 850. The petition in No. 493 Was filed August 30, 1927; in Nos. 532 and 533, September 9, 1927. They were granted with the distinct limitation that the hearing should be confined to the single question whether the use of evidence of private telephone conversations between the defendants and others, intercepted by means of wire tapping, amounted to a violation of the Fourth and Fifth Amendment s. 276 U. S. 609 , 48 S. Ct. 207, 72 L. Ed. —.
+
+2 
+The petitioners were convicted in the District Court for the Western District of Washington of a conspiracy to violate the National Prohibition Act ( 27 USC A) by unlawfully possessing, transporting and importing intoxicating liquors and maintaining nuisances, and by selling intoxicating liquors. Seventy-two others, in addition to the petitioners, were indicted. Some were not apprehended, some were acquitted, and others pleaded guilty.
+
+3 
+The evidence in the records discloses a conspiracy of amazing magnitude to import, possess, and sell liquor unlawfully. It involved the employment of not less than 50 persons, of two sea-going vessels for the transportation of liquor to British Columbia, of smaller vessels for coastwise transportation to the state of Washington, the purchase and use of a branch beyond the suburban limits of Seattle, with a large underground cache for storage and a number of smaller caches in that city, the maintenance of a central office manned with operators, and the employment of executives, salesmen, deliverymen dispatchers, scouts, bookkeepers, collectors, and an attorney. In a bad month sales amounted to $176,000; the aggregate for a year must have exceeded $2,000,000.
+
+4 
+Olmstead was the leading conspirator and the general manager of the business. He made a contribution of $10,000 to the capital; 11 others contributed $1,000 each. The profits were divided, one-half to Olmstead and the remainder to the other 11. Of the several offices in Seattle, the chief one was in a large office building. In this there were three telephones on three different lines. There were telephones in an office of the manager in his own home, at the homes of his associates, and at other places in the city. Communication was had frequently with Vancouver, British Columbia. Times were fixed for the deliveries of the 'stuff' to places along Puget Sound near Seattle, and from there the liquor was removed and deposited in the caches already referred to. One of the chief men was always on duty at the main office to receive orders by the telephones and to direct their filling by a corps of men stationed in another room-the 'bull pen.' The call numbers of the telephones were given to those known to be likely customers. At times the sales amounted to 200 cases of liquor per day.
+
+5 
+The information which led to the discovery of the conspiracy and its nature and extent was largely obtained by intercepting messages on the telephones of the conspirators by four federal prohibition officers. Small wires were inserted along the ordinary telephone wires from the residences of four of the petitioners and those leading from the chief office. The insertions were made without trespass upon any property of the defendants. They were made in the basement of the large office building. The taps from house lines were made in the streets near the houses.
+
+6 
+The gathering of evidence continued for many months. Conversations of the conspirators, of which refreshing stenographic notes were currently made, were testified to by the government witnesses. They revealed the large business transactions of the partners and their subordinates. Men at the wires heard the orders given for liquor by customers and the acceptances; they became auditors of the conversations between the partners. All this disclosed the conspiracy charged in the indictment. Many of the intercepted conversations were not merely reports, but parts of the criminal acts. The evidence also disclosed the difficulties to which the conspirators were subjected, the reported news of the capture of vessels, the arrest of their men, and the seizure of cases of liquor in garages and other places. It showed the dealing by Olmstead, the chief conspirator, with members of the Seattle police, the messages to them which secured the release of arrested members of the conspiracy, and also direct promises to officers of payments as soon as opportunity offered.
+
+The Fourth Amendment provides:
+
+7 
+'The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no warrants shall issue, but upon probable cause, supported by oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized.'
+
+And the Fifth:
+
+8 
+'No person * * * shall be compelled in any criminal case to be a witness against himself.' It will be helpful to consider the chief cases in this court which bear upon the construction of these amendments.
+
+9 
+Boyd v. United States, 116 U. S. 616 , 6 S. Ct. 524, 29 L. Ed. 746, was an information filed by the District Attorney in the federal court in a cause of seizure and forfeiture against 35 cases of plate glass, which charged that the owner and importer, with intent to defraud the revenue, made an entry of the imported merchandise by means of a fraudulent or false invoice. It became important to show the quantity and value of glass contained in 29 cases previously imported. The fifth section of the Act of June 22, 1874 ( 19 USC A § 535), provided that, in cases not criminal under the revenue laws, the United States attorney, whenever he thought an invoice, belonging to the defendant, would tend to prove any allegation made by the United States, might by a written motion, describing the invoice and setting forth the allegation which he expected to prove, secure a notice from the court to the defendant to produce the invoice, and, if the defendant refused to produce it, the allegations stated in the motion should be taken as confessed, but if produced the United States attorney should be permitted, under the direction of the court, to make an examination of the invoice, and might offer the same in evidence. This act had succeeded the act of 1867 ( 14 Stat. 547 ), which provided in such cases the District Judge, on affidavit of any person interested, might issue a warrant to the marshall to enter the premises where the invoice was and take possession of it and hold it subject to the order of the judge. This had been preceded by the act of 1863 ( 12 Stat. 740 ) of a similar tenor, except that it directed the warrant to the collector instead of the marshal. The United States attorney followed the act of 1874 and compelled the production of the invoice.
+
+10 
+The court held the act of 1874 repugnant to the Fourth and Fifth Amendment s. As to the Fourth Amendment , Justice Bradley said (page 621 (6 S. Ct. 527)): 'But, in regard to the Fourth Amendment , it is contended that, whatever might have been alleged against the constitutionality of the acts of 1863 and 1867, that of 1874, under which the order in the present case was made, is free from constitutional objection, because it does not authorize the search and seziure of books and papers, but only requires the defendant or claimant to produce them. That is so; but it declares that if he does not produce them, the allegations which it is affirmed they will prove shall be taken as confessed. This is tantamount to compelling their production; for the prosecuting attorney will always be sure to state the evidence expected to be derived from them as strongly as the case will admit of. It is true that certain aggravating incidents of actual search and seizure, such as forcible entry into a man's house and searching amongst his papers, are wanting, and to this extent the proceeding under the act of 1874 is a mitigation of that which was authorized by the former acts; but it accomplishes the substantial object of those acts in forcing from a party evidence against himself. It is our opinion, therefore, that a compulsory production of a man's private papers to establish a criminal charge against him, or to forfeit his property, is within the scope of the Fourth Amendment to the Constitution, in all cases in which a search and seizure would be; because it is a material ingredient, and effects the sole object and purpose of search and seizure.'
+
+11 
+Concurring, Mr. Justice Miller and Chief Justice Waite said that they did not think the machinery used to get this evidence amounted to a search and seizure, but they agreed that the Fifth Amendment had been violated.
+
+12 
+The statute provided an official demand for the production of a paper of document by the defendant, for official search and use as evidence on penalty that by refusal he should be conclusively held to admit the incriminating character of the document as charged. It was certainly no straining of the language to construe the search and seizure under the Fourth Amendment to include such official procedure.
+
+13 
+The next case, and perhaps the most important, is Weeks v. United States, 232 U. S. 383 , 34 S. Ct. 341, 58 L. Ed. 652, L. R. A. 1915B, 834, Ann. Cas. 1815C, 1177, a conviction for using the mails to transmit coupons or tickets in a lottery enterpise. The defendant was arrested by a police officer without a warrant. After his arrest, other police officers and the United States marshal went to his house, got the key from a neighbor, entered the defendant's room, and searched it, and took possession of various papers and articles. Neither the marshal nor the police officers had a search warrant. The defendant filed a petition in court asking the return of all his property. The court ordered the return of everything not pertinent to the charge, but denied return of relevant evidence. After the jury was sworn, the defendant again made objection, and on introduction of the papers contended that the search without warrant was a violation of the Fourth and Fifth Amendment s, and they were therefore inadmissible. This court held that such taking of papers by an official of the United States, acting under color of his office, was in violation of the constitutional rights of the defendant, and upon making seasonable application he was entitled to have them restored, and that by permitting their use upon the trial the trial court erred.
+
+14 
+The opinion cited with approval language of Mr. Justice Field in Ex parte Jackson, 96 U. S. 727 , 733 , 24 L. Ed. 877, saying that the Fourth Amendment as a principle of protection was applicable to sealed letters and packages in the mail, and that, consistently with it, such matter could only be opened and examined upon warrants issued on oath or affirmation particularly describing the thing to be seized.
+
+15 
+In Silverthorne Lumber Co. v. United States, 251 U. S. 385 , 40 S. Ct. 182, 64 L. Ed. 319, 24 A. L. R. 1426, the defendants were arrested at their homes and detained in custody. While so detained, representatives of the government without authority went to the office of their company and seized all the books, papers, and documents found there. An application for return of the things was opposed by the district attorney, who produced a subpoena for certain documents relating to the charge in the indictment then on file. The court said:
+
+16 
+'Thus the case is not that of knowledge acquired through the wrongful act of a stranger, but it must be assumed that the government planned or at all events ratified the whole performance.'
+
+17 
+And it held that the illegal character of the original seizure characterized the entire proceeding and under the Weeks Case the seized papers must be restored.
+
+18 
+In Amos v. United States, 255 U. S. 313 , 41 S. Ct. 266, 65 L. Ed. 654, the defendant was convicted of concealing whisky on which the tax had not been paid. At the trial he presented a petition asking that private property seized in a search of his house and store 'within his curtilage' without warrant should be returned. This was denied. A woman, who claimed to be his wife, was told by the revenue officers that they had come to search the premises for violation of the revenue law. She opened the door; they entered and found whisky. Further searches in the house disclosed more. It was held that this action constituted a violation of the Fourth Amendment , and that the denial of the motion to restore the whisky and to exclude the testimony was error.
+
+19 
+In Gouled v. United States, 255 U. S. 298 , 41 S. Ct. 261, 65 L. Ed. 647, the facts were these: Gouled and two others were charged with conspiracy to defraud the United States. One pleaded guilty and another was acquitted. Gouled prosecuted error. The matter was presented here on questions propounded by the lower court. The first related to the admission in evidence of a paper surreptitiously taken from the office of the defendant by one acting under the direction of an officer of the Intelligence Department of the Army of the United States. Gouled was suspected of the crime. A private in the United States Army, pretending to make a friendly call on him, gained admission to his office, and in his absence, without warrant of any character, seized and carried away several documents. One of these, belonging to Gouled, was delivered to the United States attorney and by him introduced in evidence. When produced it was a surprise to the defendant. He had had no opportunity to make a previous motion to secure a return of it. The paper had no pecuniary value, but was relevant to the issue made on the trial. Admission of the paper was considered a violation of the Fourth Amendment .
+
+20 
+Agnello v. United States, 269 U. S. 20 , 46 S. Ct. 4, 70 L. Ed. 145, 51 A. L. R. 409, held that the Fourth and Fifth Amendment s were violated by admission in evidence of contraband narcotics found in defendant's house, several blocks distant from the place of arrest, after his arrest and seized there without a warrant. Under such circumstances the seizure could not be justified as incidental to the arrest.
+
+21 
+There is no room in the present case for applying the Fifth Amendment , unless the Fourth Amendment was first violated. There was no evidence of compulsion to induce the defendants to talk over their many telephones. They were continually and voluntarily transacting business without knowledge of the interception. Our consideration must be confined to the Fourth Amendment .
+
+22 
+The striking outcome of the Weeks Case and those which followed it was the sweeping declaration that the Fourth Amendment , although not referring to or limiting the use of evidence in court, really forbade its introduction, if obtained by government officers through a violation of the amendment. Theretofore many had supposed that under the ordinary common-law rules, if the tendered evidence was pertinent, the method of obtaining it was unimportant. This was held by the Supreme Judicial Court of Massachusetts in Commonwealth v. Dana, 2 Metc. 329, 337. There it was ruled that the only remedy open to a defendant whose rights under a state constitutional equivalent of the Fourth Amendment had been invaded was by suit and judgment for damages, as Lord Camden held in Entick v. Carrington, 19 Howell, State Trials, 1029. Mr. Justice Bradley made effective use of this case in Boyd v. United States. But in the Weeks Case, and those which followed, this court decided with great emphasis and established as the law for the federal courts that the protection of the Fourth Amendment would be much impaired, unless it was held that not only was the official violator of the rights under the amendment subject to action at the suit of the injured defendant, but also that the evidence thereby obtained could not be received.
+
+23 
+The well-known historical purpose of the Fourth Amendment , directed against general warrants and writs of assistance, was to prevent the use of governmental force to search a man's house, his person, his papers, and his effects, and to prevent their seizure against his will. This phase of the misuse of governmental power of compulsion is the emphasis of the opinion of the court in the Boyd Case. This appears, too, in the Weeks Case, in the Silverthorne Case, and in the Amos Case.
+
+24 
+Gouled v. United States carried the inhibition against unreasonable searches and seizures to the extreme limit. Its authority is not to be enlarged by implication, and must be confined to the precise state of facts disclosed by the record. A representative of the Intelligence Department of the Army, having by stealth obtained admission to the defendant's office, seized and carried away certain private papers valuable for evidential purposes. This was held an unreasonable search and seizure within the Fourth Amendment . A stealthy entrance in such circumstances became the equivalent to an entry by force. There was actual entrance into the private quarters of defendant and the taking away of something tangible. Here we have testimony only of voluntary conversations secretly overheard.
+
+25 
+The amendment itself shows that the search is to be of material things-the person, the house, his papers, or his effects. The description of the warrant necessary to make the proceeding lawful is that it must specify the place to be searched and the person or things to be seized.
+
+26 
+It is urged that the language of Mr. Justice Field in Ex parte Jackson, already quoted, offers an analogy to the interpretation of the Fourth Amendment in respect of wire tapping. But the analogy fails. The Fourth Amendment may have proper application to a sealed letter in the mail, because of the constitutional provision for the Postoffice Department and the relations between the government and those who pay to secure protection of their sealed letters. See Revised Statutes, §§ 3978 to 3988, whereby Congress monopolizes the carriage of letters and excludes from that business everyone else, and section 3929 ( 39 USC A § 259), which forbids any postmaster or other person to open any letter not addressed to himself. It is plainly within the words of the amendment to say that the unlawful rifling by a government agent of a sealed letter is a search and seizure of the sender's papers of effects. The letter is a paper, an effect, and in the custody of a government that forbids carriage, except under its protection.
+
+27 
+The United States takes no such care of telegraph or telephone messages as of mailed sealed letters. The amendment does not forbid what was done here. There was no searching. There was no seizure. The evidence was secured by the use of the sense of hearing and that only. There was no entry of the houses or offices of the defendants.
+
+28 
+By the invention of the telephone 50 years ago, and its application for the purpose of extending communications, one can talk with another at a far distant place.
+
+29 
+The language of the amendment cannot be extended and expanded to include telephone wires, reaching to the whole world from the defendant's house or office. The intervening wires are not part of his house or office, any more than are the highways along which they are stretched.
+
+30 
+This court, in Carroll v. United States, 267 U. S. 132 , 149 , 45 S. Ct. 280, 284 (69 L. Ed. 543, 39 A. L. R. 790), declared:
+
+31 
+'The Fourth Amendment is to be construed in the light of what was deemed an unreasonable search and seizure when it was adopted, and in a manner which will conserve public interests, as well as the interest and rights of individual citizens.'
+
+32 
+Justice Bradley, in the Boyd Case, and Justice Clarke, in the Gouled Case, said that the Fifth Amendment and the Fourth Amendment were to be liberally construed to effect the purpose of the framers of the Constitution in the interest of liberty. But that cannot justify enlargement of the language employed beyond the possible practical meaning of houses, persons, papers, and effects, or so to apply the words search and seizure as to forbid hearing or sight.
+
+33 
+Hester v. United States, 265 U. S. 57 , 44 S. Ct. 445, 68 L. Ed. 898, held that the testimony of two officers of the law who trespassed on the defendant's land, concealed themselves 100 yards away from his house, and saw him come out and hand a bottle of whisky to another, was not inadmissible. While there was a trespass, there was no search of person, house, papers, or effects. United States v. Lee, 274 U. S. 559 , 563 , 47 S. Ct. 746, 71 L. Ed. 1202; Eversole v. State, 106 Tex. Cr. R. 567, 294 S. W. 210.
+
+34 
+Congress may, of course, protect the secrecy of telephone messages by making them, when intercepted, inadmissible in evidence in federal criminal trials, by direct legislation, and thus depart from the common law of evidence. But the courts may not adopt such a policy by attributing an enlarged and unusual meaning to the Fourth Amendment . The reasonable view is that one who installs in his house a telephone instrument with connecting wires intends to project his voice to those quite outside, and that the wires beyond his house, and messages while passing over them, are not within the protection of the Fourth Amendment . Here those who intercepted the projected voices were not in the house of either party to the conversation.
+
+35 
+Neither the cases we have cited nor any of the many federal decisions brought to our attention hold the Fourth Amendment to have been violated as against a defendant, unless there has been an official search and seizure of his person or such a seizure of his papers or his tangible material effects or an actual physical invasion of his house 'or curtilage' for the purpose of making a seizure.
+
+36 
+We think, therefore, that the wire tapping here disclosed did not amount to a search or seizure within the meaning of the Fourth Amendment .
+
+37 
+What has been said disposes of the only question that comes within the terms of our order granting certiorari in these cases. But some of our number, departing from that order, have concluded that there is merit in the twofold objection, overruled in both courts below, that evidence obtained through intercepting of telephone messages by a government agents was inadmissible, because the mode of obtaining it was unethical and a misdemeanor under the law of Washington. To avoid any misapprehension of our views of that objection we shall deal with it in both of its phases.
+
+38 
+While a territory, the English common law prevailed in Washington, and thus continued after her admission in 1889. The rules of evidence in criminal cases in courts of the United States sitting there consequently are those of the common law. United States v. Reid, 12 How. 361, 363, 366, 13 L. Ed. 1023; Logan v. United States, 144 U. S. 263 , 301 , 12 S. Ct. 617, 36 L. Ed. 429; Rosen v. United States, 245 U. S. 467 , 38 S. Ct. 148, 62 L. Ed. 406; Withaup v. United States (C. C. A.) 127 F. 530, 534; Robinson v. United States (C. C. A.) 292 F. 683, 685.
+
+39 
+The common-law rule is that the admissibility of evidence is not affected by the illegality of the means by which it was obtained. Professor Greenleaf, in his work on Evidence (volume 1 (12th Ed., by Redfield) § 254(a)), says:
+
+40 
+'It may be mentioned in this place, that though papers and other subjects of evidence may have been illegally taken from the possession of the party against whom they are offered, or otherwise unlawfully obtained, this is no valid objection to their admissibility, if they are pertinent to the issue. The court will not take notice how they were obtained, whether lawfully or unlawfully, nor will it form an issue, to determine that question.'
+
+41 
+Mr. Jones, in his work on the same subject, refers to Mr. Greenleaf's statement, and says:
+
+42 
+'Where there is no violation of a constitutional guaranty, the verity of the above statement is absolute.' Section 2075, note 3, vol. 5.
+
+43 
+The rule is supported by many English and American cases cited by Jones in section 2075, note 3, and section 2076, note 6, vol. 5; and by Wigmore, vol. 4, § 2183. It is recognized by this court in Adams v. New York, 192 U. S. 585 , 24 S. Ct. 372, 48 L. Ed. 575. The Weeks Case announced an exception to the commonlaw rule by excluding all evidence in the procuring of which government officials took part by methods forbidden by the Fourth and Fifth Amendment s. Many state courts do not follow the Weeks Case. People v. Defore, 242 N. Y. 13, 150 N. E. 585. But those who do treat it as an exception to the general common-law rule and required by constitutional limitations. Hughes v. State, 145 Tenn. 544, 551, 566, 238 S. W. 588, 20 A. L. R. 639; State v. Wills, 91 W. Va. 659, 677, 114 S. E. 261, 24 A. L. R. 1398; State v. Slamon, 73 Vt. 212, 214, 215, 50 A. 1097, 87 Am. St. Rep. 711; Gindrat v. People, 138 Ill. 103, 111, 27 N. E. 1085; People v. Castree, 311 Ill. 392, 396, 397, 143 N. E. 112, 32 A. L. R. 357; State v. Gardner, 77 Mont. 8, 21, 249 P. 574, 52 A. L. R. 454; State v. Fahn, 53 N. D. 203, 210, 205 N. W. 67. The common-law rule must apply in the case at bar.
+
+44 
+Nor can we, without the sanction of congressional enactment, subscribe to the suggestion that the courts have a discretion to exclude evidence, the admission of which is not unconstitutional, because unethically secured. This would be at variance with the common-law doctrine generally supported by authority. There is no case that sustains, nor any recognized text-book that gives color to, such a view. Our general experience shows that much evidence has always been receivable, although not obtained by conformity to the highest ethics. The history of criminal trials shows numerous cases of prosecutions of oathbound conspiracies for murder, robbery, and other crimes, where officers of the law have disguished themselves and joined the organizations, taken the oaths, and given themselves every appearance of active members engaged in the promotion of crime for the purpose of securing evidence. Evidence secured by such means has always been received.
+
+45 
+A standard which would forbid the reception of evidence, if obtained by other than nice ethical conduct by government officials, would make society suffer and give criminals greater immunity than has been known heretofore. In the absence of controlling legislation by Congress, those who realize the difficulties in bringing offenders to justice may well deem it wise that the exclusion of evidence should be confined to cases where rights under the Constitution would be violated by admitting it.
+
+46 
+The statute of Washington, adopted in 1909, provides (Remington Compiled Statutes 1922, § 2656(18) that:
+
+47 
+'Every person * * * who shall intercept, read or in any manner interrupt or delay the sending of a message over any telegraph or telephone line * * * shall be guilty of a misdemeanor.' This statute does not declare that evidence obtained by such interception shall be inadmissible, and by the common law, already referred to, it would not be. People v. McDonald, 177 App. Div. 806, 165 N. Y. S. 41. Whether the state of Washington may prosecute and punish federal officers violating this law, and those whose messages were intercepted may sue them civilly, is not before us. But clearly a statute, passed 20 years after the admission of the state into the Union, cannot affect the rules of evidence applicable in courts of the United States. Chief Justice Taney, in United States v. Reid, 12 How. 361, 363 (13 L. Ed. 1023), construing the thirty-fourth section of the Judiciary Act (now 28 USC A § 77), said:
+
+48 
+'But it could not be supposed, without very plain words to show it, that Congress intended to give to the states the power of prescribing the rules of evidence in trials for offenses against the United States. For this construction would in effect place the criminal jurisprudence of one sovereignty under the control of another.'
+
+49 
+See, also, Withaup v. United States (C. C. A.) 127 F. 530, 534.
+
+50 
+The judgments of the Circuit Court of Appeals are affirmed. The mandates will go down forthwith under rule 31.
+
+51 
+Affirmed.
+
+52 
+Mr. Justice HOLMES.
+
+53 
+My brother BRANDEIS has given this case so exhaustive an examination that I desire to add but a few words. While I do not deny it I am not prepared to say that the penumbra of the Fourth and Fifth Amendment s covers the defendant, although I fully agree that courts are apt to err by sticking too closely to the words of a law where those words import a policy that goes beyond them. Gooch v. Oregon Short Line R. R. Co., 258 U. S. 22 , 24 , 42 S. Ct. 192, 66 L. Ed. 443. But I think, as Mr. Justice BRANDEIS says, that apart from the Constitution the government ought not to use evidence obtained and only obtainable by a criminal act. There is no body of precedents by which we are bound, and which confines us to logical deduction from established rules. Therefore we must consider the two objects of desire both of which we cannot have and make up our minds which to choose. It is desirable that criminals should be detected, and to that end that all available evidence should be used. It also is desirable that the government should not itself foster and pay for other crimes, when they are the means by which the evidence is to be obtained. If it pays its officers for having got evidence by crime I do not see why it may not as well pay them for getting it in the same way, and I can attach no importance to protestations of disapproval if it knowingly accepts and pays and announces that in future it will pay for the fruits. We have to choose, and for my part I think it a less evil that some criminals should escape than that the government should play an ignoble part.
+
+54 
+For those who agree with me no distinction can be taken between the government as prosecutor and the government as judge. If the existing code does not permit district attorenys to have a hand in such dirty business it does not permit the judge to allow such iniquities to succeed. See Silverthorne Lumber Co. v. United States, 251 U. S. 385 , 40 S. Ct. 182, 64 L. Ed. 319, 24 A. L. R. 1426. And if all that I have said so far be accepted it makes no difference that in this case wire tapping is made a crime by the law of the state, not by the law of the United States. It is true that a state cannot make rules of evidence for courts of the United States, but the state has authority over the conduct in question, and I hardly think that the United States would appear to greater advantage when paying for an odious crime against state law than when inciting to the disregard of its own. I am aware of the often-repeated statement that in a criminal proceeding the court will not take notice of the manner in which papers offered in evidence have been obtained. But that somewhat rudimentary mode of disposing of the question has been overthrown by Weeks v. United States, 232 U. S. 383 , 34 S. Ct. 341, 58 L. Ed. 652, L. R. A. 1915B, 834, Ann. Cas. 1915C, 1177, and the cases that have followed it. I have said that we are free to choose between two principles of policy. But if we are to confine ourselves to precedent and logic the reason for excluding evidence obtained by violating the Constitution seems to me logically to lead to excluding evidence obtained by a crime of the officers of the law.
+
+55 
+Mr. Justice BRANDEIS (dissenting).
+
+56 
+The defendants were convicted of conspiring to violate the National Prohibition Act ( 27 USC A). Before any of the persons now charged had been arrested or indicted, the telephones by means of which they habitually communicated with one another and with others had been tapped by federal officers. To this end, a lineman of long experience in wire tapping was employed, on behalf of the government and at its expense. He tapped eight telephones, some in the homes of the persons charged, some in their offices. Acting on behalf of the government and in their official capacity, at least six other prohibition agents listened over the tapped wires and reported the messages taken. Their operations extended over a period of nearly five months. The typewritten record of the notes of conversations overheard occupies 775 typewritten pages. By objections seasonably made and persistently renewed, the defendants objected to the admission of the evidence obtained by wire tapping, on the ground that the government's wire tapping constituted an unreasonable search and seizure, in violation of the Fourth Amendment , and that the use as evidence of the conversations overheard compelled the defendants to be witnesses against themselves, in violation of the Fifth Amendment .
+
+57 
+The government makes no attempt to defend the methods employed by its officers. Indeed, it concedes that, if wire tapping can be deemed a search and seizure within the Fourth Amendment , such wire tapping as was practiced in the case at bar was an unreasonable search and seizure, and that the evidence thus obtained was inadmissible. But it relies on the language of the amendment, and it claims that the protection given thereby cannot properly be held to include a telephone conversation.
+
+58 
+'We must never forget,' said Mr. Chief Justice Marshall in McCulloch v. Maryland, 4 Wheat. 316, 407 4 L. Ed. 579, 'that it is a Constitution we are expounding.' Since then this court has repeatedly sustained the exercise of power by Congress, under various clauses of that instrument, over objects of which the fathers could not have dreamed. See Pensacola Telegraph Co. v. Western Union Telegraph Co., 96 U. S. 1 , 9 , 24 L. Ed. 708; Northern Pacific Ry. Co. v. North Dakota, 250 U. S. 135 , 39 S. Ct. 502, 63 L. Ed. 897; Dakota Central Telephone Co. v. South Dakota, 250 U. S. 163 , 39 S. Ct. 507, 63 L. Ed. 910, 4 A. L. R. 1623; Brooks v. United States, 267 U. S. 432 , 45 S. Ct. 345, 69 L. Ed. 699, 37 A. L. R. 1407. We have likewise held that general limitations on the powers of government, like those embodied in the due process clauses of the Fifth and Fourteenth Amendment s, do not forbid the United States or the states from meeting modern conditions by regulations which 'a century ago, or even half a century ago, probably would have been rejected as arbitrary and oppressive.' Village of Euclid v. Ambler Realty Co., 272 U. S. 365 , 387 , 47 S. Ct. 114, 118 (71 L. Ed. 303); Buck v. Bell, 274 U. S. 200 , 47 S. Ct. 584, 71 L. 1000. Clauses guaranteeing to the individual protection against specific abuses of power, must have a similar capacity of adaptation to a changing world. It was with reference to such a clause that this court said in Weems v. United States, 217 U. S. 349 , 373 , 30 S. Ct. 544, 551 (54 L. Ed. 793, 19 Ann. Cas. 705):
+
+59 
+'Legislation, both statutory and constitutional, is enacted, it is true, from an experience of evils, but its general language should not, therefore, be necessarily confined to the form that evil had theretofore taken. Time works changes, brings into existence new conditions and purposes. Therefore a principal to be vital must be capable of wider application than the mischief which gave it birth. This is peculiarly true of Constitutions. They are not ephemeral enactments, designed to meet passing occasions. They are, to use the words of Chief Justice Marshall, 'designed to approach immortality as nearly as human institutions can approach it.' The future is their care and provision for events of good and bad tendencies of which no prophecy can be made. In the application of a Constitution, therefore, our contemplation cannot be only of what has been but of what may be. Under any other rule a Constitution would indeed be as easy of application as it would be deficient in efficacy and power. Its general principles would have little value and be converted by precedent into impotent and lifeless formulas. Rights declared in words might be lost in reality.'
+
+60 
+When the Fourth and Fifth Amendment s were adopted, 'the form that evil had theretofore taken' had been necessarily simple. Force and violence were then the only means known to man by which a government could directly effect self-incrimination. It could compel the individual to testify-a compulsion effected, if need be, by torture. It could secure possession of his papers and other articles incident to his private life-a seizure effected, if need be, by breaking and entry. Protection against such invasion of 'the sanctities of a man's home and the privacies of life' was provided in the Fourth and Fifth Amendment s by specific language. Boyd v. United States, 116 U. S. 616 , 630 , 6 S. Ct. 524, 29 L. Ed. 746. But 'time works changes, brings into existence new conditions and purposes.' Subtler and more far-reaching means of invading privacy have become available to the government. Discovery and invention have made it possible for the government, by means far more effective than stretching upon the rack, to obtain disclosure in court of what is whispered in the closet.
+
+61 
+Moreover, 'in the application of a Constitution, our contemplation cannot be only of what has been, but of what may be.' The progress of science in furnishing the government with means of espionage is not likely to stop with wire tapping. Ways may some day be developed by which the government, without removing papers from secret drawers, can reproduce them in court, and by which it will be enabled to expose to a jury the most intimate occurrences of the home. Advances in the psychic and related sciences may bring means of exploring unexpressed beliefs, thoughts and emotions. 'That places the liberty of every man in the hands of every petty officer' was said by James Otis of much lesser intrusions than these. To Lord Camden a far slighter intrusion seemed 'subversive of all the comforts of society.' Can it be that the Constitution affords no protection against such invasions of individual security?
+
+62 
+A sufficient answer is found in Boyd v. United States, 116 U. S. 616 , 627 -630, 6 S. Ct. 524, 29 L. Ed. 746, a case that will be remembered as long as civil liberty lives in the United States. This court there reviewed the history that lay behind the Fourth and Fifth Amendment s. We said with reference to Lord Camden's judgment in Entick v. Carrington, 19 Howell's State Trials, 1030:
+
+63 
+'The principles laid down in this opinion affect the very essence of constitutional liberty and security. They reach farther than the concrete form of the case there before the court, with its adventitious circumstances; they apply to all invasions on the part of the government and its employe § of the sanctities of a man's home and the privacies of life. It is not the breaking of his doors, and the rummaging of his drawers, that constitutes the essence of the offense; but it is the invasion of his indefeasible right of personal security, personal liberty and private property, where that right has never been forfeited by his conviction of some public offense-it is the invasion of this sacred right which underlies and constitutes the essence of Lord Camden's judgment. Breaking into a house and opening boxes and drawers are circumstances of aggravation; but any forcible and compulsory extortion of a man's own testimony or of his private papers to be used as evidence of a crime or to forfeit his goods, is within the condemnation of that judgment. In this regard the Fourth and Fifth Amendment s run almost into each other.'
+
+64 
+In Ex parte Jackson, 96 U. S. 727 , 24 L. Ed. 877, it was held that a sealed letter intrusted to the mail is protected by the amendments. The mail is a public service furnished by the government. The telephone is a public service furnished by its authority. There is, in essence, no difference between the sealed letter and the private telephone message. As Judge Rudkin said below:
+
+65 
+'True, the one is visible, the other invisible; the one is tangible, the other intangible; the one is sealed, and the other unsealed; but these are distinctions without a difference.'
+
+66 
+The evil incident to invasion of the privacy of the telephone is far greater than that involved in tampering with the mails. Whenever a telephone line is tapped, the privacy of the persons at both ends of the line is invaded, and all conversations between them upon any subject, and although proper, confidential, and privileged, may be overheard. Moreover, the tapping of one man's telephone line involves the tapping of the telephone of every other person whom he may call, or who may call him. As a means of espionage, writs of assistance and general warrants are but puny instruments of tyranny and oppression when compared with wire tapping.
+
+67 
+Time and again this court, in giving effect to the principle underlying the Fourth Amendment , has refused to place an unduly literal construction upon it. This was notably illustrated in the Boyd Case itself. Taking language in its ordinary meaning, there is no 'search' or 'seizure' when a defendant is required to produce a document in the orderly process of a court's procedure. 'The right of the people of be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures,' would not be violated, under any ordinary construction of language, by compelling obedience to a subpoena. But this court holds the evidence inadmissible simply because the information leading to the issue of the subpoena has been unlawfully secured. Silverthorne Lumber Co. v. United States, 251 U. S. 385 , 40 S. Ct. 182, 64 L. Ed. 319. Literally, there is no 'search' or 'seizure' when a friendly visitor abstracts papers from an office; yet we held in Gouled v. United States, 255 U. S. 298 , 41 S. Ct. 261, 65 L. Ed. 647, that evidence so obtained could not be used. No court which looked at the words of the amendment rather than at its underlying purpose would hold, as this court did in Ex parte Jackson, 96 U. S. 727 , 733 , 24 L. Ed. 877, that its protection extended to letters in the mails. The provision against self-incrimination in the Fifth Amendment has been given an equally broad construction. The language is:
+
+68 
+'No person * * * shall be compelled in any criminal case to be a witness against himself.'
+
+69 
+Yet we have held not only that the protection of the amendment extends to a witness before a grand jury, although he has not been charged with crime (Counselman v. Hitchcock, 142 U. S. 547 , 562 , 586, 12 S. Ct. 195, 35 L. Ed. 1110), but that:
+
+70 
+'It applies alike to civil and criminal proceedings, wherever the answer might tend to subject to criminal responsibility him who gives it. The privilege protects a mere witness as fully as it does one who is also a party defendant.' McCarthy v. Arndstein, 266 U. S. 34 , 40 , 45 S. Ct. 16, 17 (69 L. Ed. 158).
+
+71 
+The narrow language of the Amendment has been consistently construed in the light of its object, 'to insure that a person should not be compelled, when acting as a witness in any investigation, to give testimony which might tend to show that he himself had committed a crime. The privilege is limited to criminal matters, but it is as broad as the mischief against which it seeks to guard.' Counselman v. Hitchcock, supra, page 562 (12 S. Ct. 198).
+
+72 
+Decisions of this court applying the principle of the Boyd Case have settled these things. Unjustified search and seizure violates the Fourth Amendment , whatever the character of the paper; whether the paper when taken by the federal officers was in the home, in an office, or elsewhere; whether the taking was effected by force, by fraud, or in the orderly process of a court's procedure. From these decisions, it follows necessarily that the amendment is violated by the officer's reading the paper without a physical seizure, without his even touching it, and that use, in any criminal proceeding, of the contents of the paper so examined-as where they are testified to by a federal officer who thus saw the document or where, through knowledge so obtained, a copy has been procured elsewhere-any such use constitutes a violation of the Fifth Amendment .
+
+73 
+The protection guaranteed by the amendments is much broader in scope. The makers of our Constitution undertook to secure conditions favorable to the pursuit of happiness. They recognized the significance of man's spiritual nature, of his feelings and of his intellect. They knew that only a part of the pain, pleasure and satisfactions of life are to be found in material things. They sought to protect Americans in their beliefs, their thoughts, their emotions and their sensations. They conferred, as against the government, the right to be let alone-the most comprehensive of rights and the right most valued by civilized men. To protect, that right, every unjustifiable intrusion by the government upon the privacy of the individual, whatever the means employed, must be deemed a violation of the Fourth Amendment . And the use, as evidence in a criminal proceeding, of facts ascertained by such intrusion must be deemed a violation of the Fifth.
+
+74 
+Applying to the Fourth and Fifth Amendment s the established rule of construction, the defendants' objections to the evidence obtained by wire tapping must, in my opinion, be sustained. It is, of course, immaterial where the physical connection with the telephone wires leading into the defendants' premises was made. And it is also immaterial that the intrusion was in aid of law enforcement. Experience should teach us to be most on our guard to protect liberty when the government's purposes are beneficent. Men born to freedom are naturally alert to repel invasion of their liberty by evil-minded rulers. The greatest dangers to liberty lurk in insidious encroachment by men of zeal, well-meaning but without understanding.
+
+75 
+Independently of the constitutional question, I am of opinion that the judgment should be reversed. By the laws of Washington, wire tapping is a crime. Pierce's Code 1921, § 8976(18). To prove its case, the government was obliged to lay bare the crimes committed by its officers on its behalf. A federal court should not permit such a prosecution to continue. Compare Harkin v. Brundage (No. 117) 276 U. S. 36 , 48 S. Ct. 268, 72 L. Ed. 457, decided February 20, 1928.
+
+76 
+The situation in the case at bar differs widely from that presented in Burdeau v. McDowell, 256 U. S. 465 , 41 S. Ct. 574, 65 L. Ed. 1048, 13 A. L. R. 1159. There only a single lot of papers was involved. They had been obtained by a private detective while acting on behalf of a private party, without the knowledge of any federal official, long before any one had thought of instituting a federal prosecution. Here the evidence obtained by crime was obtained at the government's expense, by its officers, while acting on its behalf; the officers who committed these crimes are the same officers who were charged with the enforcement of the Prohibition Act; the crimes of these officers were committed for the purpose of securing evidence with which to obtain an indictment and to secure a conviction. The evidence so obtained constitutes the warp and woof of the government's case. The aggregate of the government evidence occupies 306 pages of the printed record. More than 210 of them are filled by recitals of the details of the wire tapping and of facts ascertained thereby. There is literally no other evidence of guilt on the part of some of the defendants except that illegally obtained by these officers. As to nearly all the defendants (except those who admitted guilt), the evidence relied upon to secure a conviction consisted mainly of that which these officers had so obtained by violating the state law.
+
+77 
+As Judge Rudkin said below (19 F.(2d) 842):
+
+78 
+'Here we are concerned with neither eavesdroppers nor thieves. Nor are we concerned with the acts of private individuals. * * * We are concerned only with the acts of federal agents, whose powers are limited and controlled by the Constitution of the United States.'
+
+79 
+The Eighteenth Amendment has not in terms empowered Congress to authorize any one to violate the criminal laws of a state. And Congress has never purported to do so. Compare Maryland v. Soper, 270 U. S. 9 , 46 S. Ct. 185, 70 L. Ed. 449. The terms of appointment of federal prohibition agents do not purport to confer upon them authority to violate any criminal law. Their superior officer, the Secretary of the Treasury, has not instructed them to commit crime on behalf of the United States. It may be assumed that the Attorney General of the United States did not give any such instruction.
+
+80 
+When these unlawful acts were committed they were crimes only of the officers individually. The government was innocent, in legal contemplation; for no federal official is authorized to commit a crime on its behalf. When the government, having full knowledge, sought, through the Department of Justice, to avail itself of the fruits of these acts in order to accomplish its own ends, it assumed moral responsibility for the officers' crimes. Compare the Paquete Habana, 189 U. S. 453 , 465 , 23 S. Ct. 593, 47 L. Ed. 900; O'Reilly de Camara v. Brooke, 209 U. S. 45 , 52 , 28 S. Ct. 439, 52 L. Ed. 676; Dodge v. United States, 272 U. S. 530 , 532 , 47 S. Ct. 191, 71 L. Ed. 392; Gambino v. United States, 275 U. S. 310 , 48 S. Ct. 137, 72 L. Ed. 293, and if this court should permit the government, by means of its officers' crimes, to effect its purpose of punishing the defendants, there would seem to be present all the elements of a ratification. If so, the government itself would become a lawbreaker.
+
+81 
+Will this court, by sustaining the judgment below, sanction such conduct on the part of the executive? The governing principle has long been settled. It is that a court will not redress a wrong when he who invokes its aid has unclean hands. The maxim of unclean hands comes from courts of equity. But the principle prevails also in courts of law. Its common application is in civil actions between private parties. Where the government is the actor, the reasons for applying it are even more persuasive. Where the remedies invoked are those of the criminal law, the reasons are compelling.
+
+82 
+The door of a court is not barred because the plaintiff has committed a crime. The confirmed criminal is as much entitled to redress as his most virtuous fellow citizen; no record of crime, however long, makes one an outlaw. The court's aid is denied only when he who seeks it has violated the law in connection with the very transaction as to which he seeks legal redress. Then aid is denied despite the defendant's wrong. It is denied in order to maintain respect for law; in order to promote confidence in the administration of justice; in order to preserve the judicial process from contamination. The rule is one, not of action, but of inaction. It is sometimes spoken of as a rule of substantive law. But it extends to matters of procedure as well. A defense may be waived. It is waived when not pleaded. But the objection that the plaintiff comes with unclean hands will be taken by the court itself. It will be taken despite the wish to the contrary of all the parties to the litigation. The court protects itself.
+
+83 
+Decency, security, and liberty alike demand that government officials shall be subjected to the same rules of conduct that are commands to the citizen. In a government of laws, existence of the government will be imperiled if it fails to observe the law scrupulously. Our government is the potent, the omnipresent teacher. For good or for ill, it teaches the whole people by its example. Crime is contagious. If the government becomes a lawbreaker, it breeds contempt for law; it invites every man to become a law unto himself; it invites anarchy. To declare that in the administration of the criminal law the end justifies the means-to declare that the government may commit crimes in order to secure the conviction of a private criminal-would bring terrible retribution. Against that pernicious doctrine this court should resolutely set its face.
+
+84 
+Mr. Justice BUTLER (dissenting).
+
+85 
+I sincerely regret that I cannot support the opinion and judgments of the court in these cases.
+
+86 
+The order allowing the writs of certiorari operated to limit arguments of counsel to the constitutional question. I do not participate in the controversy that has arisen here as to whether the evidence was inadmissible because the mode of obtaining it was unethical and a misdemeanor under state law. I prefer to say nothing concerning those questions because they are not within the jurisdiction taken by the order.
+
+87 
+The court is required to construe the provision of the Fourth Amendment that declares:
+
+88 
+'The right of the people to be secure in their persons, houses, papers and effects, against unreasonable searches and seizures, shall not be violated.'
+
+89 
+The Fifth Amendment prevents the use of evidence obtained through searches and seizures in violation of the rights of the accused protected by the Fourth Amendment .
+
+90 
+The single question for consideration is this: May the government, consistently with that clause, have its officers whenever they see fit, tap wires, listen to, take down, and report the private messages and conversations transmitted by telephones?
+
+The United States maintains that:
+
+91 
+'The 'wire tapping' operations of the federal prohibition agents were not a 'search and seizure' in violation of the security of the 'persons, houses, papers and effects' of the petitioners in the constitutional sense or within the intendment of the Fourth Amendment .'
+
+92 
+The court, adhering to and reiterating the principles laid down and applied in prior decisions construing the search and seizure clause, in substance adopts the contention of the government.
+
+93 
+The question at issue depends upon a just appreciation of the facts.
+
+94 
+Telephones are used generally for transmission of messages concerning official, social, business and personal affairs including communications that are private and privileged-those between physician and patient, lwayer and client, parent and child, husband and wife. The contracts between telephone companies and users contemplate the private use of the facilities employed in the service. The communications belong to the parties between whom they pass. During their transmission the exclusive use of the wire belongs to the persons served by it. Wire tapping involves interference with the wire while being used. Tapping the wires and listening in by the officers literally constituted a search for evidence. As the communications passed, they were heard and taken down.
+
+95 
+In Boyd v. United States, 116 U. S. 616 , 6 S. Ct. 524, 29 L. Ed. 746, there was no 'search or seizure' within the literal or ordinary meaning of the words, nor was Boyd-if these constitutional provisions were read strictly according to the letter-compelled in a 'criminal case' to be a 'witness' against himself. The statute, there held unconstitutional because repugnant to the search and seizure clause, merely authorized judgment for sums claimed by the government on account of revenue if the defendant failed to produce his books, invoices and papers. The principle of that case has been followed, developed and applied in this and many other courts. And it is in harmony with the rule of liberal construction that always has been applied to provisions of the Constitution safeguarding personal rights (Byars v. United States, 273 U. S. 28 , 32 , 47 S. Ct. 248, 71 L. Ed. 520), as well as to those granting governmental powers. McCulloch v. Maryland, 4 Wheat. 316, 404, 406, 407, 421, 4 L. Ed. 579; Marbury v. Madison, 1 Cranch, 137, 153, 176, 2 L. Ed. 60; Cohens v. Virginia, 6 Wheat. 264, 5 L. Ed. 257; Myers v. United States, 272 U. S. 52 , 47 S. Ct. 21, 71 L. Ed. 160.
+
+96 
+This court has always construed the Constitution in the light of the principles upon which it was founded. The direct operation or literal meaning of the words used do not measure the purpose or scope of its provisions. Under the principles established and applied by this court, the Fourth Amendment safeguards against all evils that are like and equivalent to those embraced within the ordinary meaning of its words. That construction is consonant with sound reason and in full accord with the course of decisions since McCulloch v. Maryland. That is the principle directly applied in the Boyd Case.
+
+97 
+When the facts in these cases are truly estimated, a fair application of that principle decides the constitutional question in favor of the petitioners. With great deference, I think they should be given a new trial.
+
+98 
+Mr. Justice STONE (dissenting).
+
+99 
+I concur in the opinions of Mr. Justice HOLMES and Mr. Justice BRANDEIS. I agree also with that of Mr. Justice BUTLER so far as it deals with the merits. The effect of the order granting certiorari was to limit the argument to a single question, but I do not understand that it restrains the court from a consideration of any question which we find to be presented by the record, for, under Judicial Code, § 240(a), 28 USC A § 347(a), this court determines a case here on certiorari 'with the same power and authority, and with like effect, as if the cause had been brought (here) by unrestricted writ of error or appeal.'
+
+CC∅ |
