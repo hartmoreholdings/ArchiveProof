@@ -1,0 +1,2182 @@
+{
+  "rule": "Trim Step 5: footnote-stripped FULL pack; majority+concurrences+dissents kept, syllabus+counsel trim retained. LII: raw-HTML re-extraction with footnote markup removed. PDF: bbox-typography footnote blocks deleted from packed/ on exact word-sequence match only; unmatched blocks and scanned-OCR docs kept whole and listed. See PACK.md Trim Step 5.",
+  "lii_docs": 323,
+  "lii_docs_changed": 286,
+  "lii_fallback": [],
+  "lii_footnote_markup": {
+    "div_blocks": 285,
+    "notes_blocks": 29,
+    "refs": 4493
+  },
+  "pdf_docs": 50,
+  "pdf_docs_stripped": 43,
+  "pdf_kept_whole": [
+    {
+      "doc_id": "SCOTUS-364-283",
+      "reason": "scanned-OCR PDF; typography unreliable"
+    },
+    {
+      "doc_id": "SCOTUS-399-519",
+      "reason": "scanned-OCR PDF; typography unreliable"
+    },
+    {
+      "doc_id": "SCOTUS-399-520",
+      "reason": "scanned-OCR PDF; typography unreliable"
+    },
+    {
+      "doc_id": "SCOTUS-399-521",
+      "reason": "scanned-OCR PDF; typography unreliable"
+    },
+    {
+      "doc_id": "SCOTUS-442-465",
+      "reason": "scanned-OCR PDF; typography unreliable"
+    },
+    {
+      "doc_id": "SCOTUS-471-146",
+      "reason": "scanned-OCR PDF; typography unreliable"
+    },
+    {
+      "doc_id": "SCOTUS-565-469",
+      "reason": "no footnote blocks matched (none found or all unmatched)"
+    }
+  ],
+  "pdf_blocks_matched": 321,
+  "pdf_blocks_trimmed_region": 16,
+  "pdf_blocks_unmatched": [
+    {
+      "doc_id": "SCOTUS-569-1",
+      "page": 16,
+      "reason": "marker",
+      "words": 63,
+      "first_words": "Sloane 388\u2013389. See App. 94; App. to Brief for Respondent 1A (depiction"
+    },
+    {
+      "doc_id": "SCOTUS-569-435",
+      "page": 44,
+      "reason": "continuation",
+      "words": 50,
+      "first_words": "www.f bi.gov/foia/privacy-impact-assessments/ iafis-ngi-risc (searches of the \u201cUnsolved Latent File\u201d may \u201ctake considerably"
+    }
+  ],
+  "per_doc": {
+    "SCOTUS-96-727": {
+      "kind": "lii",
+      "words_before": 3703,
+      "words_after": 3703
+    },
+    "SCOTUS-116-616": {
+      "kind": "lii",
+      "words_before": 9747,
+      "words_after": 9448
+    },
+    "SCOTUS-232-383": {
+      "kind": "lii",
+      "words_before": 4556,
+      "words_after": 4556
+    },
+    "SCOTUS-251-385": {
+      "kind": "lii",
+      "words_before": 1041,
+      "words_after": 1041
+    },
+    "SCOTUS-255-298": {
+      "kind": "lii",
+      "words_before": 3725,
+      "words_after": 3725
+    },
+    "SCOTUS-265-57": {
+      "kind": "lii",
+      "words_before": 551,
+      "words_after": 551
+    },
+    "SCOTUS-267-132": {
+      "kind": "lii",
+      "words_before": 11337,
+      "words_after": 11337
+    },
+    "SCOTUS-269-20": {
+      "kind": "lii",
+      "words_before": 3212,
+      "words_after": 3177
+    },
+    "SCOTUS-274-559": {
+      "kind": "lii",
+      "words_before": 1445,
+      "words_after": 1445
+    },
+    "SCOTUS-277-438": {
+      "kind": "lii",
+      "words_before": 12845,
+      "words_after": 10038
+    },
+    "SCOTUS-302-379": {
+      "kind": "lii",
+      "words_before": 2713,
+      "words_after": 2198
+    },
+    "SCOTUS-316-129": {
+      "kind": "lii",
+      "words_before": 4362,
+      "words_after": 3367
+    },
+    "SCOTUS-331-145": {
+      "kind": "lii",
+      "words_before": 17918,
+      "words_after": 15474
+    },
+    "SCOTUS-332-581": {
+      "kind": "lii",
+      "words_before": 4597,
+      "words_after": 3899
+    },
+    "SCOTUS-333-10": {
+      "kind": "lii",
+      "words_before": 2220,
+      "words_after": 1505
+    },
+    "SCOTUS-334-699": {
+      "kind": "lii",
+      "words_before": 6002,
+      "words_after": 5657
+    },
+    "SCOTUS-335-451": {
+      "kind": "lii",
+      "words_before": 3934,
+      "words_after": 3722
+    },
+    "SCOTUS-336-793": {
+      "kind": "lii",
+      "words_before": 3374,
+      "words_after": 2963
+    },
+    "SCOTUS-338-160": {
+      "kind": "lii",
+      "words_before": 9647,
+      "words_after": 7790
+    },
+    "SCOTUS-338-25": {
+      "kind": "lii",
+      "words_before": 7903,
+      "words_after": 6505
+    },
+    "SCOTUS-338-74": {
+      "kind": "lii",
+      "words_before": 2990,
+      "words_after": 2682
+    },
+    "SCOTUS-339-1": {
+      "kind": "lii",
+      "words_before": 1964,
+      "words_after": 1224
+    },
+    "SCOTUS-339-56": {
+      "kind": "lii",
+      "words_before": 10215,
+      "words_after": 9259
+    },
+    "SCOTUS-342-48": {
+      "kind": "lii",
+      "words_before": 1964,
+      "words_after": 1469
+    },
+    "SCOTUS-343-747": {
+      "kind": "lii",
+      "words_before": 6291,
+      "words_after": 5725
+    },
+    "SCOTUS-346-545": {
+      "kind": "lii",
+      "words_before": 3291,
+      "words_after": 2221
+    },
+    "SCOTUS-347-62": {
+      "kind": "lii",
+      "words_before": 1360,
+      "words_after": 1169
+    },
+    "SCOTUS-347-128": {
+      "kind": "lii",
+      "words_before": 9334,
+      "words_after": 8215
+    },
+    "SCOTUS-352-432": {
+      "kind": "lii",
+      "words_before": 3953,
+      "words_after": 2864
+    },
+    "SCOTUS-353-346": {
+      "kind": "lii",
+      "words_before": 6871,
+      "words_after": 6871
+    },
+    "SCOTUS-355-107": {
+      "kind": "lii",
+      "words_before": 2510,
+      "words_after": 1958
+    },
+    "SCOTUS-355-96": {
+      "kind": "lii",
+      "words_before": 3382,
+      "words_after": 1939
+    },
+    "SCOTUS-357-301": {
+      "kind": "lii",
+      "words_before": 6254,
+      "words_after": 4353
+    },
+    "SCOTUS-357-480": {
+      "kind": "lii",
+      "words_before": 3899,
+      "words_after": 3574
+    },
+    "SCOTUS-357-493": {
+      "kind": "lii",
+      "words_before": 3542,
+      "words_after": 3109
+    },
+    "SCOTUS-357-573": {
+      "kind": "lii",
+      "words_before": 128,
+      "words_after": 128
+    },
+    "SCOTUS-357-576": {
+      "kind": "lii",
+      "words_before": 130,
+      "words_after": 130
+    },
+    "SCOTUS-358-307": {
+      "kind": "lii",
+      "words_before": 6460,
+      "words_after": 4991
+    },
+    "SCOTUS-359-360": {
+      "kind": "lii",
+      "words_before": 7960,
+      "words_after": 6963
+    },
+    "SCOTUS-360-246": {
+      "kind": "lii",
+      "words_before": 1309,
+      "words_after": 1101
+    },
+    "SCOTUS-361-98": {
+      "kind": "lii",
+      "words_before": 2827,
+      "words_after": 2530
+    },
+    "SCOTUS-362-217": {
+      "kind": "lii",
+      "words_before": 12929,
+      "words_after": 12070
+    },
+    "SCOTUS-362-257": {
+      "kind": "lii",
+      "words_before": 5352,
+      "words_after": 4907
+    },
+    "SCOTUS-364-206": {
+      "kind": "lii",
+      "words_before": 14819,
+      "words_after": 13270
+    },
+    "SCOTUS-364-253": {
+      "kind": "lii",
+      "words_before": 3062,
+      "words_after": 1814
+    },
+    "SCOTUS-364-263": {
+      "kind": "lii",
+      "words_before": 4750,
+      "words_after": 3845
+    },
+    "SCOTUS-364-282": {
+      "kind": "lii",
+      "words_before": 125,
+      "words_after": 125
+    },
+    "SCOTUS-364-283": {
+      "kind": "pdf",
+      "words_before": 158,
+      "words_after": 158
+    },
+    "SCOTUS-365-381": {
+      "kind": "lii",
+      "words_before": 6102,
+      "words_after": 4558
+    },
+    "SCOTUS-365-458": {
+      "kind": "lii",
+      "words_before": 2219,
+      "words_after": 1503
+    },
+    "SCOTUS-365-505": {
+      "kind": "lii",
+      "words_before": 2784,
+      "words_after": 2493
+    },
+    "SCOTUS-365-610": {
+      "kind": "lii",
+      "words_before": 4320,
+      "words_after": 4191
+    },
+    "SCOTUS-367-643": {
+      "kind": "lii",
+      "words_before": 15150,
+      "words_after": 12282
+    },
+    "SCOTUS-367-717": {
+      "kind": "lii",
+      "words_before": 7489,
+      "words_after": 4701
+    },
+    "SCOTUS-371-471": {
+      "kind": "lii",
+      "words_before": 11170,
+      "words_after": 8970
+    },
+    "SCOTUS-373-427": {
+      "kind": "lii",
+      "words_before": 15724,
+      "words_after": 11331
+    },
+    "SCOTUS-374-23": {
+      "kind": "lii",
+      "words_before": 14300,
+      "words_after": 10640
+    },
+    "SCOTUS-375-85": {
+      "kind": "lii",
+      "words_before": 3107,
+      "words_after": 2867
+    },
+    "SCOTUS-376-364": {
+      "kind": "lii",
+      "words_before": 1509,
+      "words_after": 1509
+    },
+    "SCOTUS-376-483": {
+      "kind": "lii",
+      "words_before": 2707,
+      "words_after": 2000
+    },
+    "SCOTUS-376-528": {
+      "kind": "lii",
+      "words_before": 4482,
+      "words_after": 3796
+    },
+    "SCOTUS-377-158": {
+      "kind": "lii",
+      "words_before": 116,
+      "words_after": 116
+    },
+    "SCOTUS-378-108": {
+      "kind": "lii",
+      "words_before": 4705,
+      "words_after": 3593
+    },
+    "SCOTUS-378-589": {
+      "kind": "lii",
+      "words_before": 120,
+      "words_after": 120
+    },
+    "SCOTUS-379-89": {
+      "kind": "lii",
+      "words_before": 4473,
+      "words_after": 3587
+    },
+    "SCOTUS-379-476": {
+      "kind": "lii",
+      "words_before": 3363,
+      "words_after": 2849
+    },
+    "SCOTUS-380-102": {
+      "kind": "lii",
+      "words_before": 6886,
+      "words_after": 6263
+    },
+    "SCOTUS-380-693": {
+      "kind": "lii",
+      "words_before": 4067,
+      "words_after": 3129
+    },
+    "SCOTUS-381-654": {
+      "kind": "lii",
+      "words_before": 587,
+      "words_after": 587
+    },
+    "SCOTUS-382-36": {
+      "kind": "lii",
+      "words_before": 435,
+      "words_after": 435
+    },
+    "SCOTUS-384-152": {
+      "kind": "lii",
+      "words_before": 625,
+      "words_after": 437
+    },
+    "SCOTUS-385-26": {
+      "kind": "lii",
+      "words_before": 1675,
+      "words_after": 1675
+    },
+    "SCOTUS-385-206": {
+      "kind": "lii",
+      "words_before": 2343,
+      "words_after": 1905
+    },
+    "SCOTUS-385-293": {
+      "kind": "lii",
+      "words_before": 9618,
+      "words_after": 7549
+    },
+    "SCOTUS-385-323": {
+      "kind": "lii",
+      "words_before": 10516,
+      "words_after": 7732
+    },
+    "SCOTUS-386-58": {
+      "kind": "lii",
+      "words_before": 2563,
+      "words_after": 2348
+    },
+    "SCOTUS-386-300": {
+      "kind": "lii",
+      "words_before": 5327,
+      "words_after": 4383
+    },
+    "SCOTUS-386-345": {
+      "kind": "lii",
+      "words_before": 777,
+      "words_after": 742
+    },
+    "SCOTUS-387-231": {
+      "kind": "lii",
+      "words_before": 984,
+      "words_after": 974
+    },
+    "SCOTUS-387-294": {
+      "kind": "lii",
+      "words_before": 10293,
+      "words_after": 8349
+    },
+    "SCOTUS-387-523": {
+      "kind": "lii",
+      "words_before": 5327,
+      "words_after": 4483
+    },
+    "SCOTUS-387-541": {
+      "kind": "lii",
+      "words_before": 4614,
+      "words_after": 3829
+    },
+    "SCOTUS-388-41": {
+      "kind": "lii",
+      "words_before": 27390,
+      "words_after": 25740
+    },
+    "SCOTUS-388-464": {
+      "kind": "lii",
+      "words_before": 148,
+      "words_after": 148
+    },
+    "SCOTUS-389-18": {
+      "kind": "lii",
+      "words_before": 329,
+      "words_after": 329
+    },
+    "SCOTUS-389-347": {
+      "kind": "lii",
+      "words_before": 9541,
+      "words_after": 6803
+    },
+    "SCOTUS-389-560": {
+      "kind": "lii",
+      "words_before": 2362,
+      "words_after": 2061
+    },
+    "SCOTUS-390-136": {
+      "kind": "lii",
+      "words_before": 651,
+      "words_after": 633
+    },
+    "SCOTUS-390-234": {
+      "kind": "lii",
+      "words_before": 853,
+      "words_after": 853
+    },
+    "SCOTUS-390-377": {
+      "kind": "lii",
+      "words_before": 6483,
+      "words_after": 5415
+    },
+    "SCOTUS-391-216": {
+      "kind": "lii",
+      "words_before": 2279,
+      "words_after": 2011
+    },
+    "SCOTUS-391-543": {
+      "kind": "lii",
+      "words_before": 6802,
+      "words_after": 4499
+    },
+    "SCOTUS-391-585": {
+      "kind": "lii",
+      "words_before": 2086,
+      "words_after": 1460
+    },
+    "SCOTUS-392-1": {
+      "kind": "lii",
+      "words_before": 12370,
+      "words_after": 9253
+    },
+    "SCOTUS-392-40": {
+      "kind": "lii",
+      "words_before": 13479,
+      "words_after": 10633
+    },
+    "SCOTUS-392-364": {
+      "kind": "lii",
+      "words_before": 4763,
+      "words_after": 3858
+    },
+    "SCOTUS-392-378": {
+      "kind": "lii",
+      "words_before": 3608,
+      "words_after": 2822
+    },
+    "SCOTUS-392-598": {
+      "kind": "lii",
+      "words_before": 5800,
+      "words_after": 4400
+    },
+    "SCOTUS-392-616": {
+      "kind": "lii",
+      "words_before": 4654,
+      "words_after": 3907
+    },
+    "SCOTUS-393-166": {
+      "kind": "lii",
+      "words_before": 2526,
+      "words_after": 2526
+    },
+    "SCOTUS-393-410": {
+      "kind": "lii",
+      "words_before": 9141,
+      "words_after": 8255
+    },
+    "SCOTUS-394-165": {
+      "kind": "lii",
+      "words_before": 15265,
+      "words_after": 11021
+    },
+    "SCOTUS-394-217": {
+      "kind": "lii",
+      "words_before": 8578,
+      "words_after": 6813
+    },
+    "SCOTUS-394-310": {
+      "kind": "lii",
+      "words_before": 1228,
+      "words_after": 823
+    },
+    "SCOTUS-394-316": {
+      "kind": "lii",
+      "words_before": 537,
+      "words_after": 420
+    },
+    "SCOTUS-394-721": {
+      "kind": "lii",
+      "words_before": 2853,
+      "words_after": 2404
+    },
+    "SCOTUS-394-731": {
+      "kind": "lii",
+      "words_before": 2732,
+      "words_after": 2717
+    },
+    "SCOTUS-395-752": {
+      "kind": "lii",
+      "words_before": 10911,
+      "words_after": 8553
+    },
+    "SCOTUS-395-814": {
+      "kind": "lii",
+      "words_before": 1146,
+      "words_after": 1146
+    },
+    "SCOTUS-395-818": {
+      "kind": "lii",
+      "words_before": 1223,
+      "words_after": 1178
+    },
+    "SCOTUS-397-72": {
+      "kind": "lii",
+      "words_before": 2929,
+      "words_after": 2539
+    },
+    "SCOTUS-397-249": {
+      "kind": "lii",
+      "words_before": 1433,
+      "words_after": 1368
+    },
+    "SCOTUS-399-30": {
+      "kind": "lii",
+      "words_before": 3587,
+      "words_after": 3415
+    },
+    "SCOTUS-399-42": {
+      "kind": "lii",
+      "words_before": 7678,
+      "words_after": 5702
+    },
+    "SCOTUS-399-519": {
+      "kind": "pdf",
+      "words_before": 160,
+      "words_after": 160
+    },
+    "SCOTUS-399-520": {
+      "kind": "pdf",
+      "words_before": 152,
+      "words_after": 152
+    },
+    "SCOTUS-399-521": {
+      "kind": "pdf",
+      "words_before": 153,
+      "words_after": 153
+    },
+    "SCOTUS-399-525": {
+      "kind": "lii",
+      "words_before": 159,
+      "words_after": 159
+    },
+    "SCOTUS-400-309": {
+      "kind": "lii",
+      "words_before": 12880,
+      "words_after": 6259
+    },
+    "SCOTUS-401-560": {
+      "kind": "lii",
+      "words_before": 4842,
+      "words_after": 3573
+    },
+    "SCOTUS-401-745": {
+      "kind": "lii",
+      "words_before": 16611,
+      "words_after": 12045
+    },
+    "SCOTUS-401-797": {
+      "kind": "lii",
+      "words_before": 3087,
+      "words_after": 2168
+    },
+    "SCOTUS-403-388": {
+      "kind": "lii",
+      "words_before": 13979,
+      "words_after": 11397
+    },
+    "SCOTUS-403-443": {
+      "kind": "lii",
+      "words_before": 29304,
+      "words_after": 22318
+    },
+    "SCOTUS-403-573": {
+      "kind": "lii",
+      "words_before": 8325,
+      "words_after": 7844
+    },
+    "SCOTUS-406-311": {
+      "kind": "lii",
+      "words_before": 2861,
+      "words_after": 2126
+    },
+    "SCOTUS-407-143": {
+      "kind": "lii",
+      "words_before": 5974,
+      "words_after": 5359
+    },
+    "SCOTUS-407-297": {
+      "kind": "lii",
+      "words_before": 14801,
+      "words_after": 10027
+    },
+    "SCOTUS-407-345": {
+      "kind": "lii",
+      "words_before": 3006,
+      "words_after": 2076
+    },
+    "SCOTUS-408-224": {
+      "kind": "lii",
+      "words_before": 1237,
+      "words_after": 828
+    },
+    "SCOTUS-408-41": {
+      "kind": "lii",
+      "words_before": 16126,
+      "words_after": 12767
+    },
+    "SCOTUS-410-1": {
+      "kind": "lii",
+      "words_before": 5472,
+      "words_after": 4059
+    },
+    "SCOTUS-410-19": {
+      "kind": "lii",
+      "words_before": 10766,
+      "words_after": 9479
+    },
+    "SCOTUS-411-223": {
+      "kind": "lii",
+      "words_before": 2758,
+      "words_after": 2198
+    },
+    "SCOTUS-412-218": {
+      "kind": "lii",
+      "words_before": 24730,
+      "words_after": 17423
+    },
+    "SCOTUS-412-291": {
+      "kind": "lii",
+      "words_before": 4712,
+      "words_after": 4392
+    },
+    "SCOTUS-413-266": {
+      "kind": "lii",
+      "words_before": 10697,
+      "words_after": 9244
+    },
+    "SCOTUS-413-433": {
+      "kind": "lii",
+      "words_before": 6716,
+      "words_after": 6499
+    },
+    "SCOTUS-414-218": {
+      "kind": "lii",
+      "words_before": 13801,
+      "words_after": 10927
+    },
+    "SCOTUS-414-260": {
+      "kind": "lii",
+      "words_before": 2704,
+      "words_after": 2272
+    },
+    "SCOTUS-414-338": {
+      "kind": "lii",
+      "words_before": 9124,
+      "words_after": 7220
+    },
+    "SCOTUS-415-143": {
+      "kind": "lii",
+      "words_before": 6440,
+      "words_after": 3527
+    },
+    "SCOTUS-415-164": {
+      "kind": "lii",
+      "words_before": 7927,
+      "words_after": 5439
+    },
+    "SCOTUS-415-800": {
+      "kind": "lii",
+      "words_before": 4170,
+      "words_after": 3073
+    },
+    "SCOTUS-416-21": {
+      "kind": "lii",
+      "words_before": 23985,
+      "words_after": 18636
+    },
+    "SCOTUS-416-430": {
+      "kind": "lii",
+      "words_before": 13198,
+      "words_after": 7243
+    },
+    "SCOTUS-416-505": {
+      "kind": "lii",
+      "words_before": 16939,
+      "words_after": 12414
+    },
+    "SCOTUS-416-562": {
+      "kind": "lii",
+      "words_before": 5125,
+      "words_after": 3918
+    },
+    "SCOTUS-416-861": {
+      "kind": "lii",
+      "words_before": 1269,
+      "words_after": 964
+    },
+    "SCOTUS-417-583": {
+      "kind": "lii",
+      "words_before": 5266,
+      "words_after": 3869
+    },
+    "SCOTUS-420-103": {
+      "kind": "lii",
+      "words_before": 8180,
+      "words_after": 4671
+    },
+    "SCOTUS-422-873": {
+      "kind": "lii",
+      "words_before": 5361,
+      "words_after": 4309
+    },
+    "SCOTUS-422-891": {
+      "kind": "lii",
+      "words_before": 7325,
+      "words_after": 6608
+    },
+    "SCOTUS-423-67": {
+      "kind": "lii",
+      "words_before": 1761,
+      "words_after": 1633
+    },
+    "SCOTUS-423-411": {
+      "kind": "lii",
+      "words_before": 16065,
+      "words_after": 11199
+    },
+    "SCOTUS-425-435": {
+      "kind": "lii",
+      "words_before": 6619,
+      "words_after": 5268
+    },
+    "SCOTUS-427-38": {
+      "kind": "lii",
+      "words_before": 3419,
+      "words_after": 2899
+    },
+    "SCOTUS-428-364": {
+      "kind": "lii",
+      "words_before": 11215,
+      "words_after": 7038
+    },
+    "SCOTUS-428-433": {
+      "kind": "lii",
+      "words_before": 10651,
+      "words_after": 5468
+    },
+    "SCOTUS-428-543": {
+      "kind": "lii",
+      "words_before": 10945,
+      "words_after": 7683
+    },
+    "SCOTUS-429-245": {
+      "kind": "lii",
+      "words_before": 2169,
+      "words_after": 1399
+    },
+    "SCOTUS-429-338": {
+      "kind": "lii",
+      "words_before": 7778,
+      "words_after": 6030
+    },
+    "SCOTUS-429-413": {
+      "kind": "lii",
+      "words_before": 11883,
+      "words_after": 7842
+    },
+    "SCOTUS-431-606": {
+      "kind": "lii",
+      "words_before": 9512,
+      "words_after": 4802
+    },
+    "SCOTUS-433-1": {
+      "kind": "lii",
+      "words_before": 7809,
+      "words_after": 5845
+    },
+    "SCOTUS-434-106": {
+      "kind": "lii",
+      "words_before": 6742,
+      "words_after": 4060
+    },
+    "SCOTUS-434-159": {
+      "kind": "lii",
+      "words_before": 11737,
+      "words_after": 6343
+    },
+    "SCOTUS-435-268": {
+      "kind": "lii",
+      "words_before": 7096,
+      "words_after": 6575
+    },
+    "SCOTUS-436-128": {
+      "kind": "lii",
+      "words_before": 6627,
+      "words_after": 4552
+    },
+    "SCOTUS-436-307": {
+      "kind": "lii",
+      "words_before": 11007,
+      "words_after": 7161
+    },
+    "SCOTUS-436-499": {
+      "kind": "lii",
+      "words_before": 6254,
+      "words_after": 5014
+    },
+    "SCOTUS-436-547": {
+      "kind": "lii",
+      "words_before": 12813,
+      "words_after": 8525
+    },
+    "SCOTUS-437-385": {
+      "kind": "lii",
+      "words_before": 9023,
+      "words_after": 6741
+    },
+    "SCOTUS-438-154": {
+      "kind": "lii",
+      "words_before": 10939,
+      "words_after": 9817
+    },
+    "SCOTUS-439-128": {
+      "kind": "lii",
+      "words_before": 15985,
+      "words_after": 10464
+    },
+    "SCOTUS-439-280": {
+      "kind": "lii",
+      "words_before": 100,
+      "words_after": 100
+    },
+    "SCOTUS-439-282": {
+      "kind": "lii",
+      "words_before": 5405,
+      "words_after": 3594
+    },
+    "SCOTUS-440-648": {
+      "kind": "lii",
+      "words_before": 6556,
+      "words_after": 5014
+    },
+    "SCOTUS-440-741": {
+      "kind": "lii",
+      "words_before": 9955,
+      "words_after": 6469
+    },
+    "SCOTUS-441-238": {
+      "kind": "lii",
+      "words_before": 14980,
+      "words_after": 8020
+    },
+    "SCOTUS-441-520": {
+      "kind": "lii",
+      "words_before": 29352,
+      "words_after": 18023
+    },
+    "SCOTUS-442-319": {
+      "kind": "lii",
+      "words_before": 3286,
+      "words_after": 2877
+    },
+    "SCOTUS-442-465": {
+      "kind": "pdf",
+      "words_before": 3498,
+      "words_after": 3498
+    },
+    "SCOTUS-442-735": {
+      "kind": "lii",
+      "words_before": 5763,
+      "words_after": 4832
+    },
+    "SCOTUS-442-753": {
+      "kind": "lii",
+      "words_before": 7138,
+      "words_after": 5109
+    },
+    "SCOTUS-443-31": {
+      "kind": "lii",
+      "words_before": 5027,
+      "words_after": 4267
+    },
+    "SCOTUS-443-47": {
+      "kind": "lii",
+      "words_before": 2320,
+      "words_after": 2101
+    },
+    "SCOTUS-444-85": {
+      "kind": "lii",
+      "words_before": 8700,
+      "words_after": 7352
+    },
+    "SCOTUS-445-573": {
+      "kind": "lii",
+      "words_before": 18031,
+      "words_after": 10544
+    },
+    "SCOTUS-446-544": {
+      "kind": "lii",
+      "words_before": 12118,
+      "words_after": 9019
+    },
+    "SCOTUS-447-649": {
+      "kind": "lii",
+      "words_before": 5826,
+      "words_after": 3421
+    },
+    "SCOTUS-447-727": {
+      "kind": "lii",
+      "words_before": 9013,
+      "words_after": 5821
+    },
+    "SCOTUS-448-83": {
+      "kind": "lii",
+      "words_before": 4658,
+      "words_after": 4039
+    },
+    "SCOTUS-448-98": {
+      "kind": "lii",
+      "words_before": 7680,
+      "words_after": 6689
+    },
+    "SCOTUS-448-438": {
+      "kind": "lii",
+      "words_before": 1873,
+      "words_after": 1647
+    },
+    "SCOTUS-449-1": {
+      "kind": "lii",
+      "words_before": 1143,
+      "words_after": 872
+    },
+    "SCOTUS-449-411": {
+      "kind": "lii",
+      "words_before": 3583,
+      "words_after": 3358
+    },
+    "SCOTUS-451-204": {
+      "kind": "lii",
+      "words_before": 9890,
+      "words_after": 7275
+    },
+    "SCOTUS-452-594": {
+      "kind": "lii",
+      "words_before": 6838,
+      "words_after": 4889
+    },
+    "SCOTUS-452-692": {
+      "kind": "lii",
+      "words_before": 7790,
+      "words_after": 4284
+    },
+    "SCOTUS-453-420": {
+      "kind": "lii",
+      "words_before": 11761,
+      "words_after": 8642
+    },
+    "SCOTUS-453-454": {
+      "kind": "lii",
+      "words_before": 6599,
+      "words_after": 5851
+    },
+    "SCOTUS-455-1": {
+      "kind": "lii",
+      "words_before": 5519,
+      "words_after": 3982
+    },
+    "SCOTUS-456-798": {
+      "kind": "lii",
+      "words_before": 16277,
+      "words_after": 11063
+    },
+    "SCOTUS-458-259": {
+      "kind": "lii",
+      "words_before": 1031,
+      "words_after": 810
+    },
+    "SCOTUS-460-276": {
+      "kind": "lii",
+      "words_before": 3985,
+      "words_after": 3768
+    },
+    "SCOTUS-460-491": {
+      "kind": "lii",
+      "words_before": 15501,
+      "words_after": 10972
+    },
+    "SCOTUS-460-730": {
+      "kind": "lii",
+      "words_before": 7746,
+      "words_after": 5880
+    },
+    "SCOTUS-462-213": {
+      "kind": "lii",
+      "words_before": 30511,
+      "words_after": 20658
+    },
+    "SCOTUS-462-579": {
+      "kind": "lii",
+      "words_before": 11553,
+      "words_after": 7702
+    },
+    "SCOTUS-462-640": {
+      "kind": "lii",
+      "words_before": 3031,
+      "words_after": 2849
+    },
+    "SCOTUS-462-696": {
+      "kind": "lii",
+      "words_before": 9750,
+      "words_after": 7832
+    },
+    "SCOTUS-463-765": {
+      "kind": "lii",
+      "words_before": 5998,
+      "words_after": 4917
+    },
+    "SCOTUS-463-1032": {
+      "kind": "lii",
+      "words_before": 15229,
+      "words_after": 10617
+    },
+    "SCOTUS-464-287": {
+      "kind": "lii",
+      "words_before": 8022,
+      "words_after": 6519
+    },
+    "SCOTUS-464-408": {
+      "kind": "lii",
+      "words_before": 2434,
+      "words_after": 1786
+    },
+    "SCOTUS-466-109": {
+      "kind": "lii",
+      "words_before": 12547,
+      "words_after": 9130
+    },
+    "SCOTUS-466-170": {
+      "kind": "lii",
+      "words_before": 9611,
+      "words_after": 5888
+    },
+    "SCOTUS-466-210": {
+      "kind": "lii",
+      "words_before": 11109,
+      "words_after": 9006
+    },
+    "SCOTUS-466-380": {
+      "kind": "lii",
+      "words_before": 2831,
+      "words_after": 1476
+    },
+    "SCOTUS-466-727": {
+      "kind": "lii",
+      "words_before": 3882,
+      "words_after": 3498
+    },
+    "SCOTUS-466-740": {
+      "kind": "lii",
+      "words_before": 8020,
+      "words_after": 6426
+    },
+    "SCOTUS-468-517": {
+      "kind": "lii",
+      "words_before": 14952,
+      "words_after": 9424
+    },
+    "SCOTUS-468-705": {
+      "kind": "lii",
+      "words_before": 10862,
+      "words_after": 8586
+    },
+    "SCOTUS-468-1032": {
+      "kind": "lii",
+      "words_before": 9406,
+      "words_after": 8440
+    },
+    "SCOTUS-468-796": {
+      "kind": "lii",
+      "words_before": 16137,
+      "words_after": 11710
+    },
+    "SCOTUS-468-897": {
+      "kind": "lii",
+      "words_before": 30774,
+      "words_after": 20182
+    },
+    "SCOTUS-468-981": {
+      "kind": "lii",
+      "words_before": 2802,
+      "words_after": 1837
+    },
+    "SCOTUS-469-1": {
+      "kind": "lii",
+      "words_before": 3927,
+      "words_after": 3429
+    },
+    "SCOTUS-469-17": {
+      "kind": "lii",
+      "words_before": 1958,
+      "words_after": 1763
+    },
+    "SCOTUS-469-221": {
+      "kind": "lii",
+      "words_before": 5021,
+      "words_after": 5021
+    },
+    "SCOTUS-469-325": {
+      "kind": "lii",
+      "words_before": 21763,
+      "words_after": 16231
+    },
+    "SCOTUS-469-478": {
+      "kind": "lii",
+      "words_before": 3786,
+      "words_after": 3786
+    },
+    "SCOTUS-470-675": {
+      "kind": "lii",
+      "words_before": 19780,
+      "words_after": 13177
+    },
+    "SCOTUS-470-753": {
+      "kind": "lii",
+      "words_before": 4743,
+      "words_after": 3399
+    },
+    "SCOTUS-470-811": {
+      "kind": "lii",
+      "words_before": 2905,
+      "words_after": 2631
+    },
+    "SCOTUS-471-1": {
+      "kind": "lii",
+      "words_before": 11070,
+      "words_after": 8464
+    },
+    "SCOTUS-471-146": {
+      "kind": "pdf",
+      "words_before": 195,
+      "words_after": 195
+    },
+    "SCOTUS-471-386": {
+      "kind": "lii",
+      "words_before": 7928,
+      "words_after": 5285
+    },
+    "SCOTUS-472-463": {
+      "kind": "lii",
+      "words_before": 4440,
+      "words_after": 4412
+    },
+    "SCOTUS-473-531": {
+      "kind": "lii",
+      "words_before": 12830,
+      "words_after": 9713
+    },
+    "SCOTUS-475-106": {
+      "kind": "lii",
+      "words_before": 8881,
+      "words_after": 8203
+    },
+    "SCOTUS-476-207": {
+      "kind": "lii",
+      "words_before": 6228,
+      "words_after": 5005
+    },
+    "SCOTUS-476-227": {
+      "kind": "lii",
+      "words_before": 8511,
+      "words_after": 6448
+    },
+    "SCOTUS-479-367": {
+      "kind": "lii",
+      "words_before": 6927,
+      "words_after": 5382
+    },
+    "SCOTUS-480-79": {
+      "kind": "lii",
+      "words_before": 8339,
+      "words_after": 5143
+    },
+    "SCOTUS-480-294": {
+      "kind": "lii",
+      "words_before": 8813,
+      "words_after": 6735
+    },
+    "SCOTUS-480-321": {
+      "kind": "lii",
+      "words_before": 6035,
+      "words_after": 5542
+    },
+    "SCOTUS-480-340": {
+      "kind": "lii",
+      "words_before": 10077,
+      "words_after": 7850
+    },
+    "SCOTUS-480-709": {
+      "kind": "lii",
+      "words_before": 13219,
+      "words_after": 10775
+    },
+    "SCOTUS-482-691": {
+      "kind": "lii",
+      "words_before": 13387,
+      "words_after": 7875
+    },
+    "SCOTUS-483-307": {
+      "kind": "lii",
+      "words_before": 6851,
+      "words_after": 5254
+    },
+    "SCOTUS-483-868": {
+      "kind": "lii",
+      "words_before": 7249,
+      "words_after": 5819
+    },
+    "SCOTUS-486-35": {
+      "kind": "lii",
+      "words_before": 7252,
+      "words_after": 5969
+    },
+    "SCOTUS-486-567": {
+      "kind": "lii",
+      "words_before": 3168,
+      "words_after": 2183
+    },
+    "SCOTUS-487-533": {
+      "kind": "lii",
+      "words_before": 6160,
+      "words_after": 5033
+    },
+    "SCOTUS-488-445": {
+      "kind": "lii",
+      "words_before": 7716,
+      "words_after": 6523
+    },
+    "SCOTUS-489-593": {
+      "kind": "lii",
+      "words_before": 2817,
+      "words_after": 2817
+    },
+    "SCOTUS-489-602": {
+      "kind": "lii",
+      "words_before": 17850,
+      "words_after": 14843
+    },
+    "SCOTUS-489-656": {
+      "kind": "lii",
+      "words_before": 10192,
+      "words_after": 8621
+    },
+    "SCOTUS-490-1": {
+      "kind": "lii",
+      "words_before": 5458,
+      "words_after": 4742
+    },
+    "SCOTUS-493-307": {
+      "kind": "lii",
+      "words_before": 7904,
+      "words_after": 6155
+    },
+    "SCOTUS-494-259": {
+      "kind": "lii",
+      "words_before": 13346,
+      "words_after": 10845
+    },
+    "SCOTUS-494-325": {
+      "kind": "lii",
+      "words_before": 6210,
+      "words_after": 4710
+    },
+    "SCOTUS-494-541": {
+      "kind": "lii",
+      "words_before": 1162,
+      "words_after": 1162
+    },
+    "SCOTUS-495-1": {
+      "kind": "lii",
+      "words_before": 3910,
+      "words_after": 3527
+    },
+    "SCOTUS-495-14": {
+      "kind": "lii",
+      "words_before": 6354,
+      "words_after": 5682
+    },
+    "SCOTUS-495-91": {
+      "kind": "lii",
+      "words_before": 3443,
+      "words_after": 2907
+    },
+    "SCOTUS-495-257": {
+      "kind": "lii",
+      "words_before": 3998,
+      "words_after": 3016
+    },
+    "SCOTUS-496-128": {
+      "kind": "lii",
+      "words_before": 8132,
+      "words_after": 6401
+    },
+    "SCOTUS-496-325": {
+      "kind": "lii",
+      "words_before": 2571,
+      "words_after": 2571
+    },
+    "SCOTUS-496-444": {
+      "kind": "lii",
+      "words_before": 10958,
+      "words_after": 7787
+    },
+    "SCOTUS-497-177": {
+      "kind": "lii",
+      "words_before": 7148,
+      "words_after": 6328
+    },
+    "SCOTUS-499-621": {
+      "kind": "lii",
+      "words_before": 9580,
+      "words_after": 7290
+    },
+    "SCOTUS-500-44": {
+      "kind": "lii",
+      "words_before": 8380,
+      "words_after": 7717
+    },
+    "SCOTUS-500-248": {
+      "kind": "lii",
+      "words_before": 2832,
+      "words_after": 2804
+    },
+    "SCOTUS-500-565": {
+      "kind": "lii",
+      "words_before": 13143,
+      "words_after": 11226
+    },
+    "SCOTUS-501-429": {
+      "kind": "lii",
+      "words_before": 7088,
+      "words_after": 6625
+    },
+    "SCOTUS-506-56": {
+      "kind": "lii",
+      "words_before": 5687,
+      "words_after": 4455
+    },
+    "SCOTUS-508-77": {
+      "kind": "lii",
+      "words_before": 1659,
+      "words_after": 1438
+    },
+    "SCOTUS-508-366": {
+      "kind": "lii",
+      "words_before": 5798,
+      "words_after": 4805
+    },
+    "SCOTUS-514-1": {
+      "kind": "lii",
+      "words_before": 11238,
+      "words_after": 9575
+    },
+    "SCOTUS-514-927": {
+      "kind": "lii",
+      "words_before": 3736,
+      "words_after": 2772
+    },
+    "SCOTUS-517-690": {
+      "kind": "lii",
+      "words_before": 5508,
+      "words_after": 4676
+    },
+    "SCOTUS-517-806": {
+      "kind": "lii",
+      "words_before": 4466,
+      "words_after": 3765
+    },
+    "SCOTUS-518-938": {
+      "kind": "lii",
+      "words_before": 4753,
+      "words_after": 3730
+    },
+    "SCOTUS-519-33": {
+      "kind": "lii",
+      "words_before": 6813,
+      "words_after": 5371
+    },
+    "SCOTUS-519-408": {
+      "kind": "lii",
+      "words_before": 5333,
+      "words_after": 4103
+    },
+    "SCOTUS-520-385": {
+      "kind": "lii",
+      "words_before": 3361,
+      "words_after": 2379
+    },
+    "SCOTUS-523-65": {
+      "kind": "lii",
+      "words_before": 3218,
+      "words_after": 2074
+    },
+    "SCOTUS-524-357": {
+      "kind": "lii",
+      "words_before": 7728,
+      "words_after": 6653
+    },
+    "SCOTUS-525-83": {
+      "kind": "lii",
+      "words_before": 9634,
+      "words_after": 9634
+    },
+    "SCOTUS-525-113": {
+      "kind": "lii",
+      "words_before": 1836,
+      "words_after": 1836
+    },
+    "SCOTUS-526-295": {
+      "kind": "lii",
+      "words_before": 5790,
+      "words_after": 5790
+    },
+    "SCOTUS-526-559": {
+      "blocks_matched": 8,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 1190,
+      "spans_deleted": 8,
+      "kind": "pdf",
+      "words_before": 4589,
+      "words_after": 3391
+    },
+    "SCOTUS-526-603": {
+      "kind": "lii",
+      "words_before": 7652,
+      "words_after": 7652
+    },
+    "SCOTUS-526-808": {
+      "blocks_matched": 1,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 73,
+      "spans_deleted": 1,
+      "kind": "pdf",
+      "words_before": 580,
+      "words_after": 507
+    },
+    "SCOTUS-527-465": {
+      "blocks_matched": 1,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 150,
+      "spans_deleted": 1,
+      "kind": "pdf",
+      "words_before": 1237,
+      "words_after": 1087
+    },
+    "SCOTUS-528-11": {
+      "blocks_matched": 3,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 280,
+      "spans_deleted": 3,
+      "kind": "pdf",
+      "words_before": 1517,
+      "words_after": 1235
+    },
+    "SCOTUS-528-119": {
+      "blocks_matched": 16,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 2574,
+      "spans_deleted": 16,
+      "kind": "pdf",
+      "words_before": 7296,
+      "words_after": 4703
+    },
+    "SCOTUS-529-266": {
+      "kind": "lii",
+      "words_before": 3034,
+      "words_after": 2863
+    },
+    "SCOTUS-529-334": {
+      "blocks_matched": 3,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 214,
+      "spans_deleted": 3,
+      "kind": "pdf",
+      "words_before": 2759,
+      "words_after": 2543
+    },
+    "SCOTUS-531-32": {
+      "kind": "lii",
+      "words_before": 7295,
+      "words_after": 6771
+    },
+    "SCOTUS-531-326": {
+      "kind": "lii",
+      "words_before": 4064,
+      "words_after": 3702
+    },
+    "SCOTUS-532-67": {
+      "kind": "lii",
+      "words_before": 12527,
+      "words_after": 8269
+    },
+    "SCOTUS-532-318": {
+      "blocks_matched": 21,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 2742,
+      "spans_deleted": 21,
+      "kind": "pdf",
+      "words_before": 17560,
+      "words_after": 14795
+    },
+    "SCOTUS-533-27": {
+      "kind": "lii",
+      "words_before": 7818,
+      "words_after": 6437
+    },
+    "SCOTUS-534-112": {
+      "kind": "lii",
+      "words_before": 2926,
+      "words_after": 2618
+    },
+    "SCOTUS-534-266": {
+      "kind": "lii",
+      "words_before": 3709,
+      "words_after": 3621
+    },
+    "SCOTUS-536-194": {
+      "kind": "lii",
+      "words_before": 7070,
+      "words_after": 6759
+    },
+    "SCOTUS-536-635": {
+      "kind": "lii",
+      "words_before": 1331,
+      "words_after": 1316
+    },
+    "SCOTUS-538-626": {
+      "kind": "lii",
+      "words_before": 3010,
+      "words_after": 2766
+    },
+    "SCOTUS-540-31": {
+      "kind": "lii",
+      "words_before": 4516,
+      "words_after": 3845
+    },
+    "SCOTUS-540-366": {
+      "kind": "lii",
+      "words_before": 3040,
+      "words_after": 2643
+    },
+    "SCOTUS-540-419": {
+      "kind": "lii",
+      "words_before": 3778,
+      "words_after": 3539
+    },
+    "SCOTUS-541-149": {
+      "kind": "lii",
+      "words_before": 2625,
+      "words_after": 2167
+    },
+    "SCOTUS-541-615": {
+      "kind": "lii",
+      "words_before": 8209,
+      "words_after": 5660
+    },
+    "SCOTUS-542-177": {
+      "kind": "lii",
+      "words_before": 7874,
+      "words_after": 7330
+    },
+    "SCOTUS-543-146": {
+      "kind": "lii",
+      "words_before": 3604,
+      "words_after": 3128
+    },
+    "SCOTUS-543-405": {
+      "kind": "lii",
+      "words_before": 7235,
+      "words_after": 5930
+    },
+    "SCOTUS-544-93": {
+      "kind": "lii",
+      "words_before": 6659,
+      "words_after": 5681
+    },
+    "SCOTUS-547-90": {
+      "blocks_matched": 3,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 288,
+      "spans_deleted": 3,
+      "kind": "pdf",
+      "words_before": 3578,
+      "words_after": 3289
+    },
+    "SCOTUS-547-103": {
+      "blocks_matched": 17,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 1909,
+      "spans_deleted": 17,
+      "kind": "pdf",
+      "words_before": 15310,
+      "words_after": 13389
+    },
+    "SCOTUS-547-398": {
+      "blocks_matched": 2,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 221,
+      "spans_deleted": 2,
+      "kind": "pdf",
+      "words_before": 3197,
+      "words_after": 2977
+    },
+    "SCOTUS-547-586": {
+      "blocks_matched": 3,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 366,
+      "spans_deleted": 3,
+      "kind": "pdf",
+      "words_before": 15439,
+      "words_after": 15072
+    },
+    "SCOTUS-547-843": {
+      "blocks_matched": 15,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 1681,
+      "spans_deleted": 15,
+      "kind": "pdf",
+      "words_before": 7174,
+      "words_after": 5483
+    },
+    "SCOTUS-550-372": {
+      "blocks_matched": 18,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 2053,
+      "spans_deleted": 18,
+      "kind": "pdf",
+      "words_before": 8523,
+      "words_after": 6453
+    },
+    "SCOTUS-550-609": {
+      "blocks_matched": 2,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 137,
+      "spans_deleted": 2,
+      "kind": "pdf",
+      "words_before": 2841,
+      "words_after": 2705
+    },
+    "SCOTUS-551-249": {
+      "blocks_matched": 8,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 569,
+      "spans_deleted": 8,
+      "kind": "pdf",
+      "words_before": 4642,
+      "words_after": 4066
+    },
+    "SCOTUS-553-164": {
+      "blocks_matched": 8,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 1208,
+      "spans_deleted": 8,
+      "kind": "pdf",
+      "words_before": 5302,
+      "words_after": 4088
+    },
+    "SCOTUS-555-135": {
+      "blocks_matched": 10,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 829,
+      "spans_deleted": 10,
+      "kind": "pdf",
+      "words_before": 7560,
+      "words_after": 6720
+    },
+    "SCOTUS-555-323": {
+      "blocks_matched": 4,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 403,
+      "spans_deleted": 4,
+      "kind": "pdf",
+      "words_before": 3156,
+      "words_after": 2752
+    },
+    "SCOTUS-556-332": {
+      "blocks_matched": 10,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 1402,
+      "spans_deleted": 10,
+      "kind": "pdf",
+      "words_before": 10804,
+      "words_after": 9393
+    },
+    "SCOTUS-557-364": {
+      "kind": "lii",
+      "words_before": 12006,
+      "words_after": 10569
+    },
+    "SCOTUS-558-45": {
+      "blocks_matched": 1,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 24,
+      "spans_deleted": 1,
+      "kind": "pdf",
+      "words_before": 2423,
+      "words_after": 2399
+    },
+    "SCOTUS-560-746": {
+      "blocks_matched": 4,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 339,
+      "spans_deleted": 4,
+      "kind": "pdf",
+      "words_before": 6367,
+      "words_after": 6028
+    },
+    "SCOTUS-563-452": {
+      "blocks_matched": 9,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 893,
+      "spans_deleted": 9,
+      "kind": "pdf",
+      "words_before": 7470,
+      "words_after": 6573
+    },
+    "SCOTUS-564-229": {
+      "blocks_matched": 10,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 1150,
+      "spans_deleted": 10,
+      "kind": "pdf",
+      "words_before": 9671,
+      "words_after": 8511
+    },
+    "SCOTUS-565-400": {
+      "blocks_matched": 19,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 1707,
+      "spans_deleted": 19,
+      "kind": "pdf",
+      "words_before": 10036,
+      "words_after": 8315
+    },
+    "SCOTUS-565-469": {
+      "blocks_matched": 0,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 0,
+      "spans_deleted": 0,
+      "kind": "pdf",
+      "words_before": 2621,
+      "words_after": 2621
+    },
+    "SCOTUS-566-318": {
+      "blocks_matched": 3,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 605,
+      "spans_deleted": 3,
+      "kind": "pdf",
+      "words_before": 12613,
+      "words_after": 12009
+    },
+    "SCOTUS-568-186": {
+      "blocks_matched": 2,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 283,
+      "spans_deleted": 2,
+      "kind": "pdf",
+      "words_before": 8484,
+      "words_after": 8202
+    },
+    "SCOTUS-568-237": {
+      "blocks_matched": 5,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 818,
+      "spans_deleted": 5,
+      "kind": "pdf",
+      "words_before": 3952,
+      "words_after": 3132
+    },
+    "SCOTUS-569-1": {
+      "blocks_matched": 9,
+      "blocks_unmatched": [
+        {
+          "page": 16,
+          "reason": "marker",
+          "words": 63,
+          "first_words": "Sloane 388\u2013389. See App. 94; App. to Brief for Respondent 1A (depiction"
+        }
+      ],
+      "blocks_trimmed_region": 0,
+      "words_removed": 1203,
+      "spans_deleted": 9,
+      "kind": "pdf",
+      "words_before": 8957,
+      "words_after": 7747
+    },
+    "SCOTUS-569-141": {
+      "blocks_matched": 18,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 2197,
+      "spans_deleted": 18,
+      "kind": "pdf",
+      "words_before": 14539,
+      "words_after": 12327
+    },
+    "SCOTUS-569-435": {
+      "blocks_matched": 8,
+      "blocks_unmatched": [
+        {
+          "page": 44,
+          "reason": "continuation",
+          "words": 50,
+          "first_words": "www.f bi.gov/foia/privacy-impact-assessments/ iafis-ngi-risc (searches of the \u201cUnsolved Latent File\u201d may \u201ctake considerably"
+        }
+      ],
+      "blocks_trimmed_region": 1,
+      "words_removed": 915,
+      "spans_deleted": 8,
+      "kind": "pdf",
+      "words_before": 14726,
+      "words_after": 13807
+    },
+    "SCOTUS-571-3": {
+      "blocks_matched": 2,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 77,
+      "spans_deleted": 2,
+      "kind": "pdf",
+      "words_before": 2529,
+      "words_after": 2453
+    },
+    "SCOTUS-571-292": {
+      "blocks_matched": 12,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 1775,
+      "spans_deleted": 12,
+      "kind": "pdf",
+      "words_before": 8790,
+      "words_after": 7006
+    },
+    "SCOTUS-572-393": {
+      "blocks_matched": 7,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 386,
+      "spans_deleted": 7,
+      "kind": "pdf",
+      "words_before": 6594,
+      "words_after": 6206
+    },
+    "SCOTUS-573-373": {
+      "blocks_matched": 6,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 590,
+      "spans_deleted": 6,
+      "kind": "pdf",
+      "words_before": 10699,
+      "words_after": 10108
+    },
+    "SCOTUS-574-54": {
+      "blocks_matched": 7,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 696,
+      "spans_deleted": 7,
+      "kind": "pdf",
+      "words_before": 8012,
+      "words_after": 7315
+    },
+    "SCOTUS-575-306": {
+      "blocks_matched": 1,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 85,
+      "spans_deleted": 1,
+      "kind": "pdf",
+      "words_before": 1395,
+      "words_after": 1310
+    },
+    "SCOTUS-575-348": {
+      "blocks_matched": 3,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 267,
+      "spans_deleted": 3,
+      "kind": "pdf",
+      "words_before": 7685,
+      "words_after": 7417
+    },
+    "SCOTUS-576-409": {
+      "blocks_matched": 8,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 1,
+      "words_removed": 554,
+      "spans_deleted": 8,
+      "kind": "pdf",
+      "words_before": 11089,
+      "words_after": 10530
+    },
+    "SCOTUS-577-7": {
+      "blocks_matched": 2,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 159,
+      "spans_deleted": 2,
+      "kind": "pdf",
+      "words_before": 6289,
+      "words_after": 6130
+    },
+    "SCOTUS-579-232": {
+      "blocks_matched": 2,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 474,
+      "spans_deleted": 2,
+      "kind": "pdf",
+      "words_before": 8626,
+      "words_after": 8152
+    },
+    "SCOTUS-579-438": {
+      "blocks_matched": 22,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 2333,
+      "spans_deleted": 22,
+      "kind": "pdf",
+      "words_before": 19037,
+      "words_after": 16682
+    },
+    "SCOTUS-DKT-16-67": {
+      "kind": "lii",
+      "words_before": 2751,
+      "words_after": 2751
+    },
+    "SCOTUS-DKT-14-9496": {
+      "kind": "lii",
+      "words_before": 9046,
+      "words_after": 6996
+    },
+    "SCOTUS-DKT-15-118": {
+      "kind": "lii",
+      "words_before": 4060,
+      "words_after": 4060
+    },
+    "SCOTUS-DKT-16-1371": {
+      "kind": "lii",
+      "words_before": 5138,
+      "words_after": 5138
+    },
+    "SCOTUS-DKT-17-43": {
+      "kind": "lii",
+      "words_before": 3150,
+      "words_after": 3150
+    },
+    "SCOTUS-DKT-16-1027": {
+      "kind": "lii",
+      "words_before": 9226,
+      "words_after": 7583
+    },
+    "SCOTUS-DKT-16-402": {
+      "kind": "lii",
+      "words_before": 36001,
+      "words_after": 33248
+    },
+    "SCOTUS-DKT-18-6210": {
+      "kind": "lii",
+      "words_before": 12314,
+      "words_after": 10470
+    },
+    "SCOTUS-DKT-18-556": {
+      "kind": "lii",
+      "words_before": 6881,
+      "words_after": 6360
+    },
+    "SCOTUS-DKT-19-292": {
+      "kind": "lii",
+      "words_before": 14630,
+      "words_after": 13706
+    },
+    "SCOTUS-DKT-20-157": {
+      "kind": "lii",
+      "words_before": 4249,
+      "words_after": 3931
+    },
+    "SCOTUS-DKT-20-18": {
+      "kind": "lii",
+      "words_before": 13756,
+      "words_after": 12757
+    },
+    "SCOTUS-DKT-23-1239": {
+      "kind": "lii",
+      "words_before": 4875,
+      "words_after": 4751
+    },
+    "SCOTUS-607-107": {
+      "blocks_matched": 7,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 885,
+      "spans_deleted": 7,
+      "kind": "pdf",
+      "words_before": 6432,
+      "words_after": 5541
+    },
+    "SCOTUS-608-22": {
+      "blocks_matched": 1,
+      "blocks_unmatched": [],
+      "blocks_trimmed_region": 0,
+      "words_removed": 64,
+      "spans_deleted": 1,
+      "kind": "pdf",
+      "words_before": 3082,
+      "words_after": 3018
+    },
+    "SCOTUS-DKT-25-112": {
+      "kind": "lii",
+      "words_before": 20900,
+      "words_after": 18504
+    }
+  },
+  "before_full_pack": {
+    "docs": 373,
+    "words": 2655611,
+    "chars": 15983280,
+    "token_est_words_x1.33": 3531963,
+    "token_est_chars_div4": 3995820,
+    "pct_of_4m_words_x1.33": 88.3,
+    "pct_of_4m_chars_div4": 99.9
+  },
+  "after_footnote_stripped": {
+    "docs": 373,
+    "words": 2120049,
+    "chars": 12821891,
+    "token_est_words_x1.33": 2819665,
+    "token_est_chars_div4": 3205473,
+    "pct_of_4m_words_x1.33": 70.5,
+    "pct_of_4m_chars_div4": 80.1
+  },
+  "target_chars_div4_le_3.4m": true,
+  "note": "Token counts are estimates (words x1.33; chars/4) until Savant API usage on a real run. packed/ and packed-majority/ untouched."
+}
