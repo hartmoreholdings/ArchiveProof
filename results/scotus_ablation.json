@@ -1,0 +1,148 @@
+{
+  "correction_note": "CORRECTION (Discovery Challenge 001, Dec 14, 2026): the exact topic-string comparison in this file (contradiction_recall_rag_vs_full / headline / contradictions_missed_by_rag) understated overlap and is SUPERSEDED. Under semantic same-question adjudication, the 64K baseline recovered 1/5 of the full-archive verified candidates (+2 partial), and a stronger 256K hybrid iterative baseline also recovered 1/5 (+2 partial) while finding 6 clean-novel verified candidates the full archive missed; sets largely disjoint, neither superset, one run per condition. See benchmark/DISCOVERY_CHALLENGE.md and results/discovery_challenge_summary_20261214.json. Original fields preserved as-run below.",
+  "description": "Same-model 64K-RAG ablation summary. Full flagship report (including this ablation) is in scotus_report.json in this folder.",
+  "method": "Same model (subq-savant-1.4), same system prompt, same deterministic verbatim verifier. Only the visible context differs: entire archive vs top TF-IDF-retrieved chunks within a 64,000-token budget.",
+  "budget_tokens": 64000,
+  "chunks_total": 2528,
+  "chunks_retrieved": 45,
+  "retrieved_doc_ids": [
+    "doc-023",
+    "doc-028",
+    "doc-035",
+    "doc-042",
+    "doc-053",
+    "doc-057",
+    "doc-059",
+    "doc-063",
+    "doc-065",
+    "doc-077",
+    "doc-108",
+    "doc-114",
+    "doc-123",
+    "doc-124",
+    "doc-136",
+    "doc-137",
+    "doc-155",
+    "doc-172",
+    "doc-182",
+    "doc-186",
+    "doc-188",
+    "doc-189",
+    "doc-198",
+    "doc-200",
+    "doc-203",
+    "doc-207",
+    "doc-208",
+    "doc-227",
+    "doc-254",
+    "doc-264",
+    "doc-273",
+    "doc-277",
+    "doc-279",
+    "doc-282",
+    "doc-330"
+  ],
+  "archive_est_tokens": 3205604,
+  "rag_est_tokens": 63090,
+  "rag_archive_coverage_percent": 1.97,
+  "full_context_meta": {
+    "engine": "SubQ Savant (subq-savant-1.4) via https://api.subq.ai/v1/chat/completions",
+    "mode": "live",
+    "requests": 1,
+    "reasoning_effort": "high",
+    "max_tokens": null,
+    "prompt_tokens": 2911034,
+    "completion_tokens": 42448,
+    "estimated_cost_usd": 0.312327
+  },
+  "full_context_verification": {
+    "method": "deterministic verbatim quote check (whitespace-normalized, case-sensitive) against the cited source document",
+    "items_total": 55,
+    "items_verified": 45,
+    "items_flagged": 10,
+    "quotes_checked": 64,
+    "quotes_verified": 54,
+    "quote_verification_rate": 0.8438
+  },
+  "rag_meta": {
+    "engine": "SubQ Savant (subq-savant-1.4) via https://api.subq.ai/v1/chat/completions",
+    "mode": "live",
+    "requests": 1,
+    "reasoning_effort": "high",
+    "max_tokens": null,
+    "prompt_tokens": 61845,
+    "completion_tokens": 27741,
+    "estimated_cost_usd": 0.020055
+  },
+  "rag_verification": {
+    "method": "deterministic verbatim quote check (whitespace-normalized, case-sensitive) against the cited source document",
+    "items_total": 50,
+    "items_verified": 46,
+    "items_flagged": 4,
+    "quotes_checked": 54,
+    "quotes_verified": 50,
+    "quote_verification_rate": 0.9259
+  },
+  "comparison": {
+    "full": {
+      "contradictions": {
+        "total": 9,
+        "verified": 5
+      },
+      "timeline": {
+        "total": 25,
+        "verified": 22
+      },
+      "entities": {
+        "total": 12,
+        "verified": 11
+      },
+      "overlooked_facts": {
+        "total": 9,
+        "verified": 7
+      },
+      "verified_total": 45
+    },
+    "rag": {
+      "contradictions": {
+        "total": 4,
+        "verified": 4
+      },
+      "timeline": {
+        "total": 24,
+        "verified": 22
+      },
+      "entities": {
+        "total": 12,
+        "verified": 12
+      },
+      "overlooked_facts": {
+        "total": 10,
+        "verified": 8
+      },
+      "verified_total": 46
+    },
+    "verified_contradiction_topics_full": [
+      "whether a warrant is required before a municipal health inspector may enter a home",
+      "whether closed luggage found in a lawfully searched car may be opened without a warrant",
+      "whether electronic surveillance is a fourth amendment search",
+      "whether evidence obtained by an unreasonable search must be excluded in state court",
+      "whether officers must obtain a search warrant whenever reasonably practicable"
+    ],
+    "verified_contradiction_topics_rag": [
+      "whether a container in a car requires a separate warrant",
+      "whether an arrest warrant can justify entering a third party's home without exigency",
+      "whether the exclusionary rule is constitutionally required",
+      "whether wolf v. colorado should remain governing law"
+    ],
+    "contradictions_missed_by_rag": [
+      "whether a warrant is required before a municipal health inspector may enter a home",
+      "whether closed luggage found in a lawfully searched car may be opened without a warrant",
+      "whether electronic surveillance is a fourth amendment search",
+      "whether evidence obtained by an unreasonable search must be excluded in state court",
+      "whether officers must obtain a search warrant whenever reasonably practicable"
+    ],
+    "contradiction_recall_rag_vs_full": 0.0
+  },
+  "headline": "64K-RAG baseline missed all 5 verified full-archive contradictions (contradiction recall vs full run: 0.0) while seeing 1.97% of the archive."
+}

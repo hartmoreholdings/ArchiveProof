@@ -1,0 +1,3872 @@
+{
+  "correction_note": "CORRECTION (Discovery Challenge 001, Dec 14, 2026): the exact topic-string comparison in this file (contradiction_recall_rag_vs_full / headline / contradictions_missed_by_rag) understated overlap and is SUPERSEDED. Under semantic same-question adjudication, the 64K baseline recovered 1/5 of the full-archive verified candidates (+2 partial), and a stronger 256K hybrid iterative baseline also recovered 1/5 (+2 partial) while finding 6 clean-novel verified candidates the full archive missed; sets largely disjoint, neither superset, one run per condition. See benchmark/DISCOVERY_CHALLENGE.md and results/discovery_challenge_summary_20261214.json. Original fields preserved as-run below.",
+  "archive": {
+    "root": "corpus/packed-full-nofn",
+    "documents": 373,
+    "characters": 12821891,
+    "words": 2120049,
+    "estimated_tokens": 3205604,
+    "context_limit_tokens": 4000000,
+    "context_used_percent": 80.1401,
+    "budget_status": "ok",
+    "estimated_input_cost_usd": 0.32056,
+    "files": [
+      {
+        "doc_id": "doc-001",
+        "path": "1877-01-01_SCOTUS-96-727.txt",
+        "characters": 22246,
+        "words": 3703,
+        "estimated_tokens": 5562
+      },
+      {
+        "doc_id": "doc-002",
+        "path": "1886-01-01_SCOTUS-116-616.txt",
+        "characters": 54061,
+        "words": 9448,
+        "estimated_tokens": 13516
+      },
+      {
+        "doc_id": "doc-003",
+        "path": "1914-01-01_SCOTUS-232-383.txt",
+        "characters": 26427,
+        "words": 4556,
+        "estimated_tokens": 6607
+      },
+      {
+        "doc_id": "doc-004",
+        "path": "1920-01-01_SCOTUS-251-385.txt",
+        "characters": 5819,
+        "words": 1041,
+        "estimated_tokens": 1455
+      },
+      {
+        "doc_id": "doc-005",
+        "path": "1921-01-01_SCOTUS-255-298.txt",
+        "characters": 21406,
+        "words": 3725,
+        "estimated_tokens": 5352
+      },
+      {
+        "doc_id": "doc-006",
+        "path": "1924-01-01_SCOTUS-265-57.txt",
+        "characters": 3222,
+        "words": 551,
+        "estimated_tokens": 806
+      },
+      {
+        "doc_id": "doc-007",
+        "path": "1925-01-01_SCOTUS-267-132.txt",
+        "characters": 64266,
+        "words": 11337,
+        "estimated_tokens": 16067
+      },
+      {
+        "doc_id": "doc-008",
+        "path": "1925-01-01_SCOTUS-269-20.txt",
+        "characters": 18111,
+        "words": 3177,
+        "estimated_tokens": 4528
+      },
+      {
+        "doc_id": "doc-009",
+        "path": "1927-01-01_SCOTUS-274-559.txt",
+        "characters": 8018,
+        "words": 1445,
+        "estimated_tokens": 2005
+      },
+      {
+        "doc_id": "doc-010",
+        "path": "1928-01-01_SCOTUS-277-438.txt",
+        "characters": 57972,
+        "words": 10038,
+        "estimated_tokens": 14493
+      },
+      {
+        "doc_id": "doc-011",
+        "path": "1937-01-01_SCOTUS-302-379.txt",
+        "characters": 13257,
+        "words": 2198,
+        "estimated_tokens": 3315
+      },
+      {
+        "doc_id": "doc-012",
+        "path": "1942-01-01_SCOTUS-316-129.txt",
+        "characters": 19873,
+        "words": 3367,
+        "estimated_tokens": 4969
+      },
+      {
+        "doc_id": "doc-013",
+        "path": "1947-05-05_SCOTUS-331-145.txt",
+        "characters": 92075,
+        "words": 15474,
+        "estimated_tokens": 23019
+      },
+      {
+        "doc_id": "doc-014",
+        "path": "1948-01-05_SCOTUS-332-581.txt",
+        "characters": 22356,
+        "words": 3899,
+        "estimated_tokens": 5589
+      },
+      {
+        "doc_id": "doc-015",
+        "path": "1948-02-02_SCOTUS-333-10.txt",
+        "characters": 8907,
+        "words": 1505,
+        "estimated_tokens": 2227
+      },
+      {
+        "doc_id": "doc-016",
+        "path": "1948-06-14_SCOTUS-334-699.txt",
+        "characters": 32707,
+        "words": 5657,
+        "estimated_tokens": 8177
+      },
+      {
+        "doc_id": "doc-017",
+        "path": "1948-12-13_SCOTUS-335-451.txt",
+        "characters": 21616,
+        "words": 3722,
+        "estimated_tokens": 5404
+      },
+      {
+        "doc_id": "doc-018",
+        "path": "1949-05-02_SCOTUS-336-793.txt",
+        "characters": 17722,
+        "words": 2963,
+        "estimated_tokens": 4431
+      },
+      {
+        "doc_id": "doc-019",
+        "path": "1949-06-27_SCOTUS-338-160.txt",
+        "characters": 46611,
+        "words": 7790,
+        "estimated_tokens": 11653
+      },
+      {
+        "doc_id": "doc-020",
+        "path": "1949-06-27_SCOTUS-338-25.txt",
+        "characters": 37538,
+        "words": 6505,
+        "estimated_tokens": 9385
+      },
+      {
+        "doc_id": "doc-021",
+        "path": "1949-06-27_SCOTUS-338-74.txt",
+        "characters": 15467,
+        "words": 2682,
+        "estimated_tokens": 3867
+      },
+      {
+        "doc_id": "doc-022",
+        "path": "1950-02-20_SCOTUS-339-1.txt",
+        "characters": 7759,
+        "words": 1224,
+        "estimated_tokens": 1940
+      },
+      {
+        "doc_id": "doc-023",
+        "path": "1950-02-20_SCOTUS-339-56.txt",
+        "characters": 53318,
+        "words": 9259,
+        "estimated_tokens": 13330
+      },
+      {
+        "doc_id": "doc-024",
+        "path": "1951-11-13_SCOTUS-342-48.txt",
+        "characters": 8665,
+        "words": 1469,
+        "estimated_tokens": 2167
+      },
+      {
+        "doc_id": "doc-025",
+        "path": "1952-06-02_SCOTUS-343-747.txt",
+        "characters": 33801,
+        "words": 5725,
+        "estimated_tokens": 8451
+      },
+      {
+        "doc_id": "doc-026",
+        "path": "1954-01-11_SCOTUS-346-545.txt",
+        "characters": 13518,
+        "words": 2221,
+        "estimated_tokens": 3380
+      },
+      {
+        "doc_id": "doc-027",
+        "path": "1954-02-01_SCOTUS-347-62.txt",
+        "characters": 7008,
+        "words": 1169,
+        "estimated_tokens": 1752
+      },
+      {
+        "doc_id": "doc-028",
+        "path": "1954-02-08_SCOTUS-347-128.txt",
+        "characters": 48367,
+        "words": 8215,
+        "estimated_tokens": 12092
+      },
+      {
+        "doc_id": "doc-029",
+        "path": "1957-02-25_SCOTUS-352-432.txt",
+        "characters": 16908,
+        "words": 2864,
+        "estimated_tokens": 4227
+      },
+      {
+        "doc_id": "doc-030",
+        "path": "1957-05-13_SCOTUS-353-346.txt",
+        "characters": 41783,
+        "words": 6871,
+        "estimated_tokens": 10446
+      },
+      {
+        "doc_id": "doc-031",
+        "path": "1957-12-09_SCOTUS-355-107.txt",
+        "characters": 11693,
+        "words": 1958,
+        "estimated_tokens": 2924
+      },
+      {
+        "doc_id": "doc-032",
+        "path": "1957-12-09_SCOTUS-355-96.txt",
+        "characters": 11758,
+        "words": 1939,
+        "estimated_tokens": 2940
+      },
+      {
+        "doc_id": "doc-033",
+        "path": "1958-06-23_SCOTUS-357-301.txt",
+        "characters": 25589,
+        "words": 4353,
+        "estimated_tokens": 6398
+      },
+      {
+        "doc_id": "doc-034",
+        "path": "1958-06-30_SCOTUS-357-480.txt",
+        "characters": 21349,
+        "words": 3574,
+        "estimated_tokens": 5338
+      },
+      {
+        "doc_id": "doc-035",
+        "path": "1958-06-30_SCOTUS-357-493.txt",
+        "characters": 18190,
+        "words": 3109,
+        "estimated_tokens": 4548
+      },
+      {
+        "doc_id": "doc-036",
+        "path": "1958-06-30_SCOTUS-357-573.txt",
+        "characters": 782,
+        "words": 128,
+        "estimated_tokens": 196
+      },
+      {
+        "doc_id": "doc-037",
+        "path": "1958-06-30_SCOTUS-357-576.txt",
+        "characters": 819,
+        "words": 130,
+        "estimated_tokens": 205
+      },
+      {
+        "doc_id": "doc-038",
+        "path": "1959-01-26_SCOTUS-358-307.txt",
+        "characters": 28846,
+        "words": 4991,
+        "estimated_tokens": 7212
+      },
+      {
+        "doc_id": "doc-039",
+        "path": "1959-05-04_SCOTUS-359-360.txt",
+        "characters": 41036,
+        "words": 6963,
+        "estimated_tokens": 10259
+      },
+      {
+        "doc_id": "doc-040",
+        "path": "1959-06-08_SCOTUS-360-246.txt",
+        "characters": 6617,
+        "words": 1101,
+        "estimated_tokens": 1655
+      },
+      {
+        "doc_id": "doc-041",
+        "path": "1959-11-23_SCOTUS-361-98.txt",
+        "characters": 14752,
+        "words": 2530,
+        "estimated_tokens": 3688
+      },
+      {
+        "doc_id": "doc-042",
+        "path": "1960-03-28_SCOTUS-362-217.txt",
+        "characters": 71541,
+        "words": 12070,
+        "estimated_tokens": 17886
+      },
+      {
+        "doc_id": "doc-043",
+        "path": "1960-03-28_SCOTUS-362-257.txt",
+        "characters": 29130,
+        "words": 4907,
+        "estimated_tokens": 7283
+      },
+      {
+        "doc_id": "doc-044",
+        "path": "1960-06-27_SCOTUS-364-206.txt",
+        "characters": 81647,
+        "words": 13270,
+        "estimated_tokens": 20412
+      },
+      {
+        "doc_id": "doc-045",
+        "path": "1960-06-27_SCOTUS-364-253.txt",
+        "characters": 10762,
+        "words": 1814,
+        "estimated_tokens": 2691
+      },
+      {
+        "doc_id": "doc-046",
+        "path": "1960-06-27_SCOTUS-364-263.txt",
+        "characters": 21862,
+        "words": 3845,
+        "estimated_tokens": 5466
+      },
+      {
+        "doc_id": "doc-047",
+        "path": "1960-06-27_SCOTUS-364-282.txt",
+        "characters": 772,
+        "words": 125,
+        "estimated_tokens": 193
+      },
+      {
+        "doc_id": "doc-048",
+        "path": "1960-06-27_SCOTUS-364-283.txt",
+        "characters": 1016,
+        "words": 158,
+        "estimated_tokens": 254
+      },
+      {
+        "doc_id": "doc-049",
+        "path": "1961-02-27_SCOTUS-365-381.txt",
+        "characters": 26726,
+        "words": 4558,
+        "estimated_tokens": 6682
+      },
+      {
+        "doc_id": "doc-050",
+        "path": "1961-02-27_SCOTUS-365-458.txt",
+        "characters": 8788,
+        "words": 1503,
+        "estimated_tokens": 2197
+      },
+      {
+        "doc_id": "doc-051",
+        "path": "1961-03-06_SCOTUS-365-505.txt",
+        "characters": 14512,
+        "words": 2493,
+        "estimated_tokens": 3628
+      },
+      {
+        "doc_id": "doc-052",
+        "path": "1961-04-03_SCOTUS-365-610.txt",
+        "characters": 24314,
+        "words": 4191,
+        "estimated_tokens": 6079
+      },
+      {
+        "doc_id": "doc-053",
+        "path": "1961-06-19_SCOTUS-367-643.txt",
+        "characters": 72665,
+        "words": 12282,
+        "estimated_tokens": 18167
+      },
+      {
+        "doc_id": "doc-054",
+        "path": "1961-06-19_SCOTUS-367-717.txt",
+        "characters": 28375,
+        "words": 4701,
+        "estimated_tokens": 7094
+      },
+      {
+        "doc_id": "doc-055",
+        "path": "1963-01-14_SCOTUS-371-471.txt",
+        "characters": 52070,
+        "words": 8970,
+        "estimated_tokens": 13018
+      },
+      {
+        "doc_id": "doc-056",
+        "path": "1963-05-27_SCOTUS-373-427.txt",
+        "characters": 67101,
+        "words": 11331,
+        "estimated_tokens": 16776
+      },
+      {
+        "doc_id": "doc-057",
+        "path": "1963-06-10_SCOTUS-374-23.txt",
+        "characters": 64125,
+        "words": 10640,
+        "estimated_tokens": 16032
+      },
+      {
+        "doc_id": "doc-058",
+        "path": "1963-12-02_SCOTUS-375-85.txt",
+        "characters": 16895,
+        "words": 2867,
+        "estimated_tokens": 4224
+      },
+      {
+        "doc_id": "doc-059",
+        "path": "1964-03-23_SCOTUS-376-364.txt",
+        "characters": 8437,
+        "words": 1509,
+        "estimated_tokens": 2110
+      },
+      {
+        "doc_id": "doc-060",
+        "path": "1964-03-23_SCOTUS-376-483.txt",
+        "characters": 11353,
+        "words": 2000,
+        "estimated_tokens": 2839
+      },
+      {
+        "doc_id": "doc-061",
+        "path": "1964-03-30_SCOTUS-376-528.txt",
+        "characters": 22368,
+        "words": 3796,
+        "estimated_tokens": 5592
+      },
+      {
+        "doc_id": "doc-062",
+        "path": "1964-05-04_SCOTUS-377-158.txt",
+        "characters": 757,
+        "words": 116,
+        "estimated_tokens": 190
+      },
+      {
+        "doc_id": "doc-063",
+        "path": "1964-06-15_SCOTUS-378-108.txt",
+        "characters": 21313,
+        "words": 3593,
+        "estimated_tokens": 5329
+      },
+      {
+        "doc_id": "doc-064",
+        "path": "1964-06-22_SCOTUS-378-589.txt",
+        "characters": 750,
+        "words": 120,
+        "estimated_tokens": 188
+      },
+      {
+        "doc_id": "doc-065",
+        "path": "1964-11-23_SCOTUS-379-89.txt",
+        "characters": 21028,
+        "words": 3587,
+        "estimated_tokens": 5257
+      },
+      {
+        "doc_id": "doc-066",
+        "path": "1965-01-18_SCOTUS-379-476.txt",
+        "characters": 17285,
+        "words": 2849,
+        "estimated_tokens": 4322
+      },
+      {
+        "doc_id": "doc-067",
+        "path": "1965-03-01_SCOTUS-380-102.txt",
+        "characters": 37151,
+        "words": 6263,
+        "estimated_tokens": 9288
+      },
+      {
+        "doc_id": "doc-068",
+        "path": "1965-04-29_SCOTUS-380-693.txt",
+        "characters": 18704,
+        "words": 3129,
+        "estimated_tokens": 4676
+      },
+      {
+        "doc_id": "doc-069",
+        "path": "1965-06-07_SCOTUS-381-654.txt",
+        "characters": 3570,
+        "words": 587,
+        "estimated_tokens": 893
+      },
+      {
+        "doc_id": "doc-070",
+        "path": "1965-10-18_SCOTUS-382-36.txt",
+        "characters": 2600,
+        "words": 435,
+        "estimated_tokens": 650
+      },
+      {
+        "doc_id": "doc-071",
+        "path": "1966-05-02_SCOTUS-384-152.txt",
+        "characters": 2662,
+        "words": 437,
+        "estimated_tokens": 666
+      },
+      {
+        "doc_id": "doc-072",
+        "path": "1966-11-07_SCOTUS-385-26.txt",
+        "characters": 10244,
+        "words": 1675,
+        "estimated_tokens": 2561
+      },
+      {
+        "doc_id": "doc-073",
+        "path": "1966-12-12_SCOTUS-385-206.txt",
+        "characters": 11304,
+        "words": 1905,
+        "estimated_tokens": 2826
+      },
+      {
+        "doc_id": "doc-074",
+        "path": "1966-12-12_SCOTUS-385-293.txt",
+        "characters": 45001,
+        "words": 7549,
+        "estimated_tokens": 11251
+      },
+      {
+        "doc_id": "doc-075",
+        "path": "1966-12-12_SCOTUS-385-323.txt",
+        "characters": 44223,
+        "words": 7732,
+        "estimated_tokens": 11056
+      },
+      {
+        "doc_id": "doc-076",
+        "path": "1967-02-20_SCOTUS-386-58.txt",
+        "characters": 13530,
+        "words": 2348,
+        "estimated_tokens": 3383
+      },
+      {
+        "doc_id": "doc-077",
+        "path": "1967-03-20_SCOTUS-386-300.txt",
+        "characters": 26265,
+        "words": 4383,
+        "estimated_tokens": 6567
+      },
+      {
+        "doc_id": "doc-078",
+        "path": "1967-03-20_SCOTUS-386-345.txt",
+        "characters": 4568,
+        "words": 742,
+        "estimated_tokens": 1142
+      },
+      {
+        "doc_id": "doc-079",
+        "path": "1967-05-22_SCOTUS-387-231.txt",
+        "characters": 5950,
+        "words": 974,
+        "estimated_tokens": 1488
+      },
+      {
+        "doc_id": "doc-080",
+        "path": "1967-05-29_SCOTUS-387-294.txt",
+        "characters": 48994,
+        "words": 8349,
+        "estimated_tokens": 12249
+      },
+      {
+        "doc_id": "doc-081",
+        "path": "1967-06-05_SCOTUS-387-523.txt",
+        "characters": 27872,
+        "words": 4483,
+        "estimated_tokens": 6968
+      },
+      {
+        "doc_id": "doc-082",
+        "path": "1967-06-05_SCOTUS-387-541.txt",
+        "characters": 23626,
+        "words": 3829,
+        "estimated_tokens": 5907
+      },
+      {
+        "doc_id": "doc-083",
+        "path": "1967-06-12_SCOTUS-388-41.txt",
+        "characters": 159278,
+        "words": 25740,
+        "estimated_tokens": 39820
+      },
+      {
+        "doc_id": "doc-084",
+        "path": "1967-06-12_SCOTUS-388-464.txt",
+        "characters": 930,
+        "words": 148,
+        "estimated_tokens": 233
+      },
+      {
+        "doc_id": "doc-085",
+        "path": "1967-10-16_SCOTUS-389-18.txt",
+        "characters": 2087,
+        "words": 329,
+        "estimated_tokens": 522
+      },
+      {
+        "doc_id": "doc-086",
+        "path": "1967-12-18_SCOTUS-389-347.txt",
+        "characters": 41124,
+        "words": 6803,
+        "estimated_tokens": 10281
+      },
+      {
+        "doc_id": "doc-087",
+        "path": "1968-01-15_SCOTUS-389-560.txt",
+        "characters": 12233,
+        "words": 2061,
+        "estimated_tokens": 3059
+      },
+      {
+        "doc_id": "doc-088",
+        "path": "1968-01-29_SCOTUS-390-136.txt",
+        "characters": 3994,
+        "words": 633,
+        "estimated_tokens": 999
+      },
+      {
+        "doc_id": "doc-089",
+        "path": "1968-03-05_SCOTUS-390-234.txt",
+        "characters": 4932,
+        "words": 853,
+        "estimated_tokens": 1233
+      },
+      {
+        "doc_id": "doc-090",
+        "path": "1968-03-18_SCOTUS-390-377.txt",
+        "characters": 32591,
+        "words": 5415,
+        "estimated_tokens": 8148
+      },
+      {
+        "doc_id": "doc-091",
+        "path": "1968-05-20_SCOTUS-391-216.txt",
+        "characters": 11658,
+        "words": 2011,
+        "estimated_tokens": 2915
+      },
+      {
+        "doc_id": "doc-092",
+        "path": "1968-06-03_SCOTUS-391-543.txt",
+        "characters": 25751,
+        "words": 4499,
+        "estimated_tokens": 6438
+      },
+      {
+        "doc_id": "doc-093",
+        "path": "1968-06-03_SCOTUS-391-585.txt",
+        "characters": 8579,
+        "words": 1460,
+        "estimated_tokens": 2145
+      },
+      {
+        "doc_id": "doc-094",
+        "path": "1968-06-10_SCOTUS-392-1.txt",
+        "characters": 55223,
+        "words": 9253,
+        "estimated_tokens": 13806
+      },
+      {
+        "doc_id": "doc-095",
+        "path": "1968-06-10_SCOTUS-392-40.txt",
+        "characters": 61882,
+        "words": 10633,
+        "estimated_tokens": 15471
+      },
+      {
+        "doc_id": "doc-096",
+        "path": "1968-06-17_SCOTUS-392-364.txt",
+        "characters": 22136,
+        "words": 3858,
+        "estimated_tokens": 5534
+      },
+      {
+        "doc_id": "doc-097",
+        "path": "1968-06-17_SCOTUS-392-378.txt",
+        "characters": 16864,
+        "words": 2822,
+        "estimated_tokens": 4216
+      },
+      {
+        "doc_id": "doc-098",
+        "path": "1968-06-17_SCOTUS-392-598.txt",
+        "characters": 26178,
+        "words": 4400,
+        "estimated_tokens": 6545
+      },
+      {
+        "doc_id": "doc-099",
+        "path": "1968-06-17_SCOTUS-392-616.txt",
+        "characters": 23180,
+        "words": 3907,
+        "estimated_tokens": 5795
+      },
+      {
+        "doc_id": "doc-100",
+        "path": "1968-11-18_SCOTUS-393-166.txt",
+        "characters": 14708,
+        "words": 2526,
+        "estimated_tokens": 3677
+      },
+      {
+        "doc_id": "doc-101",
+        "path": "1969-01-27_SCOTUS-393-410.txt",
+        "characters": 50137,
+        "words": 8255,
+        "estimated_tokens": 12535
+      },
+      {
+        "doc_id": "doc-102",
+        "path": "1969-03-10_SCOTUS-394-165.txt",
+        "characters": 66337,
+        "words": 11021,
+        "estimated_tokens": 16585
+      },
+      {
+        "doc_id": "doc-103",
+        "path": "1969-03-24_SCOTUS-394-217.txt",
+        "characters": 41288,
+        "words": 6813,
+        "estimated_tokens": 10322
+      },
+      {
+        "doc_id": "doc-104",
+        "path": "1969-03-24_SCOTUS-394-310.txt",
+        "characters": 4990,
+        "words": 823,
+        "estimated_tokens": 1248
+      },
+      {
+        "doc_id": "doc-105",
+        "path": "1969-03-24_SCOTUS-394-316.txt",
+        "characters": 2642,
+        "words": 420,
+        "estimated_tokens": 661
+      },
+      {
+        "doc_id": "doc-106",
+        "path": "1969-04-22_SCOTUS-394-721.txt",
+        "characters": 14891,
+        "words": 2404,
+        "estimated_tokens": 3723
+      },
+      {
+        "doc_id": "doc-107",
+        "path": "1969-04-22_SCOTUS-394-731.txt",
+        "characters": 16434,
+        "words": 2717,
+        "estimated_tokens": 4109
+      },
+      {
+        "doc_id": "doc-108",
+        "path": "1969-06-23_SCOTUS-395-752.txt",
+        "characters": 49536,
+        "words": 8553,
+        "estimated_tokens": 12384
+      },
+      {
+        "doc_id": "doc-109",
+        "path": "1969-06-23_SCOTUS-395-814.txt",
+        "characters": 6943,
+        "words": 1146,
+        "estimated_tokens": 1736
+      },
+      {
+        "doc_id": "doc-110",
+        "path": "1969-06-23_SCOTUS-395-818.txt",
+        "characters": 6928,
+        "words": 1178,
+        "estimated_tokens": 1732
+      },
+      {
+        "doc_id": "doc-111",
+        "path": "1970-02-25_SCOTUS-397-72.txt",
+        "characters": 15160,
+        "words": 2539,
+        "estimated_tokens": 3790
+      },
+      {
+        "doc_id": "doc-112",
+        "path": "1970-03-23_SCOTUS-397-249.txt",
+        "characters": 8138,
+        "words": 1368,
+        "estimated_tokens": 2035
+      },
+      {
+        "doc_id": "doc-113",
+        "path": "1970-06-22_SCOTUS-399-30.txt",
+        "characters": 19433,
+        "words": 3415,
+        "estimated_tokens": 4859
+      },
+      {
+        "doc_id": "doc-114",
+        "path": "1970-06-22_SCOTUS-399-42.txt",
+        "characters": 33694,
+        "words": 5702,
+        "estimated_tokens": 8424
+      },
+      {
+        "doc_id": "doc-115",
+        "path": "1970-06-29_SCOTUS-399-519.txt",
+        "characters": 1014,
+        "words": 160,
+        "estimated_tokens": 254
+      },
+      {
+        "doc_id": "doc-116",
+        "path": "1970-06-29_SCOTUS-399-520.txt",
+        "characters": 959,
+        "words": 152,
+        "estimated_tokens": 240
+      },
+      {
+        "doc_id": "doc-117",
+        "path": "1970-06-29_SCOTUS-399-521.txt",
+        "characters": 968,
+        "words": 153,
+        "estimated_tokens": 242
+      },
+      {
+        "doc_id": "doc-118",
+        "path": "1970-06-29_SCOTUS-399-525.txt",
+        "characters": 958,
+        "words": 159,
+        "estimated_tokens": 240
+      },
+      {
+        "doc_id": "doc-119",
+        "path": "1971-01-12_SCOTUS-400-309.txt",
+        "characters": 36930,
+        "words": 6259,
+        "estimated_tokens": 9233
+      },
+      {
+        "doc_id": "doc-120",
+        "path": "1971-03-29_SCOTUS-401-560.txt",
+        "characters": 21242,
+        "words": 3573,
+        "estimated_tokens": 5311
+      },
+      {
+        "doc_id": "doc-121",
+        "path": "1971-04-05_SCOTUS-401-745.txt",
+        "characters": 73075,
+        "words": 12045,
+        "estimated_tokens": 18269
+      },
+      {
+        "doc_id": "doc-122",
+        "path": "1971-04-05_SCOTUS-401-797.txt",
+        "characters": 12776,
+        "words": 2168,
+        "estimated_tokens": 3194
+      },
+      {
+        "doc_id": "doc-123",
+        "path": "1971-06-21_SCOTUS-403-388.txt",
+        "characters": 68800,
+        "words": 11397,
+        "estimated_tokens": 17200
+      },
+      {
+        "doc_id": "doc-124",
+        "path": "1971-06-21_SCOTUS-403-443.txt",
+        "characters": 130961,
+        "words": 22318,
+        "estimated_tokens": 32741
+      },
+      {
+        "doc_id": "doc-125",
+        "path": "1971-06-28_SCOTUS-403-573.txt",
+        "characters": 48243,
+        "words": 7844,
+        "estimated_tokens": 12061
+      },
+      {
+        "doc_id": "doc-126",
+        "path": "1972-05-15_SCOTUS-406-311.txt",
+        "characters": 12640,
+        "words": 2126,
+        "estimated_tokens": 3160
+      },
+      {
+        "doc_id": "doc-127",
+        "path": "1972-06-12_SCOTUS-407-143.txt",
+        "characters": 31432,
+        "words": 5359,
+        "estimated_tokens": 7858
+      },
+      {
+        "doc_id": "doc-128",
+        "path": "1972-06-19_SCOTUS-407-297.txt",
+        "characters": 63066,
+        "words": 10027,
+        "estimated_tokens": 15767
+      },
+      {
+        "doc_id": "doc-129",
+        "path": "1972-06-19_SCOTUS-407-345.txt",
+        "characters": 12523,
+        "words": 2076,
+        "estimated_tokens": 3131
+      },
+      {
+        "doc_id": "doc-130",
+        "path": "1972-06-26_SCOTUS-408-224.txt",
+        "characters": 5104,
+        "words": 828,
+        "estimated_tokens": 1276
+      },
+      {
+        "doc_id": "doc-131",
+        "path": "1972-06-26_SCOTUS-408-41.txt",
+        "characters": 77275,
+        "words": 12767,
+        "estimated_tokens": 19319
+      },
+      {
+        "doc_id": "doc-132",
+        "path": "1973-01-22_SCOTUS-410-1.txt",
+        "characters": 24285,
+        "words": 4059,
+        "estimated_tokens": 6072
+      },
+      {
+        "doc_id": "doc-133",
+        "path": "1973-01-22_SCOTUS-410-19.txt",
+        "characters": 56780,
+        "words": 9479,
+        "estimated_tokens": 14195
+      },
+      {
+        "doc_id": "doc-134",
+        "path": "1973-04-17_SCOTUS-411-223.txt",
+        "characters": 13402,
+        "words": 2198,
+        "estimated_tokens": 3351
+      },
+      {
+        "doc_id": "doc-135",
+        "path": "1973-05-29_SCOTUS-412-218.txt",
+        "characters": 104602,
+        "words": 17423,
+        "estimated_tokens": 26151
+      },
+      {
+        "doc_id": "doc-136",
+        "path": "1973-05-29_SCOTUS-412-291.txt",
+        "characters": 25713,
+        "words": 4392,
+        "estimated_tokens": 6429
+      },
+      {
+        "doc_id": "doc-137",
+        "path": "1973-06-21_SCOTUS-413-266.txt",
+        "characters": 56094,
+        "words": 9244,
+        "estimated_tokens": 14024
+      },
+      {
+        "doc_id": "doc-138",
+        "path": "1973-06-21_SCOTUS-413-433.txt",
+        "characters": 38683,
+        "words": 6499,
+        "estimated_tokens": 9671
+      },
+      {
+        "doc_id": "doc-139",
+        "path": "1973-12-11_SCOTUS-414-218.txt",
+        "characters": 63765,
+        "words": 10927,
+        "estimated_tokens": 15942
+      },
+      {
+        "doc_id": "doc-140",
+        "path": "1973-12-11_SCOTUS-414-260.txt",
+        "characters": 13434,
+        "words": 2272,
+        "estimated_tokens": 3359
+      },
+      {
+        "doc_id": "doc-141",
+        "path": "1974-01-08_SCOTUS-414-338.txt",
+        "characters": 43961,
+        "words": 7220,
+        "estimated_tokens": 10991
+      },
+      {
+        "doc_id": "doc-142",
+        "path": "1974-02-20_SCOTUS-415-143.txt",
+        "characters": 21804,
+        "words": 3527,
+        "estimated_tokens": 5451
+      },
+      {
+        "doc_id": "doc-143",
+        "path": "1974-02-20_SCOTUS-415-164.txt",
+        "characters": 32540,
+        "words": 5439,
+        "estimated_tokens": 8135
+      },
+      {
+        "doc_id": "doc-144",
+        "path": "1974-03-26_SCOTUS-415-800.txt",
+        "characters": 17947,
+        "words": 3073,
+        "estimated_tokens": 4487
+      },
+      {
+        "doc_id": "doc-145",
+        "path": "1974-04-01_SCOTUS-416-21.txt",
+        "characters": 115194,
+        "words": 18636,
+        "estimated_tokens": 28799
+      },
+      {
+        "doc_id": "doc-146",
+        "path": "1974-04-29_SCOTUS-416-430.txt",
+        "characters": 44327,
+        "words": 7243,
+        "estimated_tokens": 11082
+      },
+      {
+        "doc_id": "doc-147",
+        "path": "1974-05-13_SCOTUS-416-505.txt",
+        "characters": 78458,
+        "words": 12414,
+        "estimated_tokens": 19615
+      },
+      {
+        "doc_id": "doc-148",
+        "path": "1974-05-13_SCOTUS-416-562.txt",
+        "characters": 25173,
+        "words": 3918,
+        "estimated_tokens": 6294
+      },
+      {
+        "doc_id": "doc-149",
+        "path": "1974-05-20_SCOTUS-416-861.txt",
+        "characters": 5735,
+        "words": 964,
+        "estimated_tokens": 1434
+      },
+      {
+        "doc_id": "doc-150",
+        "path": "1974-06-17_SCOTUS-417-583.txt",
+        "characters": 22773,
+        "words": 3869,
+        "estimated_tokens": 5694
+      },
+      {
+        "doc_id": "doc-151",
+        "path": "1975-02-18_SCOTUS-420-103.txt",
+        "characters": 29099,
+        "words": 4671,
+        "estimated_tokens": 7275
+      },
+      {
+        "doc_id": "doc-152",
+        "path": "1975-06-30_SCOTUS-422-873.txt",
+        "characters": 26219,
+        "words": 4309,
+        "estimated_tokens": 6555
+      },
+      {
+        "doc_id": "doc-153",
+        "path": "1975-06-30_SCOTUS-422-891.txt",
+        "characters": 40851,
+        "words": 6608,
+        "estimated_tokens": 10213
+      },
+      {
+        "doc_id": "doc-154",
+        "path": "1975-12-01_SCOTUS-423-67.txt",
+        "characters": 9714,
+        "words": 1633,
+        "estimated_tokens": 2429
+      },
+      {
+        "doc_id": "doc-155",
+        "path": "1976-01-26_SCOTUS-423-411.txt",
+        "characters": 66819,
+        "words": 11199,
+        "estimated_tokens": 16705
+      },
+      {
+        "doc_id": "doc-156",
+        "path": "1976-04-21_SCOTUS-425-435.txt",
+        "characters": 32033,
+        "words": 5268,
+        "estimated_tokens": 8009
+      },
+      {
+        "doc_id": "doc-157",
+        "path": "1976-06-24_SCOTUS-427-38.txt",
+        "characters": 16767,
+        "words": 2899,
+        "estimated_tokens": 4192
+      },
+      {
+        "doc_id": "doc-158",
+        "path": "1976-07-06_SCOTUS-428-364.txt",
+        "characters": 42418,
+        "words": 7038,
+        "estimated_tokens": 10605
+      },
+      {
+        "doc_id": "doc-159",
+        "path": "1976-07-06_SCOTUS-428-433.txt",
+        "characters": 33270,
+        "words": 5468,
+        "estimated_tokens": 8318
+      },
+      {
+        "doc_id": "doc-160",
+        "path": "1976-07-06_SCOTUS-428-543.txt",
+        "characters": 48435,
+        "words": 7683,
+        "estimated_tokens": 12109
+      },
+      {
+        "doc_id": "doc-161",
+        "path": "1977-01-10_SCOTUS-429-245.txt",
+        "characters": 8188,
+        "words": 1399,
+        "estimated_tokens": 2047
+      },
+      {
+        "doc_id": "doc-162",
+        "path": "1977-01-12_SCOTUS-429-338.txt",
+        "characters": 35996,
+        "words": 6030,
+        "estimated_tokens": 8999
+      },
+      {
+        "doc_id": "doc-163",
+        "path": "1977-01-18_SCOTUS-429-413.txt",
+        "characters": 49875,
+        "words": 7842,
+        "estimated_tokens": 12469
+      },
+      {
+        "doc_id": "doc-164",
+        "path": "1977-06-06_SCOTUS-431-606.txt",
+        "characters": 29315,
+        "words": 4802,
+        "estimated_tokens": 7329
+      },
+      {
+        "doc_id": "doc-165",
+        "path": "1977-06-21_SCOTUS-433-1.txt",
+        "characters": 35623,
+        "words": 5845,
+        "estimated_tokens": 8906
+      },
+      {
+        "doc_id": "doc-166",
+        "path": "1977-12-05_SCOTUS-434-106.txt",
+        "characters": 24417,
+        "words": 4060,
+        "estimated_tokens": 6105
+      },
+      {
+        "doc_id": "doc-167",
+        "path": "1977-12-07_SCOTUS-434-159.txt",
+        "characters": 38315,
+        "words": 6343,
+        "estimated_tokens": 9579
+      },
+      {
+        "doc_id": "doc-168",
+        "path": "1978-03-21_SCOTUS-435-268.txt",
+        "characters": 39972,
+        "words": 6575,
+        "estimated_tokens": 9993
+      },
+      {
+        "doc_id": "doc-169",
+        "path": "1978-05-15_SCOTUS-436-128.txt",
+        "characters": 28327,
+        "words": 4552,
+        "estimated_tokens": 7082
+      },
+      {
+        "doc_id": "doc-170",
+        "path": "1978-05-23_SCOTUS-436-307.txt",
+        "characters": 45120,
+        "words": 7161,
+        "estimated_tokens": 11280
+      },
+      {
+        "doc_id": "doc-171",
+        "path": "1978-05-31_SCOTUS-436-499.txt",
+        "characters": 30297,
+        "words": 5014,
+        "estimated_tokens": 7575
+      },
+      {
+        "doc_id": "doc-172",
+        "path": "1978-05-31_SCOTUS-436-547.txt",
+        "characters": 51457,
+        "words": 8525,
+        "estimated_tokens": 12865
+      },
+      {
+        "doc_id": "doc-173",
+        "path": "1978-06-21_SCOTUS-437-385.txt",
+        "characters": 39726,
+        "words": 6741,
+        "estimated_tokens": 9932
+      },
+      {
+        "doc_id": "doc-174",
+        "path": "1978-06-26_SCOTUS-438-154.txt",
+        "characters": 59064,
+        "words": 9817,
+        "estimated_tokens": 14766
+      },
+      {
+        "doc_id": "doc-175",
+        "path": "1978-12-05_SCOTUS-439-128.txt",
+        "characters": 61203,
+        "words": 10464,
+        "estimated_tokens": 15301
+      },
+      {
+        "doc_id": "doc-176",
+        "path": "1978-12-11_SCOTUS-439-280.txt",
+        "characters": 663,
+        "words": 100,
+        "estimated_tokens": 166
+      },
+      {
+        "doc_id": "doc-177",
+        "path": "1978-12-18_SCOTUS-439-282.txt",
+        "characters": 21525,
+        "words": 3594,
+        "estimated_tokens": 5382
+      },
+      {
+        "doc_id": "doc-178",
+        "path": "1979-03-27_SCOTUS-440-648.txt",
+        "characters": 31061,
+        "words": 5014,
+        "estimated_tokens": 7766
+      },
+      {
+        "doc_id": "doc-179",
+        "path": "1979-04-02_SCOTUS-440-741.txt",
+        "characters": 40982,
+        "words": 6469,
+        "estimated_tokens": 10246
+      },
+      {
+        "doc_id": "doc-180",
+        "path": "1979-04-18_SCOTUS-441-238.txt",
+        "characters": 49969,
+        "words": 8020,
+        "estimated_tokens": 12493
+      },
+      {
+        "doc_id": "doc-181",
+        "path": "1979-05-14_SCOTUS-441-520.txt",
+        "characters": 111285,
+        "words": 18023,
+        "estimated_tokens": 27822
+      },
+      {
+        "doc_id": "doc-182",
+        "path": "1979-06-11_SCOTUS-442-319.txt",
+        "characters": 16915,
+        "words": 2877,
+        "estimated_tokens": 4229
+      },
+      {
+        "doc_id": "doc-183",
+        "path": "1979-06-18_SCOTUS-442-465.txt",
+        "characters": 21528,
+        "words": 3498,
+        "estimated_tokens": 5382
+      },
+      {
+        "doc_id": "doc-184",
+        "path": "1979-06-20_SCOTUS-442-735.txt",
+        "characters": 29457,
+        "words": 4832,
+        "estimated_tokens": 7365
+      },
+      {
+        "doc_id": "doc-185",
+        "path": "1979-06-20_SCOTUS-442-753.txt",
+        "characters": 30478,
+        "words": 5109,
+        "estimated_tokens": 7620
+      },
+      {
+        "doc_id": "doc-186",
+        "path": "1979-06-25_SCOTUS-443-31.txt",
+        "characters": 26072,
+        "words": 4267,
+        "estimated_tokens": 6518
+      },
+      {
+        "doc_id": "doc-187",
+        "path": "1979-06-25_SCOTUS-443-47.txt",
+        "characters": 12340,
+        "words": 2101,
+        "estimated_tokens": 3085
+      },
+      {
+        "doc_id": "doc-188",
+        "path": "1979-11-28_SCOTUS-444-85.txt",
+        "characters": 43895,
+        "words": 7352,
+        "estimated_tokens": 10974
+      },
+      {
+        "doc_id": "doc-189",
+        "path": "1980-04-15_SCOTUS-445-573.txt",
+        "characters": 63070,
+        "words": 10544,
+        "estimated_tokens": 15768
+      },
+      {
+        "doc_id": "doc-190",
+        "path": "1980-05-27_SCOTUS-446-544.txt",
+        "characters": 54259,
+        "words": 9019,
+        "estimated_tokens": 13565
+      },
+      {
+        "doc_id": "doc-191",
+        "path": "1980-06-20_SCOTUS-447-649.txt",
+        "characters": 20704,
+        "words": 3421,
+        "estimated_tokens": 5176
+      },
+      {
+        "doc_id": "doc-192",
+        "path": "1980-06-23_SCOTUS-447-727.txt",
+        "characters": 35281,
+        "words": 5821,
+        "estimated_tokens": 8821
+      },
+      {
+        "doc_id": "doc-193",
+        "path": "1980-06-25_SCOTUS-448-83.txt",
+        "characters": 24331,
+        "words": 4039,
+        "estimated_tokens": 6083
+      },
+      {
+        "doc_id": "doc-194",
+        "path": "1980-06-25_SCOTUS-448-98.txt",
+        "characters": 39642,
+        "words": 6689,
+        "estimated_tokens": 9911
+      },
+      {
+        "doc_id": "doc-195",
+        "path": "1980-06-30_SCOTUS-448-438.txt",
+        "characters": 9826,
+        "words": 1647,
+        "estimated_tokens": 2457
+      },
+      {
+        "doc_id": "doc-196",
+        "path": "1980-10-20_SCOTUS-449-1.txt",
+        "characters": 5144,
+        "words": 872,
+        "estimated_tokens": 1286
+      },
+      {
+        "doc_id": "doc-197",
+        "path": "1981-01-21_SCOTUS-449-411.txt",
+        "characters": 19944,
+        "words": 3358,
+        "estimated_tokens": 4986
+      },
+      {
+        "doc_id": "doc-198",
+        "path": "1981-04-21_SCOTUS-451-204.txt",
+        "characters": 43015,
+        "words": 7275,
+        "estimated_tokens": 10754
+      },
+      {
+        "doc_id": "doc-199",
+        "path": "1981-06-17_SCOTUS-452-594.txt",
+        "characters": 30246,
+        "words": 4889,
+        "estimated_tokens": 7562
+      },
+      {
+        "doc_id": "doc-200",
+        "path": "1981-06-22_SCOTUS-452-692.txt",
+        "characters": 26033,
+        "words": 4284,
+        "estimated_tokens": 6509
+      },
+      {
+        "doc_id": "doc-201",
+        "path": "1981-07-01_SCOTUS-453-420.txt",
+        "characters": 51834,
+        "words": 8642,
+        "estimated_tokens": 12959
+      },
+      {
+        "doc_id": "doc-202",
+        "path": "1981-07-01_SCOTUS-453-454.txt",
+        "characters": 33902,
+        "words": 5851,
+        "estimated_tokens": 8476
+      },
+      {
+        "doc_id": "doc-203",
+        "path": "1982-01-13_SCOTUS-455-1.txt",
+        "characters": 23759,
+        "words": 3982,
+        "estimated_tokens": 5940
+      },
+      {
+        "doc_id": "doc-204",
+        "path": "1982-06-01_SCOTUS-456-798.txt",
+        "characters": 66992,
+        "words": 11063,
+        "estimated_tokens": 16748
+      },
+      {
+        "doc_id": "doc-205",
+        "path": "1982-06-28_SCOTUS-458-259.txt",
+        "characters": 4928,
+        "words": 810,
+        "estimated_tokens": 1232
+      },
+      {
+        "doc_id": "doc-206",
+        "path": "1983-03-02_SCOTUS-460-276.txt",
+        "characters": 22993,
+        "words": 3768,
+        "estimated_tokens": 5749
+      },
+      {
+        "doc_id": "doc-207",
+        "path": "1983-03-23_SCOTUS-460-491.txt",
+        "characters": 65707,
+        "words": 10972,
+        "estimated_tokens": 16427
+      },
+      {
+        "doc_id": "doc-208",
+        "path": "1983-04-19_SCOTUS-460-730.txt",
+        "characters": 35062,
+        "words": 5880,
+        "estimated_tokens": 8766
+      },
+      {
+        "doc_id": "doc-209",
+        "path": "1983-06-08_SCOTUS-462-213.txt",
+        "characters": 125344,
+        "words": 20658,
+        "estimated_tokens": 31336
+      },
+      {
+        "doc_id": "doc-210",
+        "path": "1983-06-17_SCOTUS-462-579.txt",
+        "characters": 46961,
+        "words": 7702,
+        "estimated_tokens": 11741
+      },
+      {
+        "doc_id": "doc-211",
+        "path": "1983-06-20_SCOTUS-462-640.txt",
+        "characters": 17283,
+        "words": 2849,
+        "estimated_tokens": 4321
+      },
+      {
+        "doc_id": "doc-212",
+        "path": "1983-06-20_SCOTUS-462-696.txt",
+        "characters": 47787,
+        "words": 7832,
+        "estimated_tokens": 11947
+      },
+      {
+        "doc_id": "doc-213",
+        "path": "1983-07-05_SCOTUS-463-765.txt",
+        "characters": 29889,
+        "words": 4917,
+        "estimated_tokens": 7473
+      },
+      {
+        "doc_id": "doc-214",
+        "path": "1983-07-06_SCOTUS-463-1032.txt",
+        "characters": 62585,
+        "words": 10617,
+        "estimated_tokens": 15647
+      },
+      {
+        "doc_id": "doc-215",
+        "path": "1984-01-11_SCOTUS-464-287.txt",
+        "characters": 39508,
+        "words": 6519,
+        "estimated_tokens": 9877
+      },
+      {
+        "doc_id": "doc-216",
+        "path": "1984-01-17_SCOTUS-464-408.txt",
+        "characters": 11051,
+        "words": 1786,
+        "estimated_tokens": 2763
+      },
+      {
+        "doc_id": "doc-217",
+        "path": "1984-04-02_SCOTUS-466-109.txt",
+        "characters": 55836,
+        "words": 9130,
+        "estimated_tokens": 13959
+      },
+      {
+        "doc_id": "doc-218",
+        "path": "1984-04-17_SCOTUS-466-170.txt",
+        "characters": 35976,
+        "words": 5888,
+        "estimated_tokens": 8994
+      },
+      {
+        "doc_id": "doc-219",
+        "path": "1984-04-17_SCOTUS-466-210.txt",
+        "characters": 55283,
+        "words": 9006,
+        "estimated_tokens": 13821
+      },
+      {
+        "doc_id": "doc-220",
+        "path": "1984-04-23_SCOTUS-466-380.txt",
+        "characters": 9011,
+        "words": 1476,
+        "estimated_tokens": 2253
+      },
+      {
+        "doc_id": "doc-221",
+        "path": "1984-05-14_SCOTUS-466-727.txt",
+        "characters": 21297,
+        "words": 3498,
+        "estimated_tokens": 5325
+      },
+      {
+        "doc_id": "doc-222",
+        "path": "1984-05-15_SCOTUS-466-740.txt",
+        "characters": 39598,
+        "words": 6426,
+        "estimated_tokens": 9900
+      },
+      {
+        "doc_id": "doc-223",
+        "path": "1984-07-03_SCOTUS-468-517.txt",
+        "characters": 59643,
+        "words": 9424,
+        "estimated_tokens": 14911
+      },
+      {
+        "doc_id": "doc-224",
+        "path": "1984-07-03_SCOTUS-468-705.txt",
+        "characters": 51329,
+        "words": 8586,
+        "estimated_tokens": 12833
+      },
+      {
+        "doc_id": "doc-225",
+        "path": "1984-07-05_SCOTUS-468-1032.txt",
+        "characters": 52566,
+        "words": 8440,
+        "estimated_tokens": 13142
+      },
+      {
+        "doc_id": "doc-226",
+        "path": "1984-07-05_SCOTUS-468-796.txt",
+        "characters": 71389,
+        "words": 11710,
+        "estimated_tokens": 17848
+      },
+      {
+        "doc_id": "doc-227",
+        "path": "1984-07-05_SCOTUS-468-897.txt",
+        "characters": 123971,
+        "words": 20182,
+        "estimated_tokens": 30993
+      },
+      {
+        "doc_id": "doc-228",
+        "path": "1984-07-05_SCOTUS-468-981.txt",
+        "characters": 11178,
+        "words": 1837,
+        "estimated_tokens": 2795
+      },
+      {
+        "doc_id": "doc-229",
+        "path": "1984-11-13_SCOTUS-469-1.txt",
+        "characters": 20786,
+        "words": 3429,
+        "estimated_tokens": 5197
+      },
+      {
+        "doc_id": "doc-230",
+        "path": "1984-11-26_SCOTUS-469-17.txt",
+        "characters": 10773,
+        "words": 1763,
+        "estimated_tokens": 2694
+      },
+      {
+        "doc_id": "doc-231",
+        "path": "1985-01-08_SCOTUS-469-221.txt",
+        "characters": 30404,
+        "words": 5021,
+        "estimated_tokens": 7601
+      },
+      {
+        "doc_id": "doc-232",
+        "path": "1985-01-15_SCOTUS-469-325.txt",
+        "characters": 100420,
+        "words": 16231,
+        "estimated_tokens": 25105
+      },
+      {
+        "doc_id": "doc-233",
+        "path": "1985-01-21_SCOTUS-469-478.txt",
+        "characters": 22624,
+        "words": 3786,
+        "estimated_tokens": 5656
+      },
+      {
+        "doc_id": "doc-234",
+        "path": "1985-03-20_SCOTUS-470-675.txt",
+        "characters": 79802,
+        "words": 13177,
+        "estimated_tokens": 19951
+      },
+      {
+        "doc_id": "doc-235",
+        "path": "1985-03-20_SCOTUS-470-753.txt",
+        "characters": 21233,
+        "words": 3399,
+        "estimated_tokens": 5309
+      },
+      {
+        "doc_id": "doc-236",
+        "path": "1985-03-20_SCOTUS-470-811.txt",
+        "characters": 16071,
+        "words": 2631,
+        "estimated_tokens": 4018
+      },
+      {
+        "doc_id": "doc-237",
+        "path": "1985-03-27_SCOTUS-471-1.txt",
+        "characters": 50943,
+        "words": 8464,
+        "estimated_tokens": 12736
+      },
+      {
+        "doc_id": "doc-238",
+        "path": "1985-04-01_SCOTUS-471-146.txt",
+        "characters": 1269,
+        "words": 195,
+        "estimated_tokens": 318
+      },
+      {
+        "doc_id": "doc-239",
+        "path": "1985-05-13_SCOTUS-471-386.txt",
+        "characters": 32416,
+        "words": 5285,
+        "estimated_tokens": 8104
+      },
+      {
+        "doc_id": "doc-240",
+        "path": "1985-06-17_SCOTUS-472-463.txt",
+        "characters": 26904,
+        "words": 4412,
+        "estimated_tokens": 6726
+      },
+      {
+        "doc_id": "doc-241",
+        "path": "1985-07-01_SCOTUS-473-531.txt",
+        "characters": 60149,
+        "words": 9713,
+        "estimated_tokens": 15038
+      },
+      {
+        "doc_id": "doc-242",
+        "path": "1986-02-25_SCOTUS-475-106.txt",
+        "characters": 49427,
+        "words": 8203,
+        "estimated_tokens": 12357
+      },
+      {
+        "doc_id": "doc-243",
+        "path": "1986-05-19_SCOTUS-476-207.txt",
+        "characters": 30643,
+        "words": 5005,
+        "estimated_tokens": 7661
+      },
+      {
+        "doc_id": "doc-244",
+        "path": "1986-05-19_SCOTUS-476-227.txt",
+        "characters": 40524,
+        "words": 6448,
+        "estimated_tokens": 10131
+      },
+      {
+        "doc_id": "doc-245",
+        "path": "1987-01-14_SCOTUS-479-367.txt",
+        "characters": 33501,
+        "words": 5382,
+        "estimated_tokens": 8376
+      },
+      {
+        "doc_id": "doc-246",
+        "path": "1987-02-24_SCOTUS-480-79.txt",
+        "characters": 31250,
+        "words": 5143,
+        "estimated_tokens": 7813
+      },
+      {
+        "doc_id": "doc-247",
+        "path": "1987-03-03_SCOTUS-480-294.txt",
+        "characters": 40630,
+        "words": 6735,
+        "estimated_tokens": 10158
+      },
+      {
+        "doc_id": "doc-248",
+        "path": "1987-03-03_SCOTUS-480-321.txt",
+        "characters": 33937,
+        "words": 5542,
+        "estimated_tokens": 8485
+      },
+      {
+        "doc_id": "doc-249",
+        "path": "1987-03-09_SCOTUS-480-340.txt",
+        "characters": 48823,
+        "words": 7850,
+        "estimated_tokens": 12206
+      },
+      {
+        "doc_id": "doc-250",
+        "path": "1987-03-31_SCOTUS-480-709.txt",
+        "characters": 67314,
+        "words": 10775,
+        "estimated_tokens": 16829
+      },
+      {
+        "doc_id": "doc-251",
+        "path": "1987-06-19_SCOTUS-482-691.txt",
+        "characters": 49789,
+        "words": 7875,
+        "estimated_tokens": 12448
+      },
+      {
+        "doc_id": "doc-252",
+        "path": "1987-06-23_SCOTUS-483-307.txt",
+        "characters": 31083,
+        "words": 5254,
+        "estimated_tokens": 7771
+      },
+      {
+        "doc_id": "doc-253",
+        "path": "1987-06-26_SCOTUS-483-868.txt",
+        "characters": 36424,
+        "words": 5819,
+        "estimated_tokens": 9106
+      },
+      {
+        "doc_id": "doc-254",
+        "path": "1988-05-16_SCOTUS-486-35.txt",
+        "characters": 36078,
+        "words": 5969,
+        "estimated_tokens": 9020
+      },
+      {
+        "doc_id": "doc-255",
+        "path": "1988-06-13_SCOTUS-486-567.txt",
+        "characters": 13472,
+        "words": 2183,
+        "estimated_tokens": 3368
+      },
+      {
+        "doc_id": "doc-256",
+        "path": "1988-06-27_SCOTUS-487-533.txt",
+        "characters": 31123,
+        "words": 5033,
+        "estimated_tokens": 7781
+      },
+      {
+        "doc_id": "doc-257",
+        "path": "1989-01-23_SCOTUS-488-445.txt",
+        "characters": 39210,
+        "words": 6523,
+        "estimated_tokens": 9803
+      },
+      {
+        "doc_id": "doc-258",
+        "path": "1989-03-21_SCOTUS-489-593.txt",
+        "characters": 16736,
+        "words": 2817,
+        "estimated_tokens": 4184
+      },
+      {
+        "doc_id": "doc-259",
+        "path": "1989-03-21_SCOTUS-489-602.txt",
+        "characters": 92193,
+        "words": 14843,
+        "estimated_tokens": 23049
+      },
+      {
+        "doc_id": "doc-260",
+        "path": "1989-03-21_SCOTUS-489-656.txt",
+        "characters": 53849,
+        "words": 8621,
+        "estimated_tokens": 13463
+      },
+      {
+        "doc_id": "doc-261",
+        "path": "1989-04-03_SCOTUS-490-1.txt",
+        "characters": 28747,
+        "words": 4742,
+        "estimated_tokens": 7187
+      },
+      {
+        "doc_id": "doc-262",
+        "path": "1990-01-10_SCOTUS-493-307.txt",
+        "characters": 38692,
+        "words": 6155,
+        "estimated_tokens": 9673
+      },
+      {
+        "doc_id": "doc-263",
+        "path": "1990-02-28_SCOTUS-494-259.txt",
+        "characters": 66295,
+        "words": 10845,
+        "estimated_tokens": 16574
+      },
+      {
+        "doc_id": "doc-264",
+        "path": "1990-02-28_SCOTUS-494-325.txt",
+        "characters": 28340,
+        "words": 4710,
+        "estimated_tokens": 7085
+      },
+      {
+        "doc_id": "doc-265",
+        "path": "1990-03-05_SCOTUS-494-541.txt",
+        "characters": 6779,
+        "words": 1162,
+        "estimated_tokens": 1695
+      },
+      {
+        "doc_id": "doc-266",
+        "path": "1990-04-18_SCOTUS-495-1.txt",
+        "characters": 21375,
+        "words": 3527,
+        "estimated_tokens": 5344
+      },
+      {
+        "doc_id": "doc-267",
+        "path": "1990-04-18_SCOTUS-495-14.txt",
+        "characters": 34092,
+        "words": 5682,
+        "estimated_tokens": 8523
+      },
+      {
+        "doc_id": "doc-268",
+        "path": "1990-04-18_SCOTUS-495-91.txt",
+        "characters": 16790,
+        "words": 2907,
+        "estimated_tokens": 4198
+      },
+      {
+        "doc_id": "doc-269",
+        "path": "1990-04-30_SCOTUS-495-257.txt",
+        "characters": 18923,
+        "words": 3016,
+        "estimated_tokens": 4731
+      },
+      {
+        "doc_id": "doc-270",
+        "path": "1990-06-04_SCOTUS-496-128.txt",
+        "characters": 38308,
+        "words": 6401,
+        "estimated_tokens": 9577
+      },
+      {
+        "doc_id": "doc-271",
+        "path": "1990-06-11_SCOTUS-496-325.txt",
+        "characters": 15631,
+        "words": 2571,
+        "estimated_tokens": 3908
+      },
+      {
+        "doc_id": "doc-272",
+        "path": "1990-06-14_SCOTUS-496-444.txt",
+        "characters": 48248,
+        "words": 7787,
+        "estimated_tokens": 12062
+      },
+      {
+        "doc_id": "doc-273",
+        "path": "1990-06-21_SCOTUS-497-177.txt",
+        "characters": 38106,
+        "words": 6328,
+        "estimated_tokens": 9527
+      },
+      {
+        "doc_id": "doc-274",
+        "path": "1991-04-23_SCOTUS-499-621.txt",
+        "characters": 43749,
+        "words": 7290,
+        "estimated_tokens": 10938
+      },
+      {
+        "doc_id": "doc-275",
+        "path": "1991-05-13_SCOTUS-500-44.txt",
+        "characters": 48332,
+        "words": 7717,
+        "estimated_tokens": 12083
+      },
+      {
+        "doc_id": "doc-276",
+        "path": "1991-05-23_SCOTUS-500-248.txt",
+        "characters": 16643,
+        "words": 2804,
+        "estimated_tokens": 4161
+      },
+      {
+        "doc_id": "doc-277",
+        "path": "1991-05-30_SCOTUS-500-565.txt",
+        "characters": 66685,
+        "words": 11226,
+        "estimated_tokens": 16672
+      },
+      {
+        "doc_id": "doc-278",
+        "path": "1991-06-20_SCOTUS-501-429.txt",
+        "characters": 40270,
+        "words": 6625,
+        "estimated_tokens": 10068
+      },
+      {
+        "doc_id": "doc-279",
+        "path": "1992-12-08_SCOTUS-506-56.txt",
+        "characters": 26751,
+        "words": 4455,
+        "estimated_tokens": 6688
+      },
+      {
+        "doc_id": "doc-280",
+        "path": "1993-05-03_SCOTUS-508-77.txt",
+        "characters": 9000,
+        "words": 1438,
+        "estimated_tokens": 2250
+      },
+      {
+        "doc_id": "doc-281",
+        "path": "1993-06-07_SCOTUS-508-366.txt",
+        "characters": 28537,
+        "words": 4805,
+        "estimated_tokens": 7135
+      },
+      {
+        "doc_id": "doc-282",
+        "path": "1995-03-01_SCOTUS-514-1.txt",
+        "characters": 58779,
+        "words": 9575,
+        "estimated_tokens": 14695
+      },
+      {
+        "doc_id": "doc-283",
+        "path": "1995-05-22_SCOTUS-514-927.txt",
+        "characters": 16624,
+        "words": 2772,
+        "estimated_tokens": 4156
+      },
+      {
+        "doc_id": "doc-284",
+        "path": "1996-05-28_SCOTUS-517-690.txt",
+        "characters": 28367,
+        "words": 4676,
+        "estimated_tokens": 7092
+      },
+      {
+        "doc_id": "doc-285",
+        "path": "1996-06-10_SCOTUS-517-806.txt",
+        "characters": 22929,
+        "words": 3765,
+        "estimated_tokens": 5733
+      },
+      {
+        "doc_id": "doc-286",
+        "path": "1996-07-01_SCOTUS-518-938.txt",
+        "characters": 22717,
+        "words": 3730,
+        "estimated_tokens": 5680
+      },
+      {
+        "doc_id": "doc-287",
+        "path": "1996-11-18_SCOTUS-519-33.txt",
+        "characters": 32412,
+        "words": 5371,
+        "estimated_tokens": 8103
+      },
+      {
+        "doc_id": "doc-288",
+        "path": "1997-02-19_SCOTUS-519-408.txt",
+        "characters": 24530,
+        "words": 4103,
+        "estimated_tokens": 6133
+      },
+      {
+        "doc_id": "doc-289",
+        "path": "1997-04-28_SCOTUS-520-385.txt",
+        "characters": 15080,
+        "words": 2379,
+        "estimated_tokens": 3770
+      },
+      {
+        "doc_id": "doc-290",
+        "path": "1998-03-04_SCOTUS-523-65.txt",
+        "characters": 12625,
+        "words": 2074,
+        "estimated_tokens": 3157
+      },
+      {
+        "doc_id": "doc-291",
+        "path": "1998-06-22_SCOTUS-524-357.txt",
+        "characters": 41799,
+        "words": 6653,
+        "estimated_tokens": 10450
+      },
+      {
+        "doc_id": "doc-292",
+        "path": "1998-12-01_SCOTUS-525-83.txt",
+        "characters": 57804,
+        "words": 9634,
+        "estimated_tokens": 14451
+      },
+      {
+        "doc_id": "doc-293",
+        "path": "1998-12-08_SCOTUS-525-113.txt",
+        "characters": 10809,
+        "words": 1836,
+        "estimated_tokens": 2703
+      },
+      {
+        "doc_id": "doc-294",
+        "path": "1999-04-05_SCOTUS-526-295.txt",
+        "characters": 34570,
+        "words": 5790,
+        "estimated_tokens": 8643
+      },
+      {
+        "doc_id": "doc-295",
+        "path": "1999-05-17_SCOTUS-526-559.txt",
+        "characters": 20962,
+        "words": 3391,
+        "estimated_tokens": 5241
+      },
+      {
+        "doc_id": "doc-296",
+        "path": "1999-05-24_SCOTUS-526-603.txt",
+        "characters": 45826,
+        "words": 7652,
+        "estimated_tokens": 11457
+      },
+      {
+        "doc_id": "doc-297",
+        "path": "1999-05-24_SCOTUS-526-808.txt",
+        "characters": 3181,
+        "words": 507,
+        "estimated_tokens": 796
+      },
+      {
+        "doc_id": "doc-298",
+        "path": "1999-06-21_SCOTUS-527-465.txt",
+        "characters": 6576,
+        "words": 1087,
+        "estimated_tokens": 1644
+      },
+      {
+        "doc_id": "doc-299",
+        "path": "1999-10-18_SCOTUS-528-11.txt",
+        "characters": 7562,
+        "words": 1235,
+        "estimated_tokens": 1891
+      },
+      {
+        "doc_id": "doc-300",
+        "path": "2000-01-12_SCOTUS-528-119.txt",
+        "characters": 28574,
+        "words": 4703,
+        "estimated_tokens": 7144
+      },
+      {
+        "doc_id": "doc-301",
+        "path": "2000-03-28_SCOTUS-529-266.txt",
+        "characters": 17159,
+        "words": 2863,
+        "estimated_tokens": 4290
+      },
+      {
+        "doc_id": "doc-302",
+        "path": "2000-04-17_SCOTUS-529-334.txt",
+        "characters": 15763,
+        "words": 2543,
+        "estimated_tokens": 3941
+      },
+      {
+        "doc_id": "doc-303",
+        "path": "2000-11-28_SCOTUS-531-32.txt",
+        "characters": 43213,
+        "words": 6771,
+        "estimated_tokens": 10804
+      },
+      {
+        "doc_id": "doc-304",
+        "path": "2001-02-20_SCOTUS-531-326.txt",
+        "characters": 22949,
+        "words": 3702,
+        "estimated_tokens": 5738
+      },
+      {
+        "doc_id": "doc-305",
+        "path": "2001-03-21_SCOTUS-532-67.txt",
+        "characters": 51342,
+        "words": 8269,
+        "estimated_tokens": 12836
+      },
+      {
+        "doc_id": "doc-306",
+        "path": "2001-04-24_SCOTUS-532-318.txt",
+        "characters": 90709,
+        "words": 14795,
+        "estimated_tokens": 22678
+      },
+      {
+        "doc_id": "doc-307",
+        "path": "2001-06-11_SCOTUS-533-27.txt",
+        "characters": 39340,
+        "words": 6437,
+        "estimated_tokens": 9835
+      },
+      {
+        "doc_id": "doc-308",
+        "path": "2001-12-10_SCOTUS-534-112.txt",
+        "characters": 16837,
+        "words": 2618,
+        "estimated_tokens": 4210
+      },
+      {
+        "doc_id": "doc-309",
+        "path": "2002-01-15_SCOTUS-534-266.txt",
+        "characters": 21944,
+        "words": 3621,
+        "estimated_tokens": 5486
+      },
+      {
+        "doc_id": "doc-310",
+        "path": "2002-06-17_SCOTUS-536-194.txt",
+        "characters": 40319,
+        "words": 6759,
+        "estimated_tokens": 10080
+      },
+      {
+        "doc_id": "doc-311",
+        "path": "2002-06-24_SCOTUS-536-635.txt",
+        "characters": 8308,
+        "words": 1316,
+        "estimated_tokens": 2077
+      },
+      {
+        "doc_id": "doc-312",
+        "path": "2003-05-05_SCOTUS-538-626.txt",
+        "characters": 16640,
+        "words": 2766,
+        "estimated_tokens": 4160
+      },
+      {
+        "doc_id": "doc-313",
+        "path": "2003-12-02_SCOTUS-540-31.txt",
+        "characters": 23013,
+        "words": 3845,
+        "estimated_tokens": 5754
+      },
+      {
+        "doc_id": "doc-314",
+        "path": "2003-12-15_SCOTUS-540-366.txt",
+        "characters": 15901,
+        "words": 2643,
+        "estimated_tokens": 3976
+      },
+      {
+        "doc_id": "doc-315",
+        "path": "2004-01-13_SCOTUS-540-419.txt",
+        "characters": 21799,
+        "words": 3539,
+        "estimated_tokens": 5450
+      },
+      {
+        "doc_id": "doc-316",
+        "path": "2004-03-30_SCOTUS-541-149.txt",
+        "characters": 13132,
+        "words": 2167,
+        "estimated_tokens": 3283
+      },
+      {
+        "doc_id": "doc-317",
+        "path": "2004-05-24_SCOTUS-541-615.txt",
+        "characters": 33170,
+        "words": 5660,
+        "estimated_tokens": 8293
+      },
+      {
+        "doc_id": "doc-318",
+        "path": "2004-06-21_SCOTUS-542-177.txt",
+        "characters": 44244,
+        "words": 7330,
+        "estimated_tokens": 11061
+      },
+      {
+        "doc_id": "doc-319",
+        "path": "2004-12-13_SCOTUS-543-146.txt",
+        "characters": 19216,
+        "words": 3128,
+        "estimated_tokens": 4804
+      },
+      {
+        "doc_id": "doc-320",
+        "path": "2005-01-24_SCOTUS-543-405.txt",
+        "characters": 36045,
+        "words": 5930,
+        "estimated_tokens": 9012
+      },
+      {
+        "doc_id": "doc-321",
+        "path": "2005-03-22_SCOTUS-544-93.txt",
+        "characters": 34284,
+        "words": 5681,
+        "estimated_tokens": 8571
+      },
+      {
+        "doc_id": "doc-322",
+        "path": "2006-03-21_SCOTUS-547-90.txt",
+        "characters": 20271,
+        "words": 3289,
+        "estimated_tokens": 5068
+      },
+      {
+        "doc_id": "doc-323",
+        "path": "2006-03-22_SCOTUS-547-103.txt",
+        "characters": 80480,
+        "words": 13389,
+        "estimated_tokens": 20120
+      },
+      {
+        "doc_id": "doc-324",
+        "path": "2006-05-22_SCOTUS-547-398.txt",
+        "characters": 18228,
+        "words": 2977,
+        "estimated_tokens": 4557
+      },
+      {
+        "doc_id": "doc-325",
+        "path": "2006-06-15_SCOTUS-547-586.txt",
+        "characters": 92806,
+        "words": 15072,
+        "estimated_tokens": 23202
+      },
+      {
+        "doc_id": "doc-326",
+        "path": "2006-06-19_SCOTUS-547-843.txt",
+        "characters": 35186,
+        "words": 5483,
+        "estimated_tokens": 8797
+      },
+      {
+        "doc_id": "doc-327",
+        "path": "2007-04-30_SCOTUS-550-372.txt",
+        "characters": 39025,
+        "words": 6453,
+        "estimated_tokens": 9757
+      },
+      {
+        "doc_id": "doc-328",
+        "path": "2007-05-21_SCOTUS-550-609.txt",
+        "characters": 16594,
+        "words": 2705,
+        "estimated_tokens": 4149
+      },
+      {
+        "doc_id": "doc-329",
+        "path": "2007-06-18_SCOTUS-551-249.txt",
+        "characters": 23911,
+        "words": 4066,
+        "estimated_tokens": 5978
+      },
+      {
+        "doc_id": "doc-330",
+        "path": "2008-04-23_SCOTUS-553-164.txt",
+        "characters": 25044,
+        "words": 4088,
+        "estimated_tokens": 6261
+      },
+      {
+        "doc_id": "doc-331",
+        "path": "2009-01-14_SCOTUS-555-135.txt",
+        "characters": 41979,
+        "words": 6720,
+        "estimated_tokens": 10495
+      },
+      {
+        "doc_id": "doc-332",
+        "path": "2009-01-26_SCOTUS-555-323.txt",
+        "characters": 16658,
+        "words": 2752,
+        "estimated_tokens": 4165
+      },
+      {
+        "doc_id": "doc-333",
+        "path": "2009-04-21_SCOTUS-556-332.txt",
+        "characters": 56620,
+        "words": 9393,
+        "estimated_tokens": 14155
+      },
+      {
+        "doc_id": "doc-334",
+        "path": "2009-06-25_SCOTUS-557-364.txt",
+        "characters": 64316,
+        "words": 10569,
+        "estimated_tokens": 16079
+      },
+      {
+        "doc_id": "doc-335",
+        "path": "2009-12-07_SCOTUS-558-45.txt",
+        "characters": 14667,
+        "words": 2399,
+        "estimated_tokens": 3667
+      },
+      {
+        "doc_id": "doc-336",
+        "path": "2010-06-17_SCOTUS-560-746.txt",
+        "characters": 37624,
+        "words": 6028,
+        "estimated_tokens": 9406
+      },
+      {
+        "doc_id": "doc-337",
+        "path": "2011-05-16_SCOTUS-563-452.txt",
+        "characters": 40145,
+        "words": 6573,
+        "estimated_tokens": 10037
+      },
+      {
+        "doc_id": "doc-338",
+        "path": "2011-06-16_SCOTUS-564-229.txt",
+        "characters": 53272,
+        "words": 8511,
+        "estimated_tokens": 13318
+      },
+      {
+        "doc_id": "doc-339",
+        "path": "2012-01-23_SCOTUS-565-400.txt",
+        "characters": 51532,
+        "words": 8315,
+        "estimated_tokens": 12883
+      },
+      {
+        "doc_id": "doc-340",
+        "path": "2012-01-23_SCOTUS-565-469.txt",
+        "characters": 15904,
+        "words": 2621,
+        "estimated_tokens": 3976
+      },
+      {
+        "doc_id": "doc-341",
+        "path": "2012-04-02_SCOTUS-566-318.txt",
+        "characters": 74928,
+        "words": 12009,
+        "estimated_tokens": 18732
+      },
+      {
+        "doc_id": "doc-342",
+        "path": "2013-02-19_SCOTUS-568-186.txt",
+        "characters": 50129,
+        "words": 8202,
+        "estimated_tokens": 12533
+      },
+      {
+        "doc_id": "doc-343",
+        "path": "2013-02-19_SCOTUS-568-237.txt",
+        "characters": 19602,
+        "words": 3132,
+        "estimated_tokens": 4901
+      },
+      {
+        "doc_id": "doc-344",
+        "path": "2013-03-26_SCOTUS-569-1.txt",
+        "characters": 46223,
+        "words": 7747,
+        "estimated_tokens": 11556
+      },
+      {
+        "doc_id": "doc-345",
+        "path": "2013-04-17_SCOTUS-569-141.txt",
+        "characters": 76400,
+        "words": 12327,
+        "estimated_tokens": 19100
+      },
+      {
+        "doc_id": "doc-346",
+        "path": "2013-06-03_SCOTUS-569-435.txt",
+        "characters": 85642,
+        "words": 13807,
+        "estimated_tokens": 21411
+      },
+      {
+        "doc_id": "doc-347",
+        "path": "2013-11-04_SCOTUS-571-3.txt",
+        "characters": 14742,
+        "words": 2453,
+        "estimated_tokens": 3686
+      },
+      {
+        "doc_id": "doc-348",
+        "path": "2014-02-25_SCOTUS-571-292.txt",
+        "characters": 42800,
+        "words": 7006,
+        "estimated_tokens": 10700
+      },
+      {
+        "doc_id": "doc-349",
+        "path": "2014-04-22_SCOTUS-572-393.txt",
+        "characters": 38175,
+        "words": 6206,
+        "estimated_tokens": 9544
+      },
+      {
+        "doc_id": "doc-350",
+        "path": "2014-06-25_SCOTUS-573-373.txt",
+        "characters": 60256,
+        "words": 10108,
+        "estimated_tokens": 15064
+      },
+      {
+        "doc_id": "doc-351",
+        "path": "2014-12-15_SCOTUS-574-54.txt",
+        "characters": 44169,
+        "words": 7315,
+        "estimated_tokens": 11043
+      },
+      {
+        "doc_id": "doc-352",
+        "path": "2015-03-30_SCOTUS-575-306.txt",
+        "characters": 8188,
+        "words": 1310,
+        "estimated_tokens": 2047
+      },
+      {
+        "doc_id": "doc-353",
+        "path": "2015-04-21_SCOTUS-575-348.txt",
+        "characters": 45652,
+        "words": 7417,
+        "estimated_tokens": 11413
+      },
+      {
+        "doc_id": "doc-354",
+        "path": "2015-06-22_SCOTUS-576-409.txt",
+        "characters": 65673,
+        "words": 10530,
+        "estimated_tokens": 16419
+      },
+      {
+        "doc_id": "doc-355",
+        "path": "2015-11-09_SCOTUS-577-7.txt",
+        "characters": 36861,
+        "words": 6130,
+        "estimated_tokens": 9216
+      },
+      {
+        "doc_id": "doc-356",
+        "path": "2016-06-20_SCOTUS-579-232.txt",
+        "characters": 51173,
+        "words": 8152,
+        "estimated_tokens": 12794
+      },
+      {
+        "doc_id": "doc-357",
+        "path": "2016-06-23_SCOTUS-579-438.txt",
+        "characters": 102825,
+        "words": 16682,
+        "estimated_tokens": 25707
+      },
+      {
+        "doc_id": "doc-358",
+        "path": "2017-01-09_SCOTUS-DKT-16-67.txt",
+        "characters": 16252,
+        "words": 2751,
+        "estimated_tokens": 4063
+      },
+      {
+        "doc_id": "doc-359",
+        "path": "2017-03-21_SCOTUS-DKT-14-9496.txt",
+        "characters": 42504,
+        "words": 6996,
+        "estimated_tokens": 10626
+      },
+      {
+        "doc_id": "doc-360",
+        "path": "2017-06-26_SCOTUS-DKT-15-118.txt",
+        "characters": 24694,
+        "words": 4060,
+        "estimated_tokens": 6174
+      },
+      {
+        "doc_id": "doc-361",
+        "path": "2018-05-14_SCOTUS-DKT-16-1371.txt",
+        "characters": 30220,
+        "words": 5138,
+        "estimated_tokens": 7555
+      },
+      {
+        "doc_id": "doc-362",
+        "path": "2018-05-14_SCOTUS-DKT-17-43.txt",
+        "characters": 20449,
+        "words": 3150,
+        "estimated_tokens": 5113
+      },
+      {
+        "doc_id": "doc-363",
+        "path": "2018-05-29_SCOTUS-DKT-16-1027.txt",
+        "characters": 45229,
+        "words": 7583,
+        "estimated_tokens": 11308
+      },
+      {
+        "doc_id": "doc-364",
+        "path": "2018-06-22_SCOTUS-DKT-16-402.txt",
+        "characters": 204053,
+        "words": 33248,
+        "estimated_tokens": 51014
+      },
+      {
+        "doc_id": "doc-365",
+        "path": "2019-06-27_SCOTUS-DKT-18-6210.txt",
+        "characters": 63356,
+        "words": 10470,
+        "estimated_tokens": 15839
+      },
+      {
+        "doc_id": "doc-366",
+        "path": "2020-04-06_SCOTUS-DKT-18-556.txt",
+        "characters": 39082,
+        "words": 6360,
+        "estimated_tokens": 9771
+      },
+      {
+        "doc_id": "doc-367",
+        "path": "2021-03-25_SCOTUS-DKT-19-292.txt",
+        "characters": 80268,
+        "words": 13706,
+        "estimated_tokens": 20067
+      },
+      {
+        "doc_id": "doc-368",
+        "path": "2021-05-17_SCOTUS-DKT-20-157.txt",
+        "characters": 23832,
+        "words": 3931,
+        "estimated_tokens": 5958
+      },
+      {
+        "doc_id": "doc-369",
+        "path": "2021-06-23_SCOTUS-DKT-20-18.txt",
+        "characters": 75663,
+        "words": 12757,
+        "estimated_tokens": 18916
+      },
+      {
+        "doc_id": "doc-370",
+        "path": "2025-05-15_SCOTUS-DKT-23-1239.txt",
+        "characters": 27994,
+        "words": 4751,
+        "estimated_tokens": 6999
+      },
+      {
+        "doc_id": "doc-371",
+        "path": "2026-01-14_SCOTUS-607-107.txt",
+        "characters": 33196,
+        "words": 5541,
+        "estimated_tokens": 8299
+      },
+      {
+        "doc_id": "doc-372",
+        "path": "2026-04-20_SCOTUS-608-22.txt",
+        "characters": 18136,
+        "words": 3018,
+        "estimated_tokens": 4534
+      },
+      {
+        "doc_id": "doc-373",
+        "path": "2026-06-29_SCOTUS-DKT-25-112.txt",
+        "characters": 112664,
+        "words": 18504,
+        "estimated_tokens": 28166
+      }
+    ]
+  },
+  "analysis": {
+    "contradictions": [
+      {
+        "claim_a": {
+          "claim": "The Fourteenth Amendment does not require state courts to exclude evidence obtained by an unreasonable search and seizure.",
+          "doc_id": "doc-020",
+          "quote": "the Fourteenth Amendment does not forbid the admission of evidence obtained by an unreasonable search and seizure",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "Evidence obtained in violation of the Fourth Amendment is inadmissible in state courts.",
+          "doc_id": "doc-053",
+          "quote": "all evidence obtained by searches and seizures in violation of the Constitution",
+          "verified": true
+        },
+        "topic": "Whether evidence obtained by an unreasonable search must be excluded in state court",
+        "why_it_matters": "Wolf was the governing rule from 1949 until Mapp overruled it in 1961; Mapp's holding is the pivot on which the archive's later state-court Fourth Amendment cases turn.",
+        "verified": true
+      },
+      {
+        "claim_a": {
+          "claim": "Officers must secure a warrant whenever it is reasonably practicable to do so.",
+          "doc_id": "doc-016",
+          "quote": "It is a cardinal rule that, in seizing goods and articles, law enforcement agents must secure and use search warrants wherever reasonably practicable.",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "The reasonableness of a search, not the practicability of a warrant, controls its legality.",
+          "doc_id": "doc-023",
+          "quote": "The relevant test is not whether it is reasonable to procure a search warrant, but whether the search was reasonable.",
+          "verified": true
+        },
+        "topic": "Whether officers must obtain a search warrant whenever reasonably practicable",
+        "why_it_matters": "Rabinowitz (1950) overruled Trupiano (1948), and Chimel (1969) restored much of the Trupiano approach, so the answer to this question changed several times in two decades.",
+        "verified": true
+      },
+      {
+        "claim_a": {
+          "claim": "Tapping telephone wires outside a house is neither a search nor a seizure.",
+          "doc_id": "doc-010",
+          "quote": "There was no searching. There was no seizure. The evidence was secured by the use of the sense of hearing and that only.",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "Electronic listening to and recording of private words is a search and seizure.",
+          "doc_id": "doc-086",
+          "quote": "we have since departed from the narrow view on which that decision rested",
+          "verified": true
+        },
+        "topic": "Whether electronic surveillance is a Fourth Amendment search",
+        "why_it_matters": "Olmstead's trespass-based view survived until Katz in 1967, and its echoes persist in Goldman, On Lee and White, so this is a forty-year argument inside the archive.",
+        "verified": true
+      },
+      {
+        "claim_a": {
+          "claim": "The government may not seize private papers solely to use them as evidence of crime.",
+          "doc_id": "doc-005",
+          "quote": "solely for the purpose of making search to secure evidence to be used against him in a criminal or penal proceeding",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "The distinction between 'mere evidence' and instrumentalities no longer limits the Fourth Amendment.",
+          "doc_id": "doc-080",
+          "quote": "We today reject the distinction as based on premises no longer accepted as rules governing the application of the Fourth Amendment.",
+          "verified": false
+        },
+        "topic": "Whether the Government may seize merely evidentiary material",
+        "why_it_matters": "Gouled had tied the seizure of private papers to compelled self-incrimination; Hayden severed the Fourth Amendment from the Fifth and made evidence seizable like any other thing.",
+        "verified": false
+      },
+      {
+        "claim_a": {
+          "claim": "An officer may search the passenger compartment of an automobile as an incident of the occupant's arrest.",
+          "doc_id": "doc-202",
+          "quote": "he may, as a contemporaneous incident of that arrest, search the passenger compartment of that automobile",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "No vehicle search incident to arrest is allowed once the arrestee is secured and cannot reach the interior.",
+          "doc_id": "doc-333",
+          "quote": "Belton does not authorize a vehicle search incident to a recent occupant's arrest after the arrestee has been secured",
+          "verified": false
+        },
+        "topic": "Whether police may search an automobile incident to arrest after the arrestee is secured",
+        "why_it_matters": "Gant (2009) effectively overruled Belton (1981) for the common case, while Davis (2011) and the dissents in Gant show how unsettled the reliance interests remained.",
+        "verified": false
+      },
+      {
+        "claim_a": {
+          "claim": "A warrant is required to search personal luggage taken from an automobile.",
+          "doc_id": "doc-185",
+          "quote": "the warrant requirement of the Fourth Amendment applies to personal luggage taken from an automobile",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "Probable cause to search a vehicle reaches every part of it and its contents that may hide the object of the search.",
+          "doc_id": "doc-204",
+          "quote": "it justifies the search of every part of the vehicle and its contents that may conceal the object of the search",
+          "verified": true
+        },
+        "topic": "Whether closed luggage found in a lawfully searched car may be opened without a warrant",
+        "why_it_matters": "Sanders (1979) rested on Chadwick's privacy premise; Ross (1982) confined it to container-specific probable cause and effectively discarded the reasoning of Robbins, leaving lower courts without a clear rule.",
+        "verified": true
+      },
+      {
+        "claim_a": {
+          "claim": "Possession of the seized evidence is enough to give a defendant charged with a possessory offense standing to suppress.",
+          "doc_id": "doc-043",
+          "quote": "The possession on the basis of which petitioner is to be and was convicted suffices to give him standing",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "The automatic standing rule for possessory offenses is abolished.",
+          "doc_id": "doc-193",
+          "quote": "The automatic standing rule of Jones v. United States, supra, is therefore overruled.",
+          "verified": false
+        },
+        "topic": "Whether a defendant charged with a possessory offense automatically has standing",
+        "why_it_matters": "Rakas (1978) had already replaced legitimate presence with expectation of privacy, and Salvucci (1980) removed the last exception for possession charges.",
+        "verified": false
+      },
+      {
+        "claim_a": {
+          "claim": "A homeowner's refusal to admit a health inspector without a warrant does not deprive him of due process when the inspection is carefully circumscribed.",
+          "doc_id": "doc-039",
+          "quote": "we cannot say that the carefully circumscribed demand which Maryland here makes on appellant's freedom has deprived him of due process of law",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "Warrantless administrative inspections of a home are unconstitutional.",
+          "doc_id": "doc-081",
+          "quote": "Having concluded that Frank v. State of Maryland, to the extent that it sanctioned such warrantless inspections, must be overruled",
+          "verified": true
+        },
+        "topic": "Whether a warrant is required before a municipal health inspector may enter a home",
+        "why_it_matters": "Frank (1959) was decided by a single vote and was overruled eight years later in Camara; later cases (Colonnade, Biswell, Dewey, Burger) then rebuilt a warrantless-inspection exception for closely regulated industries.",
+        "verified": true
+      },
+      {
+        "claim_a": {
+          "claim": "An informant's tip must satisfy independent requirements about his basis of knowledge and his veracity.",
+          "doc_id": "doc-063",
+          "quote": "the magistrate must be informed of some of the underlying circumstances from which the informant concluded",
+          "verified": true
+        },
+        "claim_b": {
+          "claim": "The two-pronged Aguilar-Spinelli test is abandoned in favor of a totality-of-the-circumstances inquiry.",
+          "doc_id": "doc-209",
+          "quote": "we conclude that it is wiser to abandon the 'two-pronged test' established by our decisions in Aguilar and Spinelli",
+          "verified": false
+        },
+        "topic": "Whether an informant's tip must satisfy two independent tests",
+        "why_it_matters": "Gates replaced the Aguilar-Spinelli framework with a totality test, and later cases in the archive (Ventresca, Upton, Harris) apply the more permissive rule.",
+        "verified": false
+      }
+    ],
+    "entities": [
+      {
+        "doc_id": "doc-002",
+        "name": "James Otis",
+        "quote": "James Otis pronounced 'the worst instrument of arbitrary power'",
+        "relationships": [
+          {
+            "relation": "denounced",
+            "target": "writs of assistance"
+          },
+          {
+            "relation": "inspired",
+            "target": "Fourth Amendment"
+          }
+        ],
+        "type": "person",
+        "verified": false
+      },
+      {
+        "doc_id": "doc-002",
+        "name": "Lord Camden",
+        "quote": "Lord CAMDEN pronounced the judgment of the court in Michaelmas term, 1765",
+        "relationships": [
+          {
+            "relation": "authored",
+            "target": "Entick v. Carrington"
+          },
+          {
+            "relation": "shaped",
+            "target": "Fourth Amendment"
+          }
+        ],
+        "type": "person",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-003",
+        "name": "Mr. Justice Bradley",
+        "quote": "Mr. Justice Bradley, speaking for the court in Boyd v. United States",
+        "relationships": [
+          {
+            "relation": "authored",
+            "target": "Boyd v. United States"
+          },
+          {
+            "relation": "linked",
+            "target": "Fourth and Fifth Amendments"
+          }
+        ],
+        "type": "person",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-020",
+        "name": "Mr. Justice Frankfurter",
+        "quote": "Mr. Justice FRANKFURTER delivered the opinion of the Court.",
+        "relationships": [
+          {
+            "relation": "authored",
+            "target": "Wolf v. Colorado"
+          },
+          {
+            "relation": "authored",
+            "target": "Frank v. Maryland"
+          }
+        ],
+        "type": "person",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-053",
+        "name": "Mr. Justice Clark",
+        "quote": "Mr. Justice CLARK delivered the opinion of the Court.",
+        "relationships": [
+          {
+            "relation": "authored",
+            "target": "Mapp v. Ohio"
+          },
+          {
+            "relation": "authored",
+            "target": "Ker v. California"
+          }
+        ],
+        "type": "person",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-094",
+        "name": "Chief Justice Warren",
+        "quote": "Mr. Chief Justice WARREN delivered the opinion of the Court.",
+        "relationships": [
+          {
+            "relation": "authored",
+            "target": "Terry v. Ohio"
+          },
+          {
+            "relation": "articulated",
+            "target": "stop and frisk"
+          }
+        ],
+        "type": "person",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-086",
+        "name": "Mr. Justice Stewart",
+        "quote": "MR. JUSTICE STEWART delivered the opinion of the Court.",
+        "relationships": [
+          {
+            "relation": "authored",
+            "target": "Katz v. United States"
+          },
+          {
+            "relation": "authored",
+            "target": "New York v. Belton"
+          },
+          {
+            "relation": "authored",
+            "target": "Coolidge v. New Hampshire"
+          }
+        ],
+        "type": "person",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-175",
+        "name": "Mr. Justice Rehnquist",
+        "quote": "Mr. Justice REHNQUIST delivered the opinion of the Court.",
+        "relationships": [
+          {
+            "relation": "authored",
+            "target": "Rakas v. Illinois"
+          },
+          {
+            "relation": "authored",
+            "target": "United States v. Robinson"
+          }
+        ],
+        "type": "person",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-363",
+        "name": "Justice Sotomayor",
+        "quote": "Justice Sotomayor delivered the opinion of the Court.",
+        "relationships": [
+          {
+            "relation": "authored",
+            "target": "Collins v. Virginia"
+          },
+          {
+            "relation": "joined dissent in",
+            "target": "Florence v. Board of Chosen Freeholders"
+          }
+        ],
+        "type": "person",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-054",
+        "name": "The Stationers' Company",
+        "quote": "The Stationers' Company was incorporated in 1557 to help implement that system",
+        "relationships": [
+          {
+            "relation": "enforced",
+            "target": "Tudor licensing system"
+          },
+          {
+            "relation": "cooperated with",
+            "target": "Star Chamber"
+          }
+        ],
+        "type": "organization",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-160",
+        "name": "United States Border Patrol",
+        "quote": "The Border Patrol conducts three kinds of inland traffic-checking operations",
+        "relationships": [
+          {
+            "relation": "operates",
+            "target": "permanent checkpoints"
+          },
+          {
+            "relation": "operates",
+            "target": "roving patrols"
+          }
+        ],
+        "type": "organization",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-041",
+        "name": "Federal Bureau of Investigation",
+        "quote": "two FBI agents were in the neighborhood investigating it",
+        "relationships": [
+          {
+            "relation": "investigated",
+            "target": "theft from an interstate shipment"
+          },
+          {
+            "relation": "cooperated with",
+            "target": "Chicago police"
+          }
+        ],
+        "type": "organization",
+        "verified": true
+      }
+    ],
+    "overlooked_facts": [
+      {
+        "doc_id": "doc-020",
+        "fact": "Wolf's appendix tallied how many States accepted or rejected the Weeks exclusionary rule.",
+        "quote": "As of today 30 States reject the Weeks doctrine, 17 States are in agreement with it.",
+        "why_it_matters": "The tally became the empirical premise that Mapp later revisited when it noted that more than half of the States had since adopted some form of the Weeks rule.",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-053",
+        "fact": "The two Nardone-style and Fourth Amendment positions were codified in a State statute, and Mapp took note of the number of States that had since adopted the federal rule.",
+        "quote": "more than half of those since passing upon it, by their own legislative or judicial decision, have wholly or partly adopted or adhered to the Weeks rule",
+        "why_it_matters": "It shows that the overruling of Wolf rested in part on a changed count of state practice, not only on principle.",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-086",
+        "fact": "The two-part privacy test that now dominates the case law was stated in a concurrence, not in the Court's opinion.",
+        "quote": "The question, however, is what protection it affords to those people.",
+        "why_it_matters": "The majority opinion rested on the slogan that the Amendment protects people, not places, while the concurrence supplied the expectation-of-privacy framework later treated as the rule.",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-010",
+        "fact": "The wiretaps in Olmstead were installed outside the defendants' premises.",
+        "quote": "The taps from house lines were made in the streets near the houses.",
+        "why_it_matters": "The absence of a physical intrusion was central to Olmstead's result and was later abandoned in Katz, which held that penetration of the booth had no constitutional significance.",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-202",
+        "fact": "The Belton search took place while four arrestees stood unsecured along the highway.",
+        "quote": "split them up into four separate areas of the Thruway",
+        "why_it_matters": "Gant later distinguished Belton precisely because the officer-safety premise of that case, four unsecured arrestees and one officer, is absent from ordinary roadside stops.",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-039",
+        "fact": "The health inspector in Frank had no authority to force entry.",
+        "quote": "the inspector has no power to force entry and did not attempt it",
+        "why_it_matters": "That observation survived Camara's overruling of Frank and was relied on in Colonnade when the Court held that a fine-for-refusal statute does not authorize forcible warrantless entries.",
+        "verified": true
+      },
+      {
+        "doc_id": "doc-094",
+        "fact": "Terry expressly reserved the limits of protective searches beyond the suspect's person.",
+        "quote": "We need not develop at length in this case, however, the limitations which the Fourth Amendment places upon a protective search and seizure for weapons.",
+        "why_it_matters": "The reservation became the foundation for later extensions of Terry to vehicle interiors (Michigan v. Long) and to protective sweeps of homes (Maryland v. Buie).",
+        "verified": false
+      },
+      {
+        "doc_id": "doc-350",
+        "fact": "The Court's cell-phone rule does not reach files accessed remotely from the cloud.",
+        "quote": "The United States concedes that the search incident to arrest exception may not be stretched to cover a search of files accessed remotely",
+        "why_it_matters": "It marks the boundary of Riley's protection and leaves open how the Fourth Amendment applies when data is displayed from a remote server rather than stored on the device.",
+        "verified": false
+      },
+      {
+        "doc_id": "doc-124",
+        "fact": "The 'inadvertence' limit on plain-view seizures came from a plurality opinion.",
+        "quote": "the discovery of evidence in plain view must be inadvertent",
+        "why_it_matters": "Lower courts treated the plurality's formulation as binding for two decades before Horton (1990) held that inadvertence is not a necessary condition for a plain-view seizure.",
+        "verified": true
+      }
+    ],
+    "summary": "An archive of roughly 373 Supreme Court opinions on the Fourth Amendment, running from Ex parte Jackson (1877) to Chatrie (2026), that traces the doctrine from property-based trespass analysis through Katz's reasonable-expectation-of-privacy test to the digital-surveillance cases. Recurring themes are the exclusionary remedy and its steady retreat, the incorporation of the Fourth Amendment against the States, the automobile and container exceptions, consent, checkpoints, stop-and-frisk, and the shifting line between privacy and the needs of law enforcement. The documents also record repeated reversals of prior holdings, often within a few years of the decisions they overturn.",
+    "timeline": [
+      {
+        "date": "1877",
+        "doc_id": "doc-001",
+        "event": "Ex parte Jackson holds that sealed first-class mail is protected against inspection.",
+        "quote": "Letters and sealed packages of this kind in the mail are as fully guarded from examination and inspection",
+        "verified": true
+      },
+      {
+        "date": "1886-02-01",
+        "doc_id": "doc-002",
+        "event": "Boyd condemns compulsory production of private papers as within the Fourth Amendment.",
+        "quote": "a compulsory production of a man's private papers to establish a criminal charge against him",
+        "verified": true
+      },
+      {
+        "date": "1914-02-24",
+        "doc_id": "doc-003",
+        "event": "Weeks establishes the federal exclusionary rule.",
+        "quote": "If letters and private documents can thus be seized and held and used in evidence against a citizen accused of an offense",
+        "verified": true
+      },
+      {
+        "date": "1920-01-26",
+        "doc_id": "doc-004",
+        "event": "Silverthorne bars the Government from using knowledge gained by its own wrong.",
+        "quote": "the knowledge gained by the Government's own wrong cannot be used by it in the way proposed",
+        "verified": true
+      },
+      {
+        "date": "1921-02-28",
+        "doc_id": "doc-005",
+        "event": "Gouled reads the amendments liberally against encroachments on private papers.",
+        "quote": "It has been repeatedly decided that these amendments should receive a liberal construction",
+        "verified": true
+      },
+      {
+        "date": "1924-05-05",
+        "doc_id": "doc-006",
+        "event": "Hester holds that open fields fall outside the Fourth Amendment.",
+        "quote": "the special protection accorded by the Fourth Amendment to the people in their 'persons, houses, papers and effects,' is not extended to the open fields",
+        "verified": true
+      },
+      {
+        "date": "1925-03-02",
+        "doc_id": "doc-007",
+        "event": "Carroll recognizes the warrantless search of moving vehicles on probable cause.",
+        "quote": "contraband goods concealed and illegally transported in an automobile or other vehicle may be searched for without a warrant",
+        "verified": true
+      },
+      {
+        "date": "1925-10-12",
+        "doc_id": "doc-008",
+        "event": "Agnello declares warrantless searches of dwellings abhorrent to our laws.",
+        "quote": "The search of a private dwelling without a warrant is in itself unreasonable and abhorrent to our laws.",
+        "verified": true
+      },
+      {
+        "date": "1928-06-04",
+        "doc_id": "doc-010",
+        "event": "Olmstead refuses to treat wiretapping as a Fourth Amendment search.",
+        "quote": "The intervening wires are not part of his house or office any more than are the highways along which they are stretched.",
+        "verified": false
+      },
+      {
+        "date": "1937-12-20",
+        "doc_id": "doc-011",
+        "event": "Nardone holds that Section 605 forbids testimony recounting intercepted calls.",
+        "quote": "the plain words of section 605 forbid anyone, unless authorized by the sender, to intercept a telephone message",
+        "verified": true
+      },
+      {
+        "date": "1947-05-05",
+        "doc_id": "doc-013",
+        "event": "Harris reaffirms search incident to arrest and upholds a search of a four-room apartment.",
+        "quote": "Search and seizure incident to lawful arrest is a practice of ancient origin",
+        "verified": true
+      },
+      {
+        "date": "1948-02-02",
+        "doc_id": "doc-015",
+        "event": "Johnson insists that a magistrate, not a policeman, judge the need to search.",
+        "quote": "No suspect was fleeing or likely to take flight. The search was of permanent premises, not of a movable vehicle.",
+        "verified": true
+      },
+      {
+        "date": "1949-06-27",
+        "doc_id": "doc-019",
+        "event": "Brinegar defines probable cause as a reasonable ground for belief of guilt.",
+        "quote": "The substance of all the definitions is a reasonable ground for belief of guilt.",
+        "verified": false
+      },
+      {
+        "date": "1949-06-27",
+        "doc_id": "doc-020",
+        "event": "Wolf declines to extend the Weeks exclusionary rule to the States.",
+        "quote": "it is not for this Court to condemn as falling below the minimal standards assured by the Due Process Clause",
+        "verified": true
+      },
+      {
+        "date": "1950-02-20",
+        "doc_id": "doc-023",
+        "event": "Rabinowitz upholds a broad search of a business office incident to a lawful arrest.",
+        "quote": "Where one had been placed in the custody of the law by valid action of officers, it was not unreasonable to search him.",
+        "verified": true
+      },
+      {
+        "date": "1954-02-08",
+        "doc_id": "doc-028",
+        "event": "Irvine admits unlawfully seized evidence in a state prosecution.",
+        "quote": "there was no interference with the communications system, there was no interception of any message",
+        "verified": true
+      },
+      {
+        "date": "1957-05-13",
+        "doc_id": "doc-030",
+        "event": "Kremen condemns the seizure of an entire house's contents.",
+        "quote": "an exhaustive search of the cabin and a seizure of its entire contents were made shortly after the arrests",
+        "verified": true
+      },
+      {
+        "date": "1960-06-27",
+        "doc_id": "doc-044",
+        "event": "Elkins abandons the silver platter doctrine for federal prosecutions.",
+        "quote": "The very essence of a healthy federalism depends upon the avoidance of needless conflict between state and federal courts.",
+        "verified": true
+      },
+      {
+        "date": "1961-06-19",
+        "doc_id": "doc-053",
+        "event": "Mapp applies the exclusionary rule to the States.",
+        "quote": "On May 23, 1957, three Cleveland police officers arrived at appellant's residence",
+        "verified": true
+      },
+      {
+        "date": "1969-06-23",
+        "doc_id": "doc-108",
+        "event": "Chimel limits searches incident to arrest to the arrestee's reaching distance.",
+        "quote": "There is no comparable justification, however, for routinely searching any room other than that in which an arrest occurs",
+        "verified": true
+      },
+      {
+        "date": "1982-06-01",
+        "doc_id": "doc-204",
+        "event": "Ross allows a vehicle search to extend to every container that may conceal the object of the search.",
+        "quote": "probable cause to believe that undocumented aliens are being transported in a van will not justify a warrantless search of a suitcase",
+        "verified": true
+      },
+      {
+        "date": "1984-07-05",
+        "doc_id": "doc-227",
+        "event": "Leon creates the good-faith exception to the exclusionary rule.",
+        "quote": "Judges and magistrates are not adjuncts to the law enforcement team",
+        "verified": true
+      },
+      {
+        "date": "1995-05-22",
+        "doc_id": "doc-283",
+        "event": "Wilson holds that the knock-and-announce rule is part of Fourth Amendment reasonableness.",
+        "quote": "this common-law 'knock and announce' principle forms a part of the reasonableness inquiry under the Fourth Amendment",
+        "verified": false
+      },
+      {
+        "date": "2001-06-11",
+        "doc_id": "doc-307",
+        "event": "Kyllo treats thermal imaging of a home as a search.",
+        "quote": "In the home, our cases show, all details are intimate details, because the entire area is held safe from prying government eyes.",
+        "verified": true
+      },
+      {
+        "date": "2014-06-25",
+        "doc_id": "doc-350",
+        "event": "Riley requires a warrant before searching cell-phone data incident to arrest.",
+        "quote": "a warrant is generally required before such a search, even when a cell phone is seized incident to arrest",
+        "verified": true
+      }
+    ],
+    "_meta": {
+      "engine": "SubQ Savant (subq-savant-1.4) via https://api.subq.ai/v1/chat/completions",
+      "mode": "live",
+      "requests": 1,
+      "reasoning_effort": "high",
+      "max_tokens": null,
+      "prompt_tokens": 2911034,
+      "completion_tokens": 42448,
+      "estimated_cost_usd": 0.312327
+    },
+    "verification": {
+      "method": "deterministic verbatim quote check (whitespace-normalized, case-sensitive) against the cited source document",
+      "items_total": 55,
+      "items_verified": 45,
+      "items_flagged": 10,
+      "quotes_checked": 64,
+      "quotes_verified": 54,
+      "quote_verification_rate": 0.8438
+    }
+  },
+  "hero": {
+    "claim_a": {
+      "claim": "The Fourteenth Amendment does not require state courts to exclude evidence obtained by an unreasonable search and seizure.",
+      "doc_id": "doc-020",
+      "quote": "the Fourteenth Amendment does not forbid the admission of evidence obtained by an unreasonable search and seizure",
+      "verified": true
+    },
+    "claim_b": {
+      "claim": "Evidence obtained in violation of the Fourth Amendment is inadmissible in state courts.",
+      "doc_id": "doc-053",
+      "quote": "all evidence obtained by searches and seizures in violation of the Constitution",
+      "verified": true
+    },
+    "topic": "Whether evidence obtained by an unreasonable search must be excluded in state court",
+    "why_it_matters": "Wolf was the governing rule from 1949 until Mapp overruled it in 1961; Mapp's holding is the pivot on which the archive's later state-court Fourth Amendment cases turn.",
+    "verified": true
+  },
+  "ablation": {
+    "method": "Same model (subq-savant-1.4), same system prompt, same deterministic verbatim verifier. Only the visible context differs: entire archive vs top TF-IDF-retrieved chunks within a 64,000-token budget.",
+    "budget_tokens": 64000,
+    "chunks_total": 2528,
+    "chunks_retrieved": 45,
+    "retrieved_doc_ids": [
+      "doc-023",
+      "doc-028",
+      "doc-035",
+      "doc-042",
+      "doc-053",
+      "doc-057",
+      "doc-059",
+      "doc-063",
+      "doc-065",
+      "doc-077",
+      "doc-108",
+      "doc-114",
+      "doc-123",
+      "doc-124",
+      "doc-136",
+      "doc-137",
+      "doc-155",
+      "doc-172",
+      "doc-182",
+      "doc-186",
+      "doc-188",
+      "doc-189",
+      "doc-198",
+      "doc-200",
+      "doc-203",
+      "doc-207",
+      "doc-208",
+      "doc-227",
+      "doc-254",
+      "doc-264",
+      "doc-273",
+      "doc-277",
+      "doc-279",
+      "doc-282",
+      "doc-330"
+    ],
+    "archive_est_tokens": 3205604,
+    "rag_est_tokens": 63090,
+    "rag_archive_coverage_percent": 1.97,
+    "comparison": {
+      "full": {
+        "contradictions": {
+          "total": 9,
+          "verified": 5
+        },
+        "timeline": {
+          "total": 25,
+          "verified": 22
+        },
+        "entities": {
+          "total": 12,
+          "verified": 11
+        },
+        "overlooked_facts": {
+          "total": 9,
+          "verified": 7
+        },
+        "verified_total": 45
+      },
+      "rag": {
+        "contradictions": {
+          "total": 4,
+          "verified": 4
+        },
+        "timeline": {
+          "total": 24,
+          "verified": 22
+        },
+        "entities": {
+          "total": 12,
+          "verified": 12
+        },
+        "overlooked_facts": {
+          "total": 10,
+          "verified": 8
+        },
+        "verified_total": 46
+      },
+      "verified_contradiction_topics_full": [
+        "whether a warrant is required before a municipal health inspector may enter a home",
+        "whether closed luggage found in a lawfully searched car may be opened without a warrant",
+        "whether electronic surveillance is a fourth amendment search",
+        "whether evidence obtained by an unreasonable search must be excluded in state court",
+        "whether officers must obtain a search warrant whenever reasonably practicable"
+      ],
+      "verified_contradiction_topics_rag": [
+        "whether a container in a car requires a separate warrant",
+        "whether an arrest warrant can justify entering a third party's home without exigency",
+        "whether the exclusionary rule is constitutionally required",
+        "whether wolf v. colorado should remain governing law"
+      ],
+      "contradictions_missed_by_rag": [
+        "whether a warrant is required before a municipal health inspector may enter a home",
+        "whether closed luggage found in a lawfully searched car may be opened without a warrant",
+        "whether electronic surveillance is a fourth amendment search",
+        "whether evidence obtained by an unreasonable search must be excluded in state court",
+        "whether officers must obtain a search warrant whenever reasonably practicable"
+      ],
+      "contradiction_recall_rag_vs_full": 0.0
+    },
+    "rag_analysis": {
+      "summary": "These excerpts trace Fourth Amendment doctrine through Supreme Court opinions from the 1950s to 2008, centered on when warrants are required and when exclusion follows. Recurring fault lines are Wolf and the incorporation of the exclusionary rule, search incident to arrest, home entry, consent, and the automobile/container exception. The archive also preserves dissents and historical asides that show how unsettled these rules have been.",
+      "contradictions": [
+        {
+          "topic": "Whether Wolf v. Colorado should remain governing law",
+          "claim_a": {
+            "doc_id": "doc-028",
+            "claim": "Wolf remains the law for state search-and-seizure cases.",
+            "quote": "We adhere to Wolf as stating the law of search-and-seizure cases and decline to introduce vague and subjective distinctions.",
+            "verified": true
+          },
+          "claim_b": {
+            "doc_id": "doc-053",
+            "claim": "Wolf was not reasoned or principled.",
+            "quote": "But with all respect it was not the voice of reason or principle.",
+            "verified": true
+          },
+          "why_it_matters": "The disagreement goes to whether Mapp should overrule Wolf and apply the exclusionary rule to the states.",
+          "verified": true
+        },
+        {
+          "topic": "Whether the exclusionary rule is constitutionally required",
+          "claim_a": {
+            "doc_id": "doc-053",
+            "claim": "Using illegally seized evidence would make the Fourth Amendment right worthless.",
+            "quote": "if evidence seized in violation of the Fourth Amendment can be used against an accused",
+            "verified": true
+          },
+          "claim_b": {
+            "doc_id": "doc-227",
+            "claim": "The exclusionary rule is a prudential remedy, not a constitutional command.",
+            "quote": "the exclusionary rule is not a constitutionally compelled corollary of the Fourth Amendment itself",
+            "verified": true
+          },
+          "why_it_matters": "This controls whether good-faith exceptions can limit suppression.",
+          "verified": true
+        },
+        {
+          "topic": "Whether a container in a car requires a separate warrant",
+          "claim_a": {
+            "doc_id": "doc-208",
+            "claim": "Closed containers require warrants before being opened.",
+            "quote": "a closed container may not be opened without a warrant",
+            "verified": true
+          },
+          "claim_b": {
+            "doc_id": "doc-277",
+            "claim": "No separate warrant is needed for a container inside a car.",
+            "quote": "we now hold that the Fourth Amendment does not compel separate treatment for an automobile search that extends only to a container within the vehicle.",
+            "verified": true
+          },
+          "why_it_matters": "The later case overruled the container rule and changed how far the automobile exception reaches.",
+          "verified": true
+        },
+        {
+          "topic": "Whether an arrest warrant can justify entering a third party's home without exigency",
+          "claim_a": {
+            "doc_id": "doc-189",
+            "claim": "Warrantless home arrest entries are reasonable.",
+            "quote": "I cannot join the Court in declaring unreasonable a practice which has been thought entirely reasonable by so many for so long.",
+            "verified": true
+          },
+          "claim_b": {
+            "doc_id": "doc-198",
+            "claim": "Warrantless home searches require consent or exigency.",
+            "quote": "warrantless searches of a home are impermissible absent consent or exigent circumstances",
+            "verified": true
+          },
+          "why_it_matters": "The conflict concerns whether an arrest warrant alone protects the privacy of a third party's dwelling.",
+          "verified": true
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1914",
+          "event": "Weeks v. United States decided",
+          "doc_id": "doc-227",
+          "quote": "Weeks v. United States, 232 U.S. 383 , 34 S.Ct. 341, 58 L.Ed. 652 (1914).",
+          "verified": true
+        },
+        {
+          "date": "1925",
+          "event": "Carroll v. United States decided",
+          "doc_id": "doc-277",
+          "quote": "Carroll v. United States, 267 U.S. 132 , 45 S.Ct. 280, 69 L.Ed. 543 (1925)",
+          "verified": true
+        },
+        {
+          "date": "1925",
+          "event": "Agnello v. United States decided",
+          "doc_id": "doc-124",
+          "quote": "Agnello v. United States, 269 U.S. 20 , 33 , 46 S.Ct. 416, 70 L.Ed. 145, decided in 1925",
+          "verified": true
+        },
+        {
+          "date": "1927",
+          "event": "Marron v. United States decided",
+          "doc_id": "doc-124",
+          "quote": "Marron v. United States, 275 U.S. 192 , 48 S.Ct. 74, 72 L.Ed. 231(1927)",
+          "verified": true
+        },
+        {
+          "date": "1948",
+          "event": "Trupiano v. United States decided",
+          "doc_id": "doc-114",
+          "quote": "Trupiano v. United States, 334 U.S. 699 , 705 , 708, 68 S.Ct. 1229, 1232 1234, 92 L.Ed. 1663 (1948).",
+          "verified": true
+        },
+        {
+          "date": "1949",
+          "event": "Wolf v. Colorado decided",
+          "doc_id": "doc-053",
+          "quote": "Wolf . People of State of Colorado, supra, was decided in 1949.",
+          "verified": true
+        },
+        {
+          "date": "1950",
+          "event": "United States v. Rabinowitz decided",
+          "doc_id": "doc-124",
+          "quote": "United States v. Rabinowitz, 339 U.S. 56 , 70 S.Ct. 430, 94 L.Ed. 653 (1950)",
+          "verified": true
+        },
+        {
+          "date": "1960",
+          "event": "Elkins v. United States decided",
+          "doc_id": "doc-059",
+          "quote": "Elkins v. United States, 364 U.S. 206 , 80 S.Ct. 1437, 4 L.Ed.2d 1669 (1960)",
+          "verified": true
+        },
+        {
+          "date": "1961",
+          "event": "Mapp v. Ohio decided",
+          "doc_id": "doc-227",
+          "quote": "Mapp v. Ohio, 367 U.S. 643 , 81 S.Ct. 1684, 6 L.Ed.2d 1081 (1961)",
+          "verified": true
+        },
+        {
+          "date": "1964-03-23",
+          "event": "Preston v. United States decided",
+          "doc_id": "doc-059",
+          "quote": "Preston v. United States, 376 U.S. 364 (decided 1964-03-23)",
+          "verified": true
+        },
+        {
+          "date": "1964-06-15",
+          "event": "Aguilar v. Texas decided",
+          "doc_id": "doc-063",
+          "quote": "Aguilar v. Texas, 378 U.S. 108 (decided 1964-06-15)",
+          "verified": true
+        },
+        {
+          "date": "1967",
+          "event": "Katz v. United States decided",
+          "doc_id": "doc-124",
+          "quote": "Katz v. United States, 389 U.S. 347 , 88 S.Ct. 507, 19 L.Ed.2d 576 (1967)",
+          "verified": false
+        },
+        {
+          "date": "1969",
+          "event": "Chimel v. California decided",
+          "doc_id": "doc-114",
+          "quote": "Chimel v. California, 395 U.S. 752 , 762 , 89 S.Ct. 2034, 2039 (1969)",
+          "verified": true
+        },
+        {
+          "date": "1970",
+          "event": "Chambers v. Maroney decided",
+          "doc_id": "doc-124",
+          "quote": "Chambers v. Maroney, 399 U.S. 42 , 90 S.Ct. 1975, 26 L.Ed.2d 419 (1970)",
+          "verified": true
+        },
+        {
+          "date": "1971",
+          "event": "Coolidge v. New Hampshire decided",
+          "doc_id": "doc-188",
+          "quote": "Coolidge v. New Hampshire , 403 U.S. 443, 474, 91 S.Ct. 2022, 2042, 29 L.Ed.2d 564 (1971)",
+          "verified": true
+        },
+        {
+          "date": "1974",
+          "event": "United States v. Calandra decided",
+          "doc_id": "doc-227",
+          "quote": "United States v. Calandra, 414 U.S. 338 , 94 S.Ct. 613, 38 L.Ed.2d 561 (1974)",
+          "verified": true
+        },
+        {
+          "date": "1978",
+          "event": "Marshall v. Barlow's decided",
+          "doc_id": "doc-172",
+          "quote": "Marshall v. Barlow's, Inc. , 436 U.S. 307 , 315 -316, 98 S.Ct. 1816, 1822, 56 L.Ed.2d 305 (1978)",
+          "verified": false
+        },
+        {
+          "date": "1979",
+          "event": "Dunaway v. New York decided",
+          "doc_id": "doc-207",
+          "quote": "Dunaway v. New York, 442 U.S. 200 , 99 S.Ct. 2248, 60 L.Ed.2d 824 (1979)",
+          "verified": true
+        },
+        {
+          "date": "1980",
+          "event": "Payton v. New York decided",
+          "doc_id": "doc-198",
+          "quote": "Payton v. New York , 445 U.S. 573 , 100 S.Ct. 1371, 63 L.Ed.2d 639 (1980)",
+          "verified": true
+        },
+        {
+          "date": "1981-06-22",
+          "event": "Michigan v. Summers decided",
+          "doc_id": "doc-200",
+          "quote": "Michigan v. Summers, 452 U.S. 692 (decided 1981-06-22)",
+          "verified": true
+        },
+        {
+          "date": "1984",
+          "event": "United States v. Leon decided",
+          "doc_id": "doc-254",
+          "quote": "United States v. Leon, 468 U.S. 897 , 104 S.Ct. 3405, 82 L.Ed.2d 677 (1984)",
+          "verified": true
+        },
+        {
+          "date": "1987",
+          "event": "Maryland v. Garrison decided",
+          "doc_id": "doc-273",
+          "quote": "Maryland v. Garrison, 480 U.S. 79 , 107 S.Ct. 1013, 94 L.Ed.2d 72 (1987)",
+          "verified": true
+        },
+        {
+          "date": "1988",
+          "event": "California v. Greenwood decided",
+          "doc_id": "doc-330",
+          "quote": "California v. Greenwood, 486 U. S. 35 (1988)",
+          "verified": true
+        },
+        {
+          "date": "June of 1949",
+          "event": "Wolf v. Colorado applied the search-and-seizure prohibition to the states",
+          "doc_id": "doc-028",
+          "quote": "Never until June of 1949 did this Court hold the basic search-and-seizure prohibition in any way applicable to the states under the Fourteenth Amendment .",
+          "verified": true
+        }
+      ],
+      "entities": [
+        {
+          "name": "Justice Frankfurter",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "dissented",
+              "target": "the judgment discussed in doc-023"
+            }
+          ],
+          "doc_id": "doc-023",
+          "quote": "Mr. Justice FRANKFURTER, whom Mr. Justice JACKSON joins, dissenting.",
+          "verified": true
+        },
+        {
+          "name": "Justice Douglas",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "dissented",
+              "target": "the Fourth Amendment probable-cause decision in doc-077"
+            }
+          ],
+          "doc_id": "doc-077",
+          "quote": "Mr. Justice DOUGLAS, with whom THE CHIEF JUSTICE, Mr. Justice BRENNAN and Mr. Justice FORTAS concur, dissenting.",
+          "verified": true
+        },
+        {
+          "name": "Justice Brennan",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "dissented",
+              "target": "the majority in doc-042"
+            }
+          ],
+          "doc_id": "doc-042",
+          "quote": "Mr. Justice BRENNAN, with whom THE CHIEF JUSTICE, Mr. Justice BLACK and Mr. Justice DOUGLAS join, dissenting.",
+          "verified": true
+        },
+        {
+          "name": "Justice Stewart",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "delivered the opinion",
+              "target": "Beck v. Ohio"
+            }
+          ],
+          "doc_id": "doc-065",
+          "quote": "Mr. Justice STEWART delivered the opinion of the Court.",
+          "verified": true
+        },
+        {
+          "name": "Justice Goldberg",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "delivered the opinion",
+              "target": "Aguilar v. Texas"
+            }
+          ],
+          "doc_id": "doc-063",
+          "quote": "Mr. Justice GOLDBERG delivered the opinion of the Court.",
+          "verified": true
+        },
+        {
+          "name": "Justice Black",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "delivered the opinion",
+              "target": "Preston v. United States"
+            }
+          ],
+          "doc_id": "doc-059",
+          "quote": "Mr. Justice BLACK delivered the opinion of the Court.",
+          "verified": true
+        },
+        {
+          "name": "Justice White",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "concurred in part and dissented in part",
+              "target": "Coolidge v. New Hampshire"
+            }
+          ],
+          "doc_id": "doc-124",
+          "quote": "Mr. Justice WHITE, with whom THE CHIEF JUSTICE joins, concurring and dissenting.",
+          "verified": true
+        },
+        {
+          "name": "Justice Marshall",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "joined",
+              "target": "Justice Stewart's opinion in Murphy"
+            }
+          ],
+          "doc_id": "doc-136",
+          "quote": "I join the opinion of my Brother STEWART.",
+          "verified": true
+        },
+        {
+          "name": "Justice Powell",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "concurred",
+              "target": "United States v. Watson"
+            }
+          ],
+          "doc_id": "doc-155",
+          "quote": "Although I concur in the opinion of the Court, I write to express additional views.",
+          "verified": true
+        },
+        {
+          "name": "Justice Rehnquist",
+          "type": "person",
+          "relationships": [
+            {
+              "relation": "dissented",
+              "target": "Payton v. New York"
+            }
+          ],
+          "doc_id": "doc-189",
+          "quote": "surely something is amiss in the process of the administration of criminal justice",
+          "verified": true
+        },
+        {
+          "name": "Trupiano v. United States",
+          "type": "other",
+          "relationships": [
+            {
+              "relation": "overruled by",
+              "target": "United States v. Rabinowitz"
+            }
+          ],
+          "doc_id": "doc-042",
+          "quote": "United States v. Rabinowitz, 339 U.S. 56 , 70 S.Ct. 430, 94 L.Ed. 653, overruling Trupiano v. United States",
+          "verified": true
+        },
+        {
+          "name": "Chimel v. California",
+          "type": "other",
+          "relationships": [
+            {
+              "relation": "recognized exception",
+              "target": "search incident to valid arrest"
+            }
+          ],
+          "doc_id": "doc-136",
+          "quote": "Chimel stands in a long line of cases recognizing an exception to the warrant requirement when a search is incident to a valid arrest.",
+          "verified": true
+        }
+      ],
+      "overlooked_facts": [
+        {
+          "fact": "When Wolf was decided, most states did not exclude illegally obtained evidence.",
+          "why_it_matters": "It shows the exclusionary rule was not a national consensus in 1949.",
+          "doc_id": "doc-028",
+          "quote": "thirty-one states were not following the federal rule excluding illegally obtained evidence, while sixteen were in agreement with it.",
+          "verified": true
+        },
+        {
+          "fact": "Ohio's highest court affirmed Mapp despite evidence from a lawless search.",
+          "why_it_matters": "It illustrates the state-law posture that Mapp later confronted.",
+          "doc_id": "doc-053",
+          "quote": "The Ohio Supreme Court sustained the conviction even though it was based on the documents obtained in the lawless search.",
+          "verified": true
+        },
+        {
+          "fact": "Coolidge's car was held by police for over a year and searched repeatedly.",
+          "why_it_matters": "The long detention undermined reliance on Chambers v. Maroney.",
+          "doc_id": "doc-124",
+          "quote": "Coolidge's Pontiac was not released quickly but was retained in police custody for more than a year",
+          "verified": true
+        },
+        {
+          "fact": "The search of Beck's car at arrest turned up nothing.",
+          "why_it_matters": "The incriminating evidence came later from his person, making the arrest's validity central.",
+          "doc_id": "doc-065",
+          "quote": "Placing him under arrest, they searched his car but found nothing of interest.",
+          "verified": true
+        },
+        {
+          "fact": "Ker's furtive conduct supported the officers' belief that he expected them.",
+          "why_it_matters": "It supplied the exigency justifying noncompliance with the notice statute.",
+          "doc_id": "doc-057",
+          "quote": "Ker's furtive conduct in eluding them shortly before the arrest",
+          "verified": true
+        },
+        {
+          "fact": "The warrant clause does not require naming the persons to be searched.",
+          "why_it_matters": "This limits Ybarra's argument that a warrant should have named her.",
+          "doc_id": "doc-188",
+          "quote": "the second clause of the Amendment does not require the warrant to specify the 'persons' to be searched.",
+          "verified": false
+        },
+        {
+          "fact": "A detective entered a room during a custodial arrest without a demonstrated necessity.",
+          "why_it_matters": "The dissent would not treat his presence as automatically lawful.",
+          "doc_id": "doc-203",
+          "quote": "there was a perfectly legal basis for his doing so.",
+          "verified": true
+        },
+        {
+          "fact": "Detention during a search warrant execution serves officer safety and search order.",
+          "why_it_matters": "It explains why Summers allows a brief pre-arrest seizure.",
+          "doc_id": "doc-200",
+          "quote": "Most obvious is the legitimate law enforcement interest in preventing flight in the event that incriminating evidence is found.",
+          "verified": true
+        },
+        {
+          "fact": "The affidavit in Leon was not merely conclusory.",
+          "why_it_matters": "It supported the Court's finding that good-faith reliance was objectively reasonable.",
+          "doc_id": "doc-227",
+          "quote": "Officer Rombach's application for a warrant clearly was supported by much more than a 'bare bones' affidavit.",
+          "verified": false
+        },
+        {
+          "fact": "Early federal arrest authority was tied to state arrest law.",
+          "why_it_matters": "It explains why state-law rules appear in federal Fourth Amendment history.",
+          "doc_id": "doc-330",
+          "quote": "early Congresses tied the arrest authority of federal officers to state laws of arrest.",
+          "verified": true
+        }
+      ],
+      "_meta": {
+        "engine": "SubQ Savant (subq-savant-1.4) via https://api.subq.ai/v1/chat/completions",
+        "mode": "live",
+        "requests": 1,
+        "reasoning_effort": "high",
+        "max_tokens": null,
+        "prompt_tokens": 61845,
+        "completion_tokens": 27741,
+        "estimated_cost_usd": 0.020055
+      },
+      "verification": {
+        "method": "deterministic verbatim quote check (whitespace-normalized, case-sensitive) against the cited source document",
+        "items_total": 50,
+        "items_verified": 46,
+        "items_flagged": 4,
+        "quotes_checked": 54,
+        "quotes_verified": 50,
+        "quote_verification_rate": 0.9259
+      }
+    }
+  }
+}

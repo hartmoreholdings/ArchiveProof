@@ -1,0 +1,130 @@
+{
+  "challenge": "HM-125 Discovery Challenge 001",
+  "rubric": "benchmarks/DISCOVERY_CHALLENGE.md Part 1 (frozen before C ran)",
+  "rubric_sha256_as_frozen": "aa73faad9284589a310d9673f865455803135ff07f8eaf2564d49970f92752ff",
+  "archive": {
+    "documents": 373,
+    "est_tokens": 3205604,
+    "corpus": "SCOTUS Fourth Amendment opinions 1877-2026, packed-full-nofn"
+  },
+  "A_full_archive": {
+    "candidates": 9,
+    "verified": 5,
+    "verified_cross_document": 5,
+    "quotes_verified": 54,
+    "quotes_checked": 64,
+    "quote_rate": 0.8438,
+    "all_items_verified": 45,
+    "all_items": 55,
+    "prompt_tokens": 2911034,
+    "completion_tokens": 42448,
+    "cost_usd": 0.312327,
+    "verified_topics": [
+      "Whether evidence obtained by an unreasonable search must be excluded in state court",
+      "Whether officers must obtain a search warrant whenever reasonably practicable",
+      "Whether electronic surveillance is a Fourth Amendment search",
+      "Whether closed luggage found in a lawfully searched car may be opened without a warrant",
+      "Whether a warrant is required before a municipal health inspector may enter a home"
+    ],
+    "requests": 1,
+    "elapsed_seconds": null,
+    "evidence": "evidence/live-flagship-20261214T175829Z.json"
+  },
+  "B_64k_tfidf": {
+    "candidates": 4,
+    "verified": 4,
+    "verified_cross_document": 4,
+    "quotes_verified": 50,
+    "quotes_checked": 54,
+    "quote_rate": 0.9259,
+    "all_items_verified": 46,
+    "all_items": 50,
+    "prompt_tokens": 61845,
+    "completion_tokens": 27741,
+    "cost_usd": 0.020055,
+    "verified_topics": [
+      "Whether Wolf v. Colorado should remain governing law",
+      "Whether the exclusionary rule is constitutionally required",
+      "Whether a container in a car requires a separate warrant",
+      "Whether an arrest warrant can justify entering a third party's home without exigency"
+    ],
+    "requests": 1,
+    "retrieved_est_tokens": 63090,
+    "coverage_percent_archive_est": 1.97,
+    "elapsed_seconds": null,
+    "recovery_of_A5": "1/5",
+    "partial": 2,
+    "novel_verified": 3,
+    "clean_novel": 1,
+    "note": "original exact-topic-string recall 0.0 corrected under semantic same-question adjudication"
+  },
+  "C_256k_hybrid_iterative": {
+    "final": {
+      "candidates": 12,
+      "verified": 9,
+      "verified_cross_document": 5,
+      "quotes_verified": 62,
+      "quotes_checked": 68,
+      "quote_rate": 0.9118,
+      "all_items_verified": 50,
+      "all_items": 56,
+      "prompt_tokens": 240296,
+      "completion_tokens": 37960,
+      "cost_usd": 0.04301,
+      "verified_topics": [
+        "Whether a search may be justified as incident to an arrest that follows it",
+        "Whether luggage found in a car may be opened without a warrant",
+        "Whether property interests alone can establish a Fourth Amendment violation",
+        "Whether administrative searches generally require warrants",
+        "Whether hot pursuit is categorically an exigency or depends on the facts",
+        "Whether a passenger's belongings may be searched on probable cause directed at the car",
+        "Whether probable cause alone permits a warrantless home entry",
+        "Whether aerial observation of curtilage requires a warrant",
+        "Whether a motor home in a public place is governed by the automobile exception"
+      ]
+    },
+    "round1": {
+      "candidates": 1,
+      "verified": 1,
+      "verified_cross_document": 0,
+      "quotes_verified": 69,
+      "quotes_checked": 72,
+      "quote_rate": 0.9583,
+      "all_items_verified": 68,
+      "all_items": 71,
+      "prompt_tokens": 120345,
+      "completion_tokens": 6235,
+      "cost_usd": 0.015152,
+      "verified_topics": [
+        "Whether Rawlings supports warrantless securing of premises"
+      ]
+    },
+    "requests": 2,
+    "unique_retrieved_est_tokens": 252106,
+    "coverage_percent_archive_est": 7.86,
+    "presented_excerpt_est_tokens_across_calls": 378143,
+    "billed_prompt_tokens_total": 360641,
+    "billed_completion_tokens_total": 44195,
+    "cost_usd_total": 0.058162,
+    "cost_cap_usd": 0.5,
+    "elapsed_seconds_total": 458.22,
+    "recovery_of_A5": "1/5",
+    "partial": 2,
+    "novel_verified": 8,
+    "clean_novel": 6,
+    "validity_caveats": "2 of 9 verified have a quote contradicting its claim as stated; 2 more weak one-sided support; 4 of 9 same-document majority-vs-dissent",
+    "evidence": "evidence/discovery-challenge-c-20261214T181154Z.json",
+    "code": "benchmarks/discovery_challenge.py"
+  },
+  "adjudication": {
+    "method": "anonymized lists, independent agent, Part 1 same-question rule; runner downgraded B Wolf candidate recovered->partial (no opposing rule stated), disclosed in DISCOVERY_CHALLENGE.md Part 2",
+    "A5_reference": [
+      "Whether evidence obtained by an unreasonable search must be excluded in state court",
+      "Whether officers must obtain a search warrant whenever reasonably practicable",
+      "Whether electronic surveillance is a Fourth Amendment search",
+      "Whether closed luggage found in a lawfully searched car may be opened without a warrant",
+      "Whether a warrant is required before a municipal health inspector may enter a home"
+    ]
+  },
+  "interpretation": "Stronger retrieval at 4x budget + iteration recovered same 1/5 as B; sets largely disjoint; C found more verified candidates (9 vs 5) incl 6 clean novel A missed; full-archive claim is different cross-document discovery in one request with no query design, not strictly more discovery. One sample per condition."
+}
